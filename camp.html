@@ -192,10 +192,6 @@ input:focus,select:focus,textarea:focus{outline:none;border-color:var(--blue);bo
 @media (max-width:560px){.pgrid{grid-template-columns:1fr 1fr}}
 .disc-note{background:#fff8e1;border:1.5px solid #f2c94c;border-radius:12px;padding:12px 16px;margin:16px 0 0;font-size:15px;font-weight:700;color:#6b4e00}
 .mixwarn{display:none;background:#fff8e1;border:1.5px solid #f2c94c;border-radius:10px;padding:10px 14px;font-size:14px;font-weight:700;color:#6b4e00;margin:4px 0 8px}
-.date .dl{font-size:13px;margin-top:3px;color:var(--ink-2)}
-.date .dl b{font-size:13px;margin-right:4px}
-.date .dl.low{color:var(--orange-d);font-weight:700}
-.date .dl.full{color:var(--muted)}
 .sumline{background:var(--snow);border-radius:10px;padding:10px 14px;font-size:14px;color:var(--ink-2);margin:4px 0 14px}
 
 /* 價目表（每人省多少） */
@@ -301,9 +297,9 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     <p class="sub"><span class="zh">住宿、課程、雪票、雪具、雪場專車都安排好，你只要人到旭川。同一位教練全程帶你們這一組。</span><span class="en">Lodging, lessons, lift pass, gear and slope shuttle all sorted. Just get to Asahikawa. One instructor stays with your group all week.</span></p>
 
     <div class="price-card">
-      <span class="tag"><span class="zh">淡季・3 人同行（同項目）</span><span class="en">Low season · group of 3 (same sport)</span></span>
-      <div class="big">¥<span data-pr="regular:3"></span> <small><span class="zh">／人</span><span class="en">per person</span></small></div>
-      <div class="was"><span class="zh">比 1 人報名每人省 ¥<span data-save="regular:3"></span></span><span class="en">Each saves ¥<span data-save="regular:3"></span> vs. booking alone</span></div>
+      <span class="tag"><span class="zh">2 人同行（同項目）</span><span class="en">2 people, same sport</span></span>
+      <div class="big"><small><span class="zh">淡季每人 </span></small>¥<span data-pr="regular:2"></span><small><span class="en"> each (low season)</span></small></div>
+      <div class="was"><span class="zh">比 1 人報名每人省 ¥<span data-save="regular:2"></span>｜人越多，每人越便宜｜旺季每人 ¥<span data-pr="peak:2"></span></span><span class="en">Each saves ¥<span data-save="regular:2"></span> vs. booking alone · The more of you, the less each pays · Peak season ¥<span data-pr="peak:2"></span> each</span></div>
       <div class="incl"><span class="zh">1–6 人都能報，人越多每人越便宜。4 晚住宿＋3 天課程＋雪票＋雪具＋雪場專車。</span><span class="en">Book 1–6 people. The more of you, the less each pays. 4 nights + 3 lesson days + lift pass + gear + slope shuttle.</span></div>
       <a class="btn" href="#book"><span class="zh">查看開班日期與剩餘名額</span><span class="en">See dates &amp; seats left</span></a>
       <div class="note"><span class="zh">每班 1–6 人・1 人也開班・付訂金即確認</span><span class="en">1–6 per class · runs with 1 · confirmed when you pay the deposit</span></div>
@@ -334,7 +330,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     <div class="three">
       <div class="card"><div class="n">All-in</div><h3><span class="zh">全包，不用自己張羅</span><span class="en">Everything's handled</span></h3><p><span class="zh">住宿、3 天課程、3 天雪票、全套雪具、每天住處⇄雪場專車，一次訂好。不用比價、不用排隊租雪具、不用查公車。</span><span class="en">Lodging, 3 lesson days, a 3-day lift pass, full gear and a daily shuttle, booked in one go. No price-comparing, no rental queues, no bus timetables.</span></p></div>
       <div class="card"><div class="n">1 → 6</div><h3><span class="zh">同一位教練，全程帶同一組人</span><span class="en">One instructor, one group, all week</span></h3><p><span class="zh">每班 1 位教練，最多 6 人，3 天都是同一位教練。他知道你們每個人卡在哪裡，不用每天重新認識一位新教練。</span><span class="en">Each class has one instructor and up to 6 people, the same instructor for all 3 days. They know exactly where each of you is stuck. No new instructor every morning.</span></p></div>
-      <div class="card"><div class="n">−¥<span data-save-short="regular:3"></span></div><h3><span class="zh">揪越多人，每人越便宜</span><span class="en">Bring friends, everyone pays less</span></h3><p><span class="zh">同一班 3 人，每人比 1 人班省 ¥<span data-save="regular:3"></span>；6 人，每人省 ¥<span data-save="regular:6"></span>（淡季）。同一班的每個人都依全班人數計價，別組加入同一班也會一起降價。</span><span class="en">In a class of 3, each of you saves ¥<span data-save="regular:3"></span> versus a class of 1; in a class of 6, each saves ¥<span data-save="regular:6"></span> (low season). Everyone pays by the class total, so you save even when other people join your class.</span></p></div>
+      <div class="card"><div class="n">−¥<span data-save-short="regular:2"></span></div><h3><span class="zh">揪越多人，每人越便宜</span><span class="en">Bring friends, everyone pays less</span></h3><p><span class="zh">同一班 2 人，每人比 1 人班省 ¥<span data-save="regular:2"></span>；6 人，每人省 ¥<span data-save="regular:6"></span>（淡季）。同一班的每個人都依全班人數計價，別組加入同一班也會一起降價。</span><span class="en">In a class of 2, each of you saves ¥<span data-save="regular:2"></span> versus a class of 1; in a class of 6, each saves ¥<span data-save="regular:6"></span> (low season). Everyone pays by the class total, so you save even when other people join your class.</span></p></div>
       <div class="card"><div class="n">4</div><h3><span class="zh">4 晚日式公寓單人房，隔壁就是公共澡堂</span><span class="en">4 nights in your own room, bathhouse next door</span></h3><p><span class="zh">每人一間單人房，共用浴室、廚房、客廳。滑完腿痠，走過去就能泡湯，4 晚澡堂券已經包含。</span><span class="en">Everyone gets a private room in a Japanese apartment with shared bath, kitchen and lounge. Sore legs? The public bathhouse is next door, and your 4-night pass is included.</span></p></div>
       <div class="card"><div class="n">✈</div><h3><span class="zh">機場接送可以加購</span><span class="en">Airport transfer as an add-on</span></h3><p><span class="zh">想自己搭 JR 的人不用多付；想下飛機直接上車，報名時勾選新千歲⇄旭川專車就好。</span><span class="en">Taking the train? You don't pay for a transfer you don't use. Want to step off the plane into a car? Tick the New Chitose ⇄ Asahikawa transfer when you book.</span></p></div>
     </div>
@@ -440,7 +436,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   <div class="wrap">
     <div class="kicker"><span class="zh">名額有限</span><span class="en">Limited seats</span></div>
     <h2><span class="zh">選一個日期，剩下的交給我們</span><span class="en">Pick a date. We handle the rest.</span></h2>
-    <p class="lead"><span class="zh">每班 1 位教練、最多 6 人，單板班和雙板班分開。同一個日期最多開 3 班，同項目的班滿了才開下一班。1 人也開班，付訂金就確認。</span><span class="en">One instructor and up to 6 people per class, with separate ski and snowboard classes. Up to 3 classes per date; a new class of the same sport opens only when one fills. We run with just 1, and you're confirmed when you pay the deposit.</span></p>
+    <p class="lead"><span class="zh">每班 1 位教練、最多 6 人，單板班和雙板班分開。同項目的班滿了才開下一班。1 人也開班，付訂金就確認。</span><span class="en">One instructor and up to 6 people per class, with separate ski and snowboard classes. A new class of the same sport opens only when one fills. We run with just 1, and you're confirmed when you pay the deposit.</span></p>
     <p class="disc-note"><span class="zh">⚠️ 單板和雙板教學內容不同，不能同班上課。同行的人如果有人學單板、有人學雙板，會分成兩班、由兩位教練分別教學，價格依各班人數分別計算。</span><span class="en">⚠️ Skiing and snowboarding are taught separately and can't share a class. If your group has both skiers and snowboarders, you'll be split into two classes with two instructors, and each class is priced by its own number of students.</span></p>
     <div class="booked" id="booked" hidden></div>
     <div class="months" id="months" role="tablist"></div>
@@ -575,7 +571,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
 <!-- 共用頁尾 -->
 <footer class="site-footer"><span class="zh">Hokkaido Powder Club｜旭川・北海道｜姊妹服務 <a href="https://www.snowisnow.com" target="_blank" rel="noopener">Snowi 滑雪學校</a></span><span class="en">Hokkaido Powder Club｜Asahikawa, Hokkaido｜Sister brand <a href="https://www.snowisnow.com" target="_blank" rel="noopener">Snowi Ski School</a></span></footer>
 
-<div class="sticky-cta"><a class="btn" href="#book"><span class="zh">3 人班每人 ¥<span data-pr="regular:3"></span>・選日期報名</span><span class="en">¥<span data-pr="regular:3"></span> each for 3 · Pick dates</span></a></div>
+<div class="sticky-cta"><a class="btn" href="#book"><span class="zh">淡季 2 人同行每人 ¥<span data-pr="regular:2"></span>・選日期報名</span><span class="en">¥<span data-pr="regular:2"></span> each for 2 (low season) · Pick dates</span></a></div>
 
 <script>
 (function(){
@@ -614,7 +610,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   })();
 
   // 班次由後端提供：window.__classes = 每個日期一筆 [{id,label,start,end,kind,left,status,lastClass,prices,price,disc:{ski,sb}}]；
-  // disc.ski／disc.sb＝雙板班、單板班：{state:'open'|'new'|'full', left, max, paid, unit}（max＝一組最多能報幾人）
+  // classesLeft＝還沒額滿的班數（列表只顯示這個）；disc.ski／disc.sb＝雙板班、單板班名額（只給表單檢查名額、試算暫定價格用，不顯示）
   // window.__seasonBooked＝本季報名人數（不到 10 人是 null）
   const chatMsg = (d) => lang==='en' ? `Hi! I'd like to ask about the 5-Day All-Inclusive Ski Week (${d}).` : `你好，我想詢問旭川5天4夜一條龍全包（${d}）`;
   const chatHref = (d) => {
@@ -624,7 +620,8 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   const size = () => C.classSize || 6;
   const MON_EN = ['January','February','March','April','May','June','July','August','September','October','November','December'];
   const monthOf = d => d.start.slice(0, 7); // '2026-12'
-  const canBook = d => d.status === 'open' && d.left > 0;
+  const classesLeft = d => d.classesLeft !== undefined ? d.classesLeft : (d.left > 0 ? 1 : 0);
+  const canBook = d => d.status === 'open' && classesLeft(d) > 0;
   let curMonth = null;
   function renderDates(){
     const box = document.getElementById('dates'), sel = document.getElementById('date');
@@ -662,38 +659,27 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
         : (lang==='en' ? `All ${MON_EN[n-1]} dates are full` : `${n} 月的日期目前都已額滿`);
     }
 
-    // 雙板班／單板班各一行：剩 x/6・目前 x 人報名・每人 ¥xxx／尚未開班／最後 x 位／額滿
-    const DN = { ski: ['雙板班', 'Ski class'], sb: ['單板班', 'Snowboard class'] };
-    const discLine = (d, k) => {
-      const x = (d.disc || {})[k]; if (!x) return '';
-      const nm = DN[k][lang === 'en' ? 1 : 0];
-      if (x.state === 'full') return `<div class="dl full"><b>${nm}</b>${lang==='en' ? 'Full' : '額滿'}</div>`;
-      if (x.state === 'new') return `<div class="dl"><b>${nm}</b>${lang==='en' ? 'Not started yet' : '尚未開班'}</div>`;
-      const few = x.max <= 2;
-      const seats = few ? (lang==='en' ? `Last ${x.left} ${x.left === 1 ? 'seat' : 'seats'}` : `最後 ${x.left} 位`) : (lang==='en' ? `${x.left}/${size()} left` : `剩 ${x.left}/${size()}`);
-      const who = x.paid ? (lang==='en' ? ` · ${x.paid} booked · ¥${yen(x.unit)} each` : `・目前 ${x.paid} 人報名・每人 ¥${yen(x.unit)}`) : '';
-      return `<div class="dl${few ? ' low' : ''}"><b>${nm}</b>${seats}${who}</div>`;
-    };
+    // 每個日期只顯示「可報名・剩 N 班」（N＝還沒額滿的班數），不分單板雙板；全滿或手動關閉＝額滿
+    const classesTxt = n => lang==='en' ? `Open · ${n} ${n === 1 ? 'class' : 'classes'} left` : `可報名・剩 ${n} 班`;
     sorted.forEach(d => {
-      const full = d.status === 'full' || d.left <= 0, ask = d.status === 'inquire';
-      const lft = d.left, p3 = unitOf(d.kind, 3), few = !full && !ask && lft <= 2;
+      const full = d.status === 'full' || classesLeft(d) <= 0, ask = d.status === 'inquire';
+      const lft = d.left, p2 = unitOf(d.kind, 2), n = classesLeft(d);
       const season = d.kind === 'peak' ? (lang==='en' ? 'Peak' : '旺季') : (lang==='en' ? 'Low season' : '淡季');
       if (monthOf(d) === curMonth) {
         const el = document.createElement('div');
-        el.className = 'date' + (full ? ' full' : few ? ' low' : '');
+        el.className = 'date' + (full ? ' full' : '');
         const left = full ? (lang==='en' ? 'Full' : '額滿')
           : ask ? `<a href="${chatHref(d.label)}" target="_blank" rel="noopener">${lang==='en' ? 'Message us' : '請詢問我們'}</a>`
-          : '';
+          : classesTxt(n);
         const tags = [d.kind === 'peak' ? `<span class="tag peak">${lang==='en' ? 'Peak' : '旺季'}</span>` : '',
           !full && d.lastClass ? `<span class="tag last">${lang==='en' ? 'Last class on these dates' : '這個日期最後一班'}</span>` : ''].join('');
-        const lines = full || ask ? '' : discLine(d, 'ski') + discLine(d, 'sb');
-        el.innerHTML = `<div><b>${d.label}</b><div class="dp ${d.kind}">${lang==='en' ? `¥${yen(p3)} each in a class of 3` : `3 人班每人 ¥${yen(p3)}`}</div>${lines}${tags ? `<div class="tags">${tags}</div>` : ''}</div>${left ? `<span class="left">${left}</span>` : ''}`;
+        el.innerHTML = `<div><b>${d.label}</b><div class="dp ${d.kind}">${lang==='en' ? `¥${yen(p2)} each for 2` : `2 人同行每人 ¥${yen(p2)}`}</div>${tags ? `<div class="tags">${tags}</div>` : ''}</div><span class="left">${left}</span>`;
         if (!full && !ask) { el.style.cursor='pointer'; el.onclick = () => { sel.value = d.label; updateSum(); setOverLinks(); document.getElementById('email').focus(); }; }
         box.appendChild(el);
       }
       const o = document.createElement('option'); o.value = d.label; o.dataset.id = d.id; o.dataset.kind = d.kind; o.dataset.left = lft;
       if (d.disc) o.dataset.disc = JSON.stringify(d.disc);
-      o.textContent = d.label + `　${season}` + (full ? (lang==='en'?' (full)':'（額滿）') : ask ? (lang==='en'?' (message us)':'（請用 LINE 詢問）') : '');
+      o.textContent = d.label + `　${season}` + (full ? (lang==='en'?' (full)':'（額滿）') : ask ? (lang==='en'?' (message us)':'（請用 LINE 詢問）') : `　${classesTxt(n)}`);
       o.disabled = full || ask; sel.appendChild(o);
     });
     const other = document.createElement('option'); other.value = '其他日期／Other'; other.textContent = lang==='en' ? 'Other dates (tell me when they open)' : '其他日期（開放時通知我）'; sel.appendChild(other);
