@@ -445,8 +445,8 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     <p class="time"><span class="zh">標示「旺季」的日期適用旺季價格。</span><span class="en">Dates marked "Peak" use peak-season prices.</span></p>
 
     <form class="form-box" id="leadForm" novalidate>
-      <h3 style="margin:0 0 4px;font-size:21px"><span class="zh">填表，幾分鐘內收到完整報價</span><span class="en">Get your full quote in minutes</span></h3>
-      <p style="margin:0 0 18px;color:var(--muted);font-size:14px"><span class="zh">報價會自動寄到你的 Email，不需要等人工回覆。</span><span class="en">Your quote is emailed automatically — no waiting.</span></p>
+      <h3 style="margin:0 0 4px;font-size:21px"><span class="zh">填表報名，24 小時內寄出訂金付款連結</span><span class="en">Book now — deposit link within 24 hours</span></h3>
+      <p style="margin:0 0 18px;color:var(--muted);font-size:14px"><span class="zh">我們確認名額和教練後，24 小時內寄出訂金付款連結。1 人也開班，付訂金就確認。</span><span class="en">We'll confirm seats and instructors and email your deposit link within 24 hours. Classes run even for 1 person, and paying the deposit confirms your booking.</span></p>
 
       <div class="grid2">
         <div class="field">
@@ -509,9 +509,9 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
       <div class="sumline" id="sumline"></div>
       <input class="hp" name="website" tabindex="-1" autocomplete="off">
       <label class="optin" style="display:flex;gap:8px;align-items:flex-start;font-size:13.5px;color:#4a5a69;margin:4px 0 12px;font-weight:400;cursor:pointer"><input type="checkbox" name="optin" checked style="margin-top:4px;width:auto"><span><span class="zh">我願意收到開放預約與優惠通知（隨時可以取消）</span><span class="en">Email me when new dates open and about offers (unsubscribe anytime)</span></span></label>
-      <button class="btn" type="submit" id="submitBtn"><span class="zh">寄給我完整報價</span><span class="en">Email me the full quote</span></button>
+      <button class="btn" type="submit" id="submitBtn"><span class="zh">送出報名</span><span class="en">Send booking request</span></button>
       <div class="err" id="err"></div>
-      <p style="text-align:center;font-size:12.5px;color:var(--muted);margin:12px 0 0"><span class="zh">送出後不會自動扣款。看完報價再決定。</span><span class="en">No payment now. Decide after you see the quote.</span></p>
+      <p style="text-align:center;font-size:12.5px;color:var(--muted);margin:12px 0 0"><span class="zh">送出後不會扣款。收到訂金連結後再決定。</span><span class="en">No payment now. Decide when you get your deposit link.</span></p>
     </form>
   </div>
 </section>
@@ -546,7 +546,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
       <details><summary><span class="zh">自己帶雪具會比較便宜嗎？</span><span class="en">Is it cheaper if I bring my own gear?</span></summary><p><span class="zh">可以自己帶，但價格不變。</span><span class="en">You're welcome to, but the price stays the same.</span></p></details>
       <details><summary><span class="zh">下雪太大、雪場停駛怎麼辦？</span><span class="en">What if a storm closes the resort?</span></summary><p><span class="zh">我們會改到旭川周邊其他雪場上課，不另外退費。</span><span class="en">We move your lessons to another ski area around Asahikawa. This isn't grounds for a refund.</span></p></details>
       <details><summary><span class="zh">有年齡限制嗎？</span><span class="en">Is there an age limit?</span></summary><p><span class="zh">限 10 歲以上（含）。</span><span class="en">Ages 10 and up.</span></p></details>
-      <details><summary><span class="zh">訂金和尾款怎麼付？</span><span class="en">How do the deposit and balance work?</span></summary><p><span class="zh">報價信裡有訂金付款連結（每人 ¥<span data-deposit></span>，信用卡），付了就確認報名。尾款於出發前 10 天付清，出發前 30 天會用 Email 寄尾款付款連結，尾款依當時的全班人數計算（每人價格 × 人數 − 已付訂金）；出發前 10 天內報名需一次付清全額。</span><span class="en">Your quote email has a deposit link (¥<span data-deposit></span> per person, card); paying it confirms your booking. The balance is due 10 days before arrival, and we email you a payment link 30 days before, based on the class total at that time (price per person × people − deposit paid). Book within 10 days of arrival and you pay in full.</span></p></details>
+      <details><summary><span class="zh">訂金和尾款怎麼付？</span><span class="en">How do the deposit and balance work?</span></summary><p><span class="zh">送出報名後，我們確認名額，24 小時內寄出訂金付款連結（每人 ¥<span data-deposit></span>，信用卡），付了就確認報名。尾款於出發前 10 天付清，出發前 30 天會用 Email 寄尾款付款連結，尾款依當時的全班人數計算（每人價格 × 人數 − 已付訂金）；出發前 10 天內報名需一次付清全額。</span><span class="en">After you send your booking request, we confirm seats and email your deposit link within 24 hours (¥<span data-deposit></span> per person, card); paying it confirms your booking. The balance is due 10 days before arrival, and we email you a payment link 30 days before, based on the class total at that time (price per person × people − deposit paid). Book within 10 days of arrival and you pay in full.</span></p></details>
       <details><summary><span class="zh">取消政策</span><span class="en">Cancellation policy</span></summary>
         <div class="policy"><p><span class="zh">不論任何原因，依取消日計算退款：</span><span class="en">Whatever the reason, refunds depend on when you cancel:</span></p>
         <table>

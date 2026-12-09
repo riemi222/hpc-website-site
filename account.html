@@ -174,7 +174,7 @@ summary{cursor:pointer;font-size:14px;color:var(--blue);font-weight:700}
     if (o.payUrl) acts.push(`<a class="btn" href="${o.payUrl}">${custom ? L('付訂金（50%）', 'Pay deposit (50%)') : L('付訂金・保留名額', 'Pay deposit')}</a>`);
     if (o.balanceUrl) acts.push(`<a class="btn" href="${o.balanceUrl}">${L('付尾款 ', 'Pay balance ') + yen(o.balance)}</a>`);
     o.warmup.forEach(u => acts.push(`<a class="btn ghost" href="${u}&lang=${lang}">${/d=sb/.test(u) ? L('單板暖身影片', 'Snowboard warm-up') : L('雙板暖身影片', 'Ski warm-up')}</a>`));
-    const note = o.status === '待確認' ? `<p class="sub" style="margin:8px 0 0">${L('我們正在確認日期、教練和車輛，確認後會寄訂金連結給你（通常 24 小時內）。', "We're confirming dates, instructors and vehicles. We'll email a deposit link soon (usually within 24 hours).")}</p>`
+    const note = o.status === '待確認' ? `<p class="sub" style="margin:8px 0 0">${o.plan === 'custom' ? L('我們正在確認日期、教練和車輛，確認後會寄訂金連結給你（通常 24 小時內）。', "We're confirming dates, instructors and vehicles. We'll email a deposit link soon (usually within 24 hours).") : L('我們正在確認名額和教練安排，24 小時內寄出訂金付款連結。', "We're confirming seats and instructors and will email your deposit payment link within 24 hours.")}</p>`
       : o.group === 'sub' ? `<p class="sub" style="margin:8px 0 0">${L('單板和雙板分成兩班上課，這一班的付款和尾款跟同組的另一筆訂單一起付。', 'Skiers and snowboarders are in separate classes. This class is paid together with your other booking for the same dates.')}</p>`
       : o.group === 'main' && o.balanceUrl ? `<p class="sub" style="margin:8px 0 0">${L('尾款金額已包含同組另一個板類的班。', 'The balance includes your other class for the same dates.')}</p>`
       : o.status === '等下一批' ? `<p class="sub" style="margin:8px 0 0">${L('下一批開放時，我們會第一個通知你。', "We'll let you know first when the next release opens.")}</p>` : '';
