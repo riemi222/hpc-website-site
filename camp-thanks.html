@@ -110,8 +110,8 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   const lite = p.get('plan') === 'lite';
   const custom = p.get('plan') === 'custom';
   const msg = custom ? (lang === 'en' ? "Hi! I just sent a custom trip quote and have a question." : '你好，我剛送出自由搭配的估價，想詢問一下') : lite ? (lang === 'en' ? `Hi! I'd like to ask about the 5-day lite camp${date ? ' (' + date + ')' : ''}.` : `你好，我想詢問旭川5天精簡版${date ? '（' + date + '）' : ''}`) : lang === 'en'
-    ? `Hi! I'd like to ask about the 5-Day All-Inclusive Ski Week${date ? ' (' + date + ')' : ''}.`
-    : `你好，我想詢問旭川5天4夜一條龍全包${date ? '（' + date + '）' : ''}`;
+    ? `Hi! I'd like to ask about the Asahikawa Powder Chase${date ? ' (' + date + ')' : ''}.`
+    : `你好，我想詢問旭川追雪導滑${date ? '（' + date + '）' : ''}`;
   const C = window.CONTACT;
   // LINE 官方帳號：開啟聊天並自動帶入訊息（未加好友會先顯示加好友）
   document.getElementById('lineBtn').href = `https://line.me/R/oaMessage/${encodeURIComponent(C.lineId)}/?${encodeURIComponent(msg)}`;
@@ -125,6 +125,11 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     document.getElementById('rentalCard').style.display = '';
     const cp = document.getElementById('rcCopy');
     cp.onclick = async () => { try { await navigator.clipboard.writeText(document.getElementById('rcCode').textContent); } catch (_) {} cp.innerHTML = lang === 'en' ? 'Copied ✓' : '已複製 ✓'; };
+  }
+  if (!custom && p.get('mode') === 'shared' && p.get('wait') !== '1') {
+    document.querySelector('.sub').innerHTML = lang==='en'
+      ? "We'll check your level and seats, then email your deposit link within 24 hours. Shared classes run with 2 or more, confirmed 30 days before departure. <b>Please don't buy non-refundable flights until we confirm your class is running.</b>"
+      : '我們會先確認程度和名額，24 小時內寄出訂金付款連結。併班 2 人成團，出發前 30 天確認。<b>收到成團通知前，請先不要購買不可退的機票。</b>';
   }
   if (p.get('wait') === '1') {
     document.querySelector('h1').innerHTML = lang==='en' ? "You're on the list" : '已幫你登記';

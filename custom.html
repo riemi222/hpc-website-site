@@ -1190,6 +1190,16 @@ details.table[open] summary::after{content:' ▴'}
   }
 
   window.__custom = { S, STEPS, priceTransfer };
+  // 首頁「只需要其中一項？」小卡：custom.html?item=transfer／lodging／storage／lesson → 直接跳到那一項並先選「要」
+  const ITEM = { transfer: 'transfer', lodging: 'stay', storage: 'storage', lesson: 'lesson' }[params.get('item')];
+  if (ITEM) {
+    const i = STEPS.findIndex(x => x.key === ITEM);
+    if (i >= 0) {
+      if (S[ITEM]) S[ITEM].want = true;
+      S.step = i; save();
+      params.delete('item'); history.replaceState(null, '', location.pathname + (params.toString() ? '?' + params : '') + location.hash);
+    }
+  }
   go(S.step || 0);
 })();
 </script>

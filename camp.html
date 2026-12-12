@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>旭川5天4夜 滑雪一條龍全包｜Hokkaido Powder Club</title>
-<meta name="description" content="旭川5天4夜滑雪全包：4 晚日式公寓單人房、3 天課程、雪票、全套雪具、每天雪場專車。同一位教練全程帶你們這一組，最多 6 人，揪越多人每人越便宜，1 人也開班。">
+<title>旭川追雪導滑｜Hokkaido Powder Club</title>
+<meta name="description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑旭川的粉雪、樹林和雪場外。12–2 月 5天4夜（3 天導滑）、3–4 月 7天6夜（5 天導滑），含日式公寓單人房和每日雪場交通，不含雪票雪具。包班 1 人也開，併班 2 人成團，2 人同行每人 ¥298,000 起。">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:wght@300;400;500;700&family=Noto+Sans+TC:wght@400;500;700;900&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="css/site-shell.css">
@@ -15,7 +15,7 @@
 fbq('init','1035447772859173');fbq('track','PageView');
 </script>
 
-<!-- 一條龍全包設定（價目表、機場接送、後端網址）在 js/site-config.js 的 window.CAMP；開班日期和名額由後端提供 -->
+<!-- 追雪導滑設定（價目表、雪票預付金、機場接送、後端網址）在 js/site-config.js 的 window.CAMP；梯次和名額由後端提供 -->
 <script src="js/site-config.js"></script>
 
 <style>
@@ -47,13 +47,19 @@ body.lang-en .zh, body:not(.lang-en) .en{display:none!important}
 .btn.ghost:hover{background:var(--blue-d);color:#fff}
 
 /* hero */
-.hero{position:relative;color:#fff;background:#0f2c4d}
-.hero-img{position:absolute;inset:0;background:url('img/lesson-hero.jpg') center 52%/cover}
-.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(10,30,55,.35) 0%,rgba(10,30,55,.82) 70%,rgba(10,30,55,.95) 100%)}
+.hero{position:relative;color:#fff;background:#0b3d98;overflow:hidden}
+.hero-img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:center bottom}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(8,40,110,.15) 0%,rgba(8,40,110,.25) 45%,rgba(10,30,60,.75) 85%,rgba(10,30,60,.9) 100%)}
 .hero .wrap{position:relative;z-index:1;padding:90px 20px 56px}
 @media (min-width:900px){
-  .hero-img{left:auto;width:44%;background-position:center 45%}
-  .hero::after{background:linear-gradient(90deg,#0f2c4d 0%,#0f2c4d 56%,rgba(15,44,77,.6) 63%,rgba(15,44,77,0) 76%)}
+  .hero{background:linear-gradient(180deg,#0a3a96 0%,#1857bd 60%,#2d6fd0 100%)}
+  .hero-img{left:auto;width:44%;object-position:center 62%}
+  .hero::after{background:linear-gradient(90deg,#0a3a96 0%,rgba(10,58,150,.92) 50%,rgba(10,58,150,.35) 62%,rgba(10,58,150,0) 74%)}
+}
+@media (max-width:899px){
+  .hero-img{bottom:auto;height:auto;aspect-ratio:3/4}
+  .hero::after{background:linear-gradient(180deg,rgba(8,40,110,.12) 0,rgba(8,40,110,.12) 92vw,#0b3d98 133vw,#0b3d98 100%)}
+  .hero .price-card{margin-top:min(150px,40vw)}
 }
 .eyebrow{display:inline-block;background:rgba(255,255,255,.14);border:1px solid rgba(255,255,255,.3);border-radius:999px;padding:4px 14px;font-size:13px;letter-spacing:.05em}
 .hero h1{font-size:clamp(30px,6vw,52px);line-height:1.2;font-weight:900;margin:16px 0 12px;letter-spacing:.01em}
@@ -78,7 +84,12 @@ h2{font-size:clamp(24px,4vw,34px);line-height:1.3;margin:8px 0 18px;font-weight:
 .pain div{background:#fff;border:1px solid var(--line);border-left:4px solid #c9d4dd;border-radius:10px;padding:12px 16px;color:var(--ink-2)}
 .punch{font-weight:700;font-size:19px;margin-top:20px}
 
-.proof{margin-top:34px}
+.proof{margin-top:34px;display:grid;grid-template-columns:240px minmax(0,1fr);gap:22px;align-items:start}
+.proof .clip{margin:0}
+.proof .clip video{display:block;width:100%;height:auto;aspect-ratio:9/16;object-fit:cover;border-radius:16px;background:#14365c}
+.proof .clip figcaption{margin-top:8px;font-size:13px;color:var(--muted);text-align:center}
+.proof .review{margin-top:0}
+@media (max-width:640px){.proof{grid-template-columns:1fr}.proof .clip{max-width:260px;margin:0 auto}}
 .proof h3{font-size:20px;margin:0 0 14px}
 .ba{display:grid;grid-template-columns:1fr 1fr;gap:14px}
 .ba figure{margin:0;background:#0d2846;border-radius:var(--r);overflow:hidden}
@@ -257,6 +268,45 @@ footer a{color:#fff}
   .sched .sb{display:block!important;color:var(--ink-2);font-size:13.5px;margin-top:4px}
 }
 .sched .sb{display:none}
+
+/* ===== 追雪導滑改版（2026-12） ===== */
+.modes{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:22px}
+.mode{display:flex;flex-direction:column;background:#fff;border:1px solid var(--line);border-radius:var(--r);padding:22px}
+.mode h3{margin:0 0 6px;font-size:20px}
+.mode p{flex:1;margin:0 0 14px;color:var(--ink-2)}
+.mode-private{border-top:5px solid var(--orange)}
+.mode-shared{border-top:5px solid var(--blue)}
+.mode-shared .btn{background:var(--blue)}
+.mode-shared .btn:hover{background:var(--blue-d)}
+.cond-box{background:#fff8e6;border:2px solid var(--gold);border-radius:var(--r);padding:18px 20px;margin-top:26px}
+.cond-box h3{margin:0 0 6px;font-size:18px}
+.cond-box p{margin:0}
+.cond-box p.small{margin-top:6px;font-size:14px;color:var(--ink-2)}
+.sched2{display:grid;grid-template-columns:1fr 1fr;gap:18px;margin-top:20px}
+.sched2 .sched{margin:0}
+.sub-h{margin:30px 0 10px;font-size:19px}
+.resorts{list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.resorts li{background:#fff;border:1px solid var(--line);border-radius:12px;padding:12px 14px;display:flex;flex-direction:column;font-size:14px;color:var(--ink-2)}
+.resorts li b{color:var(--ink);font-size:16px}
+.exc-list{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.exc-list li{background:#fff;border:1px dashed #cfd9e2;border-radius:12px;padding:12px 14px;font-size:14px;color:var(--ink-2)}
+.exc-list li b{display:block;color:var(--ink);font-size:16px}
+.date .shr{margin-top:6px;font-size:13px;font-weight:700;color:var(--blue-d)}
+.seg-mode{flex-wrap:wrap}
+.seg-mode label{min-width:220px}
+.seg-mode>label>span b{display:block}
+.seg-mode>label>span small{display:block;font-size:12.5px;color:var(--muted);font-weight:400}
+.chk-line{display:flex;gap:8px;align-items:flex-start;font-weight:500;margin:-4px 0 16px;cursor:pointer}
+.chk-line[hidden],.shared-note[hidden]{display:none}
+.chk-line input{width:auto;margin-top:5px}
+.shared-note{background:#eef4fa;border:1.5px solid #b9d0e8;border-radius:12px;padding:10px 14px;margin:-4px 0 16px;font-size:14px;color:var(--blue-d)}
+.checks{display:flex;flex-wrap:wrap;gap:8px}
+.chk-pill{margin:0;font-weight:500;cursor:pointer}
+.chk-pill input{display:none}
+.chk-pill span{display:inline-block;border:1.5px solid #cfd9e2;border-radius:999px;padding:7px 14px;font-size:14px}
+.chk-pill input:checked+span{border-color:var(--blue);background:#eef4fa;color:var(--blue-d);font-weight:700}
+@media (max-width:760px){.modes,.sched2{grid-template-columns:1fr}.resorts{grid-template-columns:1fr 1fr}}
+@media (max-width:460px){.resorts{grid-template-columns:1fr}}
 </style>
 <style>
 /* 整合：手機版底部固定按鈕不要蓋到共用頁尾 */
@@ -267,15 +317,15 @@ footer a{color:#fff}
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hokkaido Powder Club">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="旭川5天4夜 滑雪一條龍全包｜Hokkaido Powder Club">
-<meta property="og:description" content="旭川5天4夜滑雪全包：4 晚日式公寓單人房、3 天課程、雪票、全套雪具、每天雪場專車。同一位教練全程帶你們這一組，最多 6 人，揪越多人每人越便宜，1 人也開班。">
+<meta property="og:title" content="旭川追雪導滑｜Hokkaido Powder Club">
+<meta property="og:description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑旭川的粉雪、樹林和雪場外。12–2 月 5天4夜（3 天導滑）、3–4 月 7天6夜（5 天導滑），含日式公寓單人房和每日雪場交通，不含雪票雪具。包班 1 人也開，併班 2 人成團，2 人同行每人 ¥298,000 起。">
 <meta property="og:url" content="https://yukiway.com/camp.html">
 <meta property="og:image" content="https://yukiway.com/img/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="旭川5天4夜 滑雪一條龍全包｜Hokkaido Powder Club">
-<meta name="twitter:description" content="旭川5天4夜滑雪全包：4 晚日式公寓單人房、3 天課程、雪票、全套雪具、每天雪場專車。同一位教練全程帶你們這一組，最多 6 人，揪越多人每人越便宜，1 人也開班。">
+<meta name="twitter:title" content="旭川追雪導滑｜Hokkaido Powder Club">
+<meta name="twitter:description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑旭川的粉雪、樹林和雪場外。12–2 月 5天4夜（3 天導滑）、3–4 月 7天6夜（5 天導滑），含日式公寓單人房和每日雪場交通，不含雪票雪具。包班 1 人也開，併班 2 人成團，2 人同行每人 ¥298,000 起。">
 <meta name="twitter:image" content="https://yukiway.com/img/og-image.jpg">
 <script type="application/ld+json">
 {
@@ -289,7 +339,7 @@ footer a{color:#fff}
   ],
   "url": "https://yukiway.com/",
   "image": "https://yukiway.com/img/og-image.jpg",
-  "description": "以北海道旭川為據點的滑雪團隊，提供中文、英文、日文滑雪與單板教學。主打旭川5天4夜滑雪一條龍全包：住宿、3天同一位教練課程、雪票、裝備租借、每日雪場接駁。另有機場接送、雪具寄放保養、北海道包車。",
+  "description": "以北海道旭川為據點的滑雪團隊，提供中文、英文、日文教學。主打旭川追雪導滑：給已經會連續轉彎的人，每天依雪況選雪場，同一位教練帶你滑粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿與每日雪場交通。另有機場接送、旭川住宿、雪板倉儲保養與私人課。",
   "areaServed": {
     "@type": "City",
     "name": "Asahikawa"
@@ -300,7 +350,7 @@ footer a{color:#fff}
     "addressRegion": "Hokkaido",
     "addressCountry": "JP"
   },
-  "priceRange": "¥228,000–¥518,000",
+  "priceRange": "¥188,000–¥788,000",
   "knowsLanguage": [
     "zh-Hant",
     "en",
@@ -337,53 +387,44 @@ footer a{color:#fff}
   "@context": "https://schema.org",
   "@type": "TouristTrip",
   "@id": "https://yukiway.com/camp.html#trip",
-  "name": "旭川5天4夜滑雪一條龍全包",
+  "name": "旭川追雪導滑",
   "url": "https://yukiway.com/camp.html",
   "image": "https://yukiway.com/img/og-image.jpg",
-  "description": "旭川5天4夜滑雪全包：4 晚日式公寓單人房、3 天同一位教練課程（每天 5 小時，聖誕禮物公園 Santa Present Park／神居 Kamui）、雪票、全套雪具、每天雪場專車。1–6 人成班，人越多每人越便宜。機場接送可加購。",
+  "description": "給已經會在綠線連續 S 彎的人（12 歲以上）。每天早上依雪況選雪場，同一位教練帶同一組人（每班最多 6 人，單板雙板同一班）滑粉雪、樹林和雪場外（依各雪場規定從開放閘門進入，不做登山滑雪）。12–2 月 5天4夜（3 天導滑）、3–4 月 7天6夜（5 天導滑），含日式公寓單人房住宿、每日住處⇄雪場交通、如有需要由教練提供雪崩安全裝備。不含雪票（第一天收取每人每天 ¥8,800 預付金代購，多退少補）與雪具。可選包班或併班（2 人成團）。",
   "touristType": [
-    "滑雪新手",
-    "單板新手",
-    "Beginner skiers",
-    "Beginner snowboarders"
+    "中級滑雪者",
+    "粉雪",
+    "Intermediate skiers",
+    "Intermediate snowboarders",
+    "Powder"
   ],
   "itinerary": {
     "@type": "ItemList",
-    "numberOfItems": 5,
+    "numberOfItems": 3,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Day 1：14:00 入住旭川住處、自我介紹、教練課前說明，17:00 試穿雪具"
+        "name": "Day 1：16:00 在旭川住處集合、入住，晚上程度確認和裝備檢查"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Day 2：課程（目標：會煞車、會直滑）"
+        "name": "Day 2–4（7天6夜為 Day 2–6）：每天導滑，雪場依當天雪況決定"
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Day 3：課程（目標：上下纜車、單邊轉彎）"
-      },
-      {
-        "@type": "ListItem",
-        "position": 4,
-        "name": "Day 4：課程（目標：連續轉彎，教練幫你錄影）"
-      },
-      {
-        "@type": "ListItem",
-        "position": 5,
-        "name": "Day 5：10:00 退房"
+        "name": "最後一天：10:00 退房"
       }
     ]
   },
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "JPY",
-    "lowPrice": 228000,
-    "highPrice": 518000,
-    "description": "每人價格，依該班總人數（1–6 人）與淡旺季計算",
+    "lowPrice": 188000,
+    "highPrice": 788000,
+    "description": "每人價格，依全班總人數（1–6 人）、天數（5天4夜／7天6夜）與淡旺季計算",
     "url": "https://yukiway.com/camp.html"
   },
   "provider": {
@@ -400,8 +441,10 @@ footer a{color:#fff}
   <a class="site-nav__brand en" href="en.html">HOKKAIDO POWDER <span>CLUB</span></a>
   <div class="site-nav__right">
     <div class="site-nav__links">
-      <a class="zh" href="https://blog.yukiway.com/blog.html">部落格</a><a class="en" href="https://blog.yukiway.com/blog-en.html">Blog</a>
+      <a class="zh" href="camp.html?lang=zh">追雪行程</a><a class="en" href="camp.html?lang=en">Powder Chase</a>
+      <details class="site-nav__dd zh"><summary>單項服務</summary><div class="site-nav__menu"><a href="custom.html?item=transfer&amp;lang=zh">機場接送</a><a href="custom.html?item=lodging&amp;lang=zh">住宿</a><a href="custom.html?item=storage&amp;lang=zh">倉儲保養</a><a href="custom.html?item=lesson&amp;lang=zh">私人課</a></div></details><details class="site-nav__dd en"><summary>Services</summary><div class="site-nav__menu"><a href="custom.html?item=transfer&amp;lang=en">Airport transfer</a><a href="custom.html?item=lodging&amp;lang=en">Lodging</a><a href="custom.html?item=storage&amp;lang=en">Storage & tuning</a><a href="custom.html?item=lesson&amp;lang=en">Private lessons</a></div></details>
       <a class="zh" href="faq.html">FAQ</a><a class="en" href="faq-en.html">FAQ</a>
+      <a class="zh site-nav__opt" href="https://blog.yukiway.com/blog.html">部落格</a><a class="en site-nav__opt" href="https://blog.yukiway.com/blog-en.html">Blog</a>
       <a class="zh site-nav__acct" href="account.html?lang=zh" aria-label="我的訂單"><svg class="i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="t">我的訂單</span></a><a class="en site-nav__acct" href="account.html?lang=en" aria-label="My bookings"><svg class="i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="t">My bookings</span></a>
       <a class="zh" href="camp.html?lang=en" data-lang-to="en">EN</a><a class="en" href="camp.html?lang=zh" data-lang-to="zh">中文</a>
     </div>
@@ -418,62 +461,40 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
 
 <!-- HERO -->
 <header class="hero">
-  <div class="hero-img" role="img" aria-label="教練在雪場帶學員練習"></div>
+  <img class="hero-img" src="images/powder/asahidake-turn-pink.jpg" width="1200" height="1600" fetchpriority="high" decoding="async" alt="穿粉紅外套的滑雪者在旭岳的藍天下連續轉彎" data-alt-zh="穿粉紅外套的滑雪者在旭岳的藍天下連續轉彎" data-alt-en="Rider in a pink jacket linking turns under a blue sky at Asahidake">
   <div class="wrap">
-    <span class="eyebrow"><span class="zh">旭川・5天4夜・一條龍全包</span><span class="en">Asahikawa · 5 days 4 nights · all-inclusive</span></span>
-    <h1><span class="zh">旭川5天4夜<br>滑雪一條龍全包</span><span class="en">Asahikawa 5-Day<br>All-Inclusive Ski Week</span></h1>
-    <p class="sub"><span class="zh">住宿、課程、雪票、雪具、雪場專車都安排好，你只要人到旭川。同一位教練全程帶你們這一組。</span><span class="en">Lodging, lessons, lift pass, gear and slope shuttle all sorted. Just get to Asahikawa. One instructor stays with your group all week.</span></p>
+    <span class="eyebrow"><span class="zh">旭川・追雪導滑・給已經會連續轉彎的人</span><span class="en">Asahikawa · guided powder days · for riders who can link turns</span></span>
+    <h1><span class="zh">旭川追雪導滑</span><span class="en">Asahikawa<br>Powder Chase</span></h1>
+    <p class="sub"><span class="zh">會滑 S 彎，只是開始。每天早上看雪況，選當天雪最好的雪場，同一位教練帶你滑粉雪、樹林和雪場外，邊滑邊教。</span><span class="en">Linking turns is just the beginning. Each morning we pick the resort with the best snow, and the same instructor takes you into powder, trees and sidecountry, coaching as you go.</span></p>
 
     <div class="price-card">
-      <span class="tag"><span class="zh">2 人同行（同項目）</span><span class="en">2 people, same sport</span></span>
-      <div class="big"><small><span class="zh">淡季每人 </span></small>¥<span data-pr="regular:2"></span><small><span class="en"> each (low season)</span></small></div>
-      <div class="was"><span class="zh">比 1 人報名每人省 ¥<span data-save="regular:2"></span>｜人越多，每人越便宜｜旺季每人 ¥<span data-pr="peak:2"></span></span><span class="en">Each saves ¥<span data-save="regular:2"></span> vs. booking alone · The more of you, the less each pays · Peak season ¥<span data-pr="peak:2"></span> each</span></div>
-      <div class="incl"><span class="zh">1–6 人都能報，人越多每人越便宜。4 晚住宿＋3 天課程＋雪票＋雪具＋雪場專車。</span><span class="en">Book 1–6 people. The more of you, the less each pays. 4 nights + 3 lesson days + lift pass + gear + slope shuttle.</span></div>
-      <a class="btn" href="#book"><span class="zh">查看開班日期與剩餘名額</span><span class="en">See dates &amp; seats left</span></a>
-      <div class="note"><span class="zh">每班 1–6 人・1 人也開班・付訂金即確認</span><span class="en">1–6 per class · runs with 1 · confirmed when you pay the deposit</span></div>
+      <span class="tag"><span class="zh">2 人同行</span><span class="en">2 people</span></span>
+      <div class="big"><small><span class="zh">每人 </span></small>¥<span data-pr="d5:regular:2"></span><small><span class="zh"> 起</span><span class="en"> each, from</span></small></div>
+      <div class="was"><span class="zh">12–2 月 5天4夜（3 天導滑）｜3–4 月 7天6夜（5 天導滑）每人 ¥<span data-pr="d7:regular:2"></span> 起｜人越多，每人越便宜</span><span class="en">Dec–Feb, 5 days 4 nights (3 guided days) · Mar–Apr, 7 days 6 nights (5 guided days) from ¥<span data-pr="d7:regular:2"></span> each · The more of you, the less each pays</span></div>
+      <div class="incl"><span class="zh">含住宿、導滑、每天住處⇄雪場交通、雪崩安全裝備（如有需要）。不含雪票和雪具。</span><span class="en">Includes lodging, guiding, daily transport to the resort and avalanche gear when needed. Lift passes and gear not included.</span></div>
+      <a class="btn" href="#book"><span class="zh">查看日期與剩餘名額</span><span class="en">See dates &amp; seats left</span></a>
+      <div class="note"><span class="zh">每班最多 6 人・包班 1 人也開・併班 2 人成團</span><span class="en">Up to 6 per class · private class runs with 1 · shared class runs with 2+</span></div>
     </div>
   </div>
 </header>
 
-<!-- PAIN -->
+<!-- 怎麼玩 -->
 <section>
   <div class="wrap">
-    <div class="kicker"><span class="zh">為什麼</span><span class="en">The problem</span></div>
-    <h2><span class="zh">第一次滑雪，為什麼大部分人都帶著瘀青回家？</span><span class="en">Why most first-timers go home sore, not skiing</span></h2>
-    <div class="pain">
-      <div><span class="zh">飛到北海道，花了半天租雪具、買雪票、找公車，還沒滑就累了。</span><span class="en">You land in Hokkaido and lose half a day sorting rentals, lift passes and buses.</span></div>
-      <div><span class="zh">報了十幾人的大班課，教練顧不到你，一整天都在跌倒。</span><span class="en">You join a group lesson of 12. The instructor barely sees you. You spend the day on your backside.</span></div>
-      <div><span class="zh">滑完 3 天還不會轉彎，每次都用蹲的「溶」下山。</span><span class="en">Three days later you still can't turn. You snowplough down every run.</span></div>
-      <div><span class="zh">回國後只剩累和擦傷，從此不想再碰滑雪。</span><span class="en">You fly home tired and bruised, and never try again.</span></div>
-    </div>
-    <p class="punch"><span class="zh">問題不是你沒運動神經，是沒有人把「學會」這件事安排好。</span><span class="en">It's not that you're unathletic. Nobody set you up to actually learn.</span></p>
-  </div>
-</section>
-
-<!-- WHY：賣點 -->
-<section class="alt">
-  <div class="wrap">
-    <div class="kicker"><span class="zh">為什麼選這個方案</span><span class="en">Why this week</span></div>
-    <h2><span class="zh">一條龍全包，你只要專心滑雪</span><span class="en">One booking. You just ski.</span></h2>
+    <div class="kicker"><span class="zh">追雪導滑</span><span class="en">How it works</span></div>
+    <h2><span class="zh">每年都來北海道，卻每年都在同一條綠線上？</span><span class="en">Every year in Hokkaido, every year on the same green run?</span></h2>
     <div class="three">
-      <div class="card"><div class="n">All-in</div><h3><span class="zh">全包，不用自己張羅</span><span class="en">Everything's handled</span></h3><p><span class="zh">住宿、3 天課程、3 天雪票、全套雪具、每天住處⇄雪場專車，一次訂好。不用比價、不用排隊租雪具、不用查公車。</span><span class="en">Lodging, 3 lesson days, a 3-day lift pass, full gear and a daily shuttle, booked in one go. No price-comparing, no rental queues, no bus timetables.</span></p></div>
-      <div class="card"><div class="n">1 → 6</div><h3><span class="zh">同一位教練，全程帶同一組人</span><span class="en">One instructor, one group, all week</span></h3><p><span class="zh">每班 1 位教練，最多 6 人，3 天都是同一位教練。他知道你們每個人卡在哪裡，不用每天重新認識一位新教練。</span><span class="en">Each class has one instructor and up to 6 people, the same instructor for all 3 days. They know exactly where each of you is stuck. No new instructor every morning.</span></p></div>
-      <div class="card"><div class="n">−¥<span data-save-short="regular:2"></span></div><h3><span class="zh">揪越多人，每人越便宜</span><span class="en">Bring friends, everyone pays less</span></h3><p><span class="zh">同一班 2 人，每人比 1 人班省 ¥<span data-save="regular:2"></span>；6 人，每人省 ¥<span data-save="regular:6"></span>（淡季）。同一班的每個人都依全班人數計價，別組加入同一班也會一起降價。</span><span class="en">In a class of 2, each of you saves ¥<span data-save="regular:2"></span> versus a class of 1; in a class of 6, each saves ¥<span data-save="regular:6"></span> (low season). Everyone pays by the class total, so you save even when other people join your class.</span></p></div>
-      <div class="card"><div class="n">4</div><h3><span class="zh">4 晚日式公寓單人房，隔壁就是公共澡堂</span><span class="en">4 nights in your own room, bathhouse next door</span></h3><p><span class="zh">每人一間單人房，共用浴室、廚房、客廳。滑完腿痠，走過去就能泡湯，4 晚澡堂券已經包含。</span><span class="en">Everyone gets a private room in a Japanese apartment with shared bath, kitchen and lounge. Sore legs? The public bathhouse is next door, and your 4-night pass is included.</span></p></div>
-      <div class="card"><div class="n">✈</div><h3><span class="zh">機場接送可以加購</span><span class="en">Airport transfer as an add-on</span></h3><p><span class="zh">想自己搭 JR 的人不用多付；想下飛機直接上車，報名時勾選新千歲⇄旭川專車就好。</span><span class="en">Taking the train? You don't pay for a transfer you don't use. Want to step off the plane into a car? Tick the New Chitose ⇄ Asahikawa transfer when you book.</span></p></div>
+      <div class="card"><div class="n">1</div><h3><span class="zh">每天追最好的雪</span><span class="en">Chase the best snow</span></h3><p><span class="zh">每天早上看雪況，選當天雪最好的雪場。雪場不固定，依當天雪況和我們自己的雪況預測決定。</span><span class="en">Each morning we check conditions and pick the resort with the best snow. Resorts aren't fixed; we decide on the day from conditions and our own snow forecast.</span></p></div>
+      <div class="card"><div class="n">2</div><h3><span class="zh">同一位教練，邊滑邊教</span><span class="en">One instructor, coaching as you ride</span></h3><p><span class="zh">同一位教練全程帶同一組人，每班最多 6 人，帶你進樹林和雪場外。單板雙板同一班一起滑。</span><span class="en">The same instructor stays with your group all trip, up to 6 per class, and takes you into the trees and sidecountry. Skiers and snowboarders ride together.</span></p></div>
+      <div class="card"><div class="n">3</div><h3><span class="zh">你只要專心滑</span><span class="en">You just ride</span></h3><p><span class="zh">日式公寓單人房和每天住處⇄雪場交通都包好。如有需要，雪崩安全裝備由教練提供。</span><span class="en">Your own room in a Japanese apartment and daily transport to the resort are handled. Avalanche gear is provided by your instructor when needed.</span></p></div>
+    </div>
+    <div class="cond-box" role="note">
+      <h3><span class="zh">參加條件</span><span class="en">Who it's for</span></h3>
+      <p><span class="zh">能在綠線自己連續 S 彎滑到底，12 歲以上。單板雙板都可以，同一班一起滑。不確定自己的程度？報名時附一段滑行影片，我們幫你判斷。</span><span class="en">You can link turns down a green run on your own, age 12+. Skiers and snowboarders ride together in the same group. Not sure? Add a short riding video when you book and we'll tell you.</span></p>
+      <p class="small"><span class="zh">還不會 S 彎？先上 <a href="custom.html?item=lesson&amp;lang=zh">6 小時私人課</a>，學會再來追雪。</span><span class="en">Can't link turns yet? Take a <a href="custom.html?item=lesson&amp;lang=en">6-hour private lesson</a> first, then come chase powder.</span></p>
     </div>
     <div class="proof">
-      <h3><span class="zh">同一位學員：before → after</span><span class="en">Same student: before → after</span></h3>
-      <div class="ba">
-        <figure>
-          <video src="video/before.mp4" poster="video/before.jpg" autoplay muted loop playsinline preload="metadata"></video>
-          <figcaption>Before<small><span class="zh">上課前</span><span class="en">Before lessons</span></small></figcaption>
-        </figure>
-        <figure>
-          <video src="video/after.mp4" poster="video/after.jpg" autoplay muted loop playsinline preload="metadata"></video>
-          <figcaption>After<small><span class="zh">3 天課程後</span><span class="en">After 3 lesson days</span></small></figcaption>
-        </figure>
-      </div>
+      <figure class="clip"><video muted loop playsinline preload="none" width="720" height="1280" data-inview data-poster="images/powder/powder-pov-poster.jpg" src="images/powder/powder-pov.mp4" aria-label="粉雪第一視角" data-label-zh="粉雪第一視角" data-label-en="First-person powder run"></video><figcaption><span class="zh">粉雪第一視角</span><span class="en">First-person powder run</span></figcaption></figure>
       <div class="review">
         <p><span class="zh">「教練上課很用心，很有經驗，都只需要看一小部分滑行就可以指出我的問題在哪裡，並立刻可以提出精準的練習來修正滑行的錯誤。我覺得這三天的課程是我滑雪生涯中最開心充實也進步最多的一次！真的十分感謝，讓我真的體驗到滑雪的樂趣與進步的成就感。我決定以後每一季都要來！」</span><span class="en">"My instructor was so dedicated and experienced — after watching just a few seconds of my riding, he could pinpoint exactly what was wrong and immediately give me precise drills to fix it. These three days were the happiest, fullest and most improved I've ever been on snow! Thank you so much for letting me truly feel the fun of skiing and the joy of progress. I've decided to come back every season!"</span></p>
         <div class="who"><span class="zh">— D.T，台灣・單板</span><span class="en">— D.T, Taiwan · snowboard (translated from Chinese)</span></div>
@@ -482,43 +503,87 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   </div>
 </section>
 
-<!-- SCHEDULE -->
-<section>
+<!-- 包班／併班 -->
+<section class="alt" id="modes">
   <div class="wrap">
-    <div class="kicker"><span class="zh">5天行程</span><span class="en">Your 5 days</span></div>
-    <h2><span class="zh">每天的練習目標</span><span class="en">Your goal for each day</span></h2>
-    <p class="lead"><span class="zh">以下是大部分完全新手可以達到的進度，實際進度依每個人的狀況調整，教練會配合你的步調。</span><span class="en">Here's what most complete beginners reach each day. Your instructor adjusts to your pace.</span></p>
-    <table class="sched">
-      <thead><tr><th>DAY</th><th><span class="zh">雙板</span><span class="en">Ski</span></th><th><span class="zh">單板</span><span class="en">Snowboard</span></th></tr></thead>
-      <tbody>
-        <tr><td>Day 1</td><td colspan="2"><span class="zh">14:00 入住旭川住處、自我介紹、教練課前說明，17:00 教練帶你去試穿雪具</span><span class="en">Check in at 14:00, meet your instructor and get a briefing; gear fitting at 17:00</span></td></tr>
-        <tr><td>Day 2</td><td><span class="zh">目標：會煞車、會直滑</span><span class="en">Goal: stopping and straight gliding</span><span class="sb"><span class="zh">單板目標：會煞車、後刃落葉飄、打直板</span><span class="en">Snowboard goal: stopping, heel-side falling leaf, straight gliding</span></span></td><td><span class="zh">目標：會煞車、後刃落葉飄、打直板</span><span class="en">Goal: stopping, heel-side falling leaf, straight gliding</span></td></tr>
-        <tr><td>Day 3</td><td><span class="zh">目標：上下纜車、單邊轉彎</span><span class="en">Goal: lifts on/off, single turns</span><span class="sb"><span class="zh">單板目標：單腳上下纜車、站著穿板、前刃落葉飄</span><span class="en">Snowboard goal: one-foot lifts, strapping in standing, toe-side falling leaf</span></span></td><td><span class="zh">目標：單腳上下纜車、站著穿板、前刃落葉飄</span><span class="en">Goal: one-foot lifts, strapping in standing, toe-side falling leaf</span></td></tr>
-        <tr class="goal"><td>Day 4</td><td><span class="zh">目標：連續轉彎，教練幫你錄影</span><span class="en">Goal: linked turns, filmed by your instructor</span><span class="sb"><span class="zh">單板目標：連續換刃，教練幫你錄影</span><span class="en">Snowboard goal: linked edge changes, filmed by your instructor</span></span></td><td><span class="zh">目標：連續換刃，教練幫你錄影</span><span class="en">Goal: linked edge changes, filmed by your instructor</span></td></tr>
-        <tr><td>Day 5</td><td colspan="2"><span class="zh">10:00 退房</span><span class="en">Check out by 10:00</span></td></tr>
-      </tbody>
-    </table>
-    <p class="time"><span class="zh">課程時間：10:00–12:30、13:30–16:00（每天 5 小時）｜上課雪場：聖誕禮物公園 Santa Present Park／神居 Kamui</span><span class="en">Lessons 10:00–12:30 and 13:30–16:00 (5 hours a day) at Santa Present Park / Kamui ski area.</span></p>
-    <p class="time"><span class="zh">Day 1 請在 14:00 前抵達旭川住處集合。加購接機的話，班機請在 10:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Please arrive at your Asahikawa apartment by 14:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 10:30 (the drive takes about 3 hours).</span></p>
-    <p class="time"><span class="zh">有加購機場接送：Day 1 在新千歲機場入境大廳接你，送到旭川住處；Day 5 退房後送你回新千歲機場。</span><span class="en">With the airport transfer: we meet you at New Chitose arrivals on Day 1 and drive you to your apartment; on Day 5 we drive you back after check-out.</span></p>
+    <div class="kicker"><span class="zh">報名方式</span><span class="en">Two ways to join</span></div>
+    <h2><span class="zh">揪朋友，或一個人來</span><span class="en">Bring friends, or come solo</span></h2>
+    <div class="modes">
+      <div class="mode mode-private">
+        <h3><span class="zh">自己揪團（包班）</span><span class="en">Bring your crew (private class)</span></h3>
+        <p><span class="zh">跟朋友一起來，整班只有你們。人越多，每人越便宜。</span><span class="en">Come with friends and the class is just yours. More people, lower price each.</span></p>
+        <a class="btn" href="#book" data-pick-mode="包班"><span class="zh">我要包班</span><span class="en">Book a private class</span></a>
+      </div>
+      <div class="mode mode-shared">
+        <h3><span class="zh">一個人也能來（併班）</span><span class="en">Coming solo? (shared class)</span></h3>
+        <p><span class="zh">跟其他滑雪者同一班，2 人成團；沒成團，訂金全額退。</span><span class="en">Join other riders in a shared class. Runs with 2+ people; if it doesn't run, your deposit is fully refunded.</span></p>
+        <a class="btn" href="#book" data-pick-mode="併班"><span class="zh">我要併班</span><span class="en">Join a shared class</span></a>
+      </div>
+    </div>
+    <p class="time"><span class="zh">併班：出發前 30 天確認是否成團。沒成團的話，可以改到其他梯次、轉成包班（付實際人數的價格），或訂金全額退還。<b>收到成團通知前，請先不要購買不可退的機票。</b>併班由我們先確認程度再寄訂金連結，程度差太多不會排在同一班。</span><span class="en">Shared classes: we confirm 30 days before departure whether the class runs. If it doesn't, you can move to other dates, switch to a private class at the price for the actual number of people, or get your deposit back in full. <b>Please don't buy non-refundable flights until we confirm your class is running.</b> We check your level before sending the deposit link, and we don't put very different levels in the same class.</span></p>
+    <p class="time"><span class="zh">包班報名時可以勾選「歡迎其他人加入這一班」：有勾的班，別人可以用併班加入，人數越多，全班每人越便宜。</span><span class="en">When you book a private class you can tick "Others are welcome to join this class". Others can then join as a shared booking, and the more riders, the less everyone pays.</span></p>
   </div>
 </section>
 
-<!-- INCLUDED -->
+<!-- 行程 -->
+<section>
+  <div class="wrap">
+    <div class="kicker"><span class="zh">行程</span><span class="en">Itinerary</span></div>
+    <h2><span class="zh">兩種天數，依梯次決定</span><span class="en">Two trip lengths, set by the dates</span></h2>
+    <div class="sched2">
+      <table class="sched">
+        <thead><tr><th colspan="2"><span class="zh">12–2 月・5天4夜（3 天導滑）</span><span class="en">Dec–Feb · 5 days 4 nights (3 guided days)</span></th></tr></thead>
+        <tbody>
+          <tr><td>Day 1</td><td><span class="zh">16:00 在旭川住處集合、入住，晚上程度確認和裝備檢查</span><span class="en">16:00 meet and check in at the Asahikawa apartment; level and gear check in the evening</span></td></tr>
+          <tr class="goal"><td>Day 2–4</td><td><span class="zh">每天導滑（雪場依當天雪況決定）</span><span class="en">Guided riding every day (resort chosen by conditions)</span></td></tr>
+          <tr><td>Day 5</td><td><span class="zh">10:00 退房</span><span class="en">Check out by 10:00</span></td></tr>
+        </tbody>
+      </table>
+      <table class="sched">
+        <thead><tr><th colspan="2"><span class="zh">3–4 月・7天6夜（5 天導滑）</span><span class="en">Mar–Apr · 7 days 6 nights (5 guided days)</span></th></tr></thead>
+        <tbody>
+          <tr><td>Day 1</td><td><span class="zh">16:00 在旭川住處集合、入住，晚上程度確認和裝備檢查</span><span class="en">16:00 meet and check in at the Asahikawa apartment; level and gear check in the evening</span></td></tr>
+          <tr class="goal"><td>Day 2–6</td><td><span class="zh">每天導滑（雪場依當天雪況決定）</span><span class="en">Guided riding every day (resort chosen by conditions)</span></td></tr>
+          <tr><td>Day 7</td><td><span class="zh">10:00 退房</span><span class="en">Check out by 10:00</span></td></tr>
+        </tbody>
+      </table>
+    </div>
+    <p class="time"><span class="zh">會帶大家進雪場外（off-piste、sidecountry），但不做登山滑雪；依各雪場規定從開放的閘門（gate）進入，是否進入由教練依當天雪況判斷。報到時需簽署風險同意書。不保證一定有粉雪。</span><span class="en">We ride off-piste and sidecountry, but no ski touring. We enter through open gates as each resort allows, and the instructor decides on the day whether conditions are right. You'll sign a risk waiver at check-in. Powder isn't guaranteed.</span></p>
+
+    <h3 class="sub-h"><span class="zh">可能會去的雪場</span><span class="en">Where we might ride</span></h3>
+    <p class="time" style="margin-top:0"><span class="zh">每天依雪況選擇，不固定。</span><span class="en">Picked each day by conditions, not fixed.</span></p>
+    <ul class="resorts">
+      <li><b><span class="zh">神居（Kamui）</span><span class="en">Kamui</span></b><span class="zh">樹林和未壓雪道</span><span class="en">Trees and ungroomed runs</span></li>
+      <li><b><span class="zh">旭岳</span><span class="en">Asahidake</span></b><span class="zh">大雪山的乾粉雪</span><span class="en">Dry Daisetsuzan powder</span></li>
+      <li><b><span class="zh">黑岳</span><span class="en">Kurodake</span></b><span class="zh">層雲峽的陡坡和粉雪</span><span class="en">Steep slopes and powder at Sounkyo</span></li>
+      <li><b><span class="zh">富良野</span><span class="en">Furano</span></b><span class="zh">長雪道和粉雪</span><span class="en">Long runs and powder</span></li>
+      <li><b><span class="zh">聖誕禮物公園</span><span class="en">Santa Present Park</span></b><span class="zh">公園和地形練習</span><span class="en">Park and terrain practice</span></li>
+      <li><b><span class="zh">比布</span><span class="en">Pippu</span></b><span class="zh">小而安靜，下雪後的隱藏粉雪</span><span class="en">Small and quiet, with hidden powder after a snowfall</span></li>
+    </ul>
+    <p class="time"><span class="zh">Day 1 請在 16:00 前抵達旭川住處集合。加購接機的話，班機請在 12:30 前降落新千歲機場（車程約 3 小時）。有加購機場接送：Day 1 在新千歲機場入境大廳接你，送到旭川住處；最後一天退房後送你回新千歲機場。</span><span class="en">Please arrive at your Asahikawa apartment by 16:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 12:30 (the drive takes about 3 hours). With the airport transfer, we meet you at New Chitose arrivals on Day 1 and drive you to the apartment, and on the last day we drive you back after check-out.</span></p>
+  </div>
+</section>
+
+<!-- 包含／不含 -->
 <section class="alt">
   <div class="wrap">
     <div class="kicker"><span class="zh">方案內容</span><span class="en">What's included</span></div>
-    <h2><span class="zh">你只要人到旭川就好</span><span class="en">Just get to Asahikawa</span></h2>
+    <h2><span class="zh">包含什麼、不含什麼</span><span class="en">What's in, what's not</span></h2>
     <div class="inc-grid">
       <div>
         <ul class="inc">
-          <li><div><b><span class="zh">4 晚住宿・日式公寓單人房</span><span class="en">4 nights · private single room</span></b><span class="zh">共用浴室、廚房、客廳，隔壁就是日式公共澡堂</span><span class="en">Japanese apartment with shared bath, kitchen and lounge; public bathhouse next door</span></div></li>
-          <li><div><b><span class="zh">3 天課程・每天 5 小時</span><span class="en">3 lesson days · 5 hours a day</span></b><span class="zh">1 位教練最多帶 6 人，3 天同一位教練</span><span class="en">One instructor for up to 6, the same all week</span></div></li>
-          <li><div><b><span class="zh">3 天雪票</span><span class="en">3-day lift pass</span></b><span class="zh">聖誕禮物公園／神居</span><span class="en">Santa Present Park / Kamui</span></div></li>
-          <li><div><b><span class="zh">3 天全套雪具租借</span><span class="en">3-day full gear rental</span></b><span class="zh">雪板、雪靴、安全帽、雪鏡、手套、雪衣、雪褲</span><span class="en">Skis or board, boots, helmet, goggles, gloves, jacket and pants</span></div></li>
-          <li><div><b><span class="zh">每天住處 ⇄ 雪場專車</span><span class="en">Daily shuttle to and from the slopes</span></b></div></li>
+          <li><div><b><span class="zh">住宿・日式公寓單人房（5天4夜＝4 晚／7天6夜＝6 晚）</span><span class="en">Lodging · private single room (4 nights for 5 days / 6 nights for 7 days)</span></b><span class="zh">3 人共用一間套房，共用浴室、廚房、客廳</span><span class="en">Three rooms share one apartment, with a shared bathroom, kitchen and lounge</span></div></li>
+          <li><div><b><span class="zh">導滑（5天4夜＝3 天／7天6夜＝5 天）</span><span class="en">Guiding (3 days for 5 days / 5 days for 7 days)</span></b><span class="zh">同一位教練全程帶同一組人，每班最多 6 人</span><span class="en">The same instructor with the same group all trip, up to 6 per class</span></div></li>
+          <li><div><b><span class="zh">住處 ⇄ 雪場交通（每個導滑日）</span><span class="en">Transport to and from the resort (every guided day)</span></b><span class="zh">每天依雪況選雪場</span><span class="en">To whichever resort has the best snow</span></div></li>
+          <li><div><b><span class="zh">雪崩安全裝備</span><span class="en">Avalanche safety gear</span></b><span class="zh">如有需要，由教練提供 beacon、鏟子、探測桿</span><span class="en">Beacon, shovel and probe, provided by your instructor when needed</span></div></li>
         </ul>
-        <p class="exc"><span class="zh">不含：機場接送（可加購）、早午晚餐、機票、旅平險（需涵蓋滑雪）。住處有廚房，附近也有很多旭川在地餐廳。</span><span class="en">Not included: airport transfer (available as an add-on), meals, flights, travel insurance (must cover skiing/snowboarding). The apartment has a kitchen and local restaurants are close by.</span></p>
+        <h3 class="sub-h"><span class="zh">不含</span><span class="en">Not included</span></h3>
+        <ul class="exc-list">
+          <li><b><span class="zh">雪票</span><span class="en">Lift passes</span></b><span class="zh">每天雪場不同。第一天教練收取雪票預付金每人每天 ¥<span data-lift="1"></span>（5天4夜共 ¥<span data-lift="3"></span>、7天6夜共 ¥<span data-lift="5"></span>），代購當天雪票，多退少補。</span><span class="en">We ride a different resort each day. On Day 1 your instructor collects a prepayment of ¥<span data-lift="1"></span> per person per guided day (¥<span data-lift="3"></span> for 5 days, ¥<span data-lift="5"></span> for 7 days), buys each day's pass and settles up at the end.</span></li>
+          <li><b><span class="zh">雪具</span><span class="en">Gear</span></b><span class="zh">需要租雪具（含粉雪板）的話，我們可以推薦旭川的租借店。</span><span class="en">If you need to rent gear (powder boards and skis included), we can recommend rental shops in Asahikawa.</span></li>
+          <li><b><span class="zh">機場接送</span><span class="en">Airport transfer</span></b><span class="zh">可加購，見下方。</span><span class="en">Available as an add-on, see below.</span></li>
+          <li><b><span class="zh">餐食、機票、旅平險</span><span class="en">Meals, flights, travel insurance</span></b><span class="zh">旅平險需涵蓋滑雪及雪場外滑行。住處有廚房，附近也有很多旭川在地餐廳。</span><span class="en">Insurance must cover skiing or snowboarding, including off-piste. The apartment has a kitchen and local restaurants are close by.</span></li>
+        </ul>
       </div>
       <div class="photos">
         <img src="img/room.jpg" alt="日式公寓"><div class="cap"><span class="zh">日式公寓住宿</span><span class="en">Your Japanese apartment</span></div>
@@ -529,33 +594,21 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
 
     <div class="addon">
       <h3><span class="zh">加購：機場接送</span><span class="en">Add-on: airport transfer</span></h3>
-      <p><span class="zh">新千歲機場 ⇄ 旭川住處專車，接機和送機可以分開加購。價格是一台車、單程的價格：1–3 人小車 ¥<span data-xfer="small"></span>，4–6 人大車 ¥<span data-xfer="large"></span>。夜間航班（22:00–05:00）每趟加收 ¥<span data-xfer="nightSurcharge"></span>，我們會另外跟你確認。接送費用會算進報價和總價。</span><span class="en">Private transfer between New Chitose Airport and your Asahikawa apartment; add the arrival and departure legs separately. Prices are per vehicle, one way: ¥<span data-xfer='small'></span> for 1–3 people, ¥<span data-xfer='large'></span> for 4–6. Night flights (22:00–05:00) are +¥<span data-xfer='nightSurcharge'></span> per leg; we'll confirm that with you separately. The transfer is added to your quote and total.</span></p>
-      <p><span class="zh">Day 1 請在 14:00 前抵達旭川住處集合。加購接機的話，班機請在 10:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Please arrive at your Asahikawa apartment by 14:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 10:30 (the drive takes about 3 hours).</span></p>
+      <p><span class="zh">新千歲機場 ⇄ 旭川住處專車，接機和送機可以分開加購。價格是一台車、單程的價格：1–3 人 ¥<span data-xfer="small"></span>，4–6 人 ¥<span data-xfer="large"></span>。夜間航班（22:00–05:00）每趟加收 ¥<span data-xfer="nightSurcharge"></span>，我們會另外跟你確認。接送費用會算進報價和總價。</span><span class="en">Private transfer between New Chitose Airport and your Asahikawa apartment; add the arrival and departure legs separately. Prices are per vehicle, one way: ¥<span data-xfer="small"></span> for 1–3 people, ¥<span data-xfer="large"></span> for 4–6. Night flights (22:00–05:00) are +¥<span data-xfer="nightSurcharge"></span> per leg; we'll confirm that with you separately. The transfer is added to your quote and total.</span></p>
+      <p><span class="zh">Day 1 請在 16:00 前抵達旭川住處集合。加購接機的話，班機請在 12:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Please arrive at your Asahikawa apartment by 16:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 12:30 (the drive takes about 3 hours).</span></p>
     </div>
-
-    <h2 style="margin-top:48px;font-size:24px"><span class="zh">每位報名者都有的贈品</span><span class="en">Included for everyone</span></h2>
-    <table class="bonus">
-      <tr><td><span class="zh">新手禮包：滑雪用毛帽＋滑雪機能襪，帶回家</span><span class="en">Starter pack: ski beanie + technical ski socks, yours to keep</span></td><td><span class="zh">不用為了一趟旅行專程買裝備</span><span class="en">No buying gear for one trip</span></td></tr>
-      <tr><td><span class="zh">隔壁公共澡堂 4 晚泡湯券</span><span class="en">4-night public bathhouse pass</span></td><td><span class="zh">滑完腿痠直接泡，體驗日本在地文化</span><span class="en">Soak sore legs the Japanese way</span></td></tr>
-      <tr><td><span class="zh">行前線上課：在家先練的 3 支暖身影片</span><span class="en">Pre-trip: 3 warm-up videos</span></td><td><span class="zh">第一天上課會輕鬆很多</span><span class="en">Day 1 gets much easier</span></td></tr>
-      <tr><td><span class="zh">教練拍攝＋剪好的結業影片</span><span class="en">Instructor-filmed, edited camp video</span></td><td><span class="zh">留下你第一次滑下山的樣子，直接發 IG</span><span class="en">Your first run, ready for Instagram</span></td></tr>
-      <tr><td><span class="zh">結業技術報告＋下一步建議</span><span class="en">Skills report + next steps</span></td><td><span class="zh">回國後知道怎麼繼續練</span><span class="en">Know how to keep improving</span></td></tr>
-      <tr><td><span class="zh">HPC 雪板倉儲首年 9 折、太空艙／站前套房 95 折</span><span class="en">10% off HPC board storage; 5% off capsule / station-front suite</span></td><td><span class="zh">下次來更方便</span><span class="en">For your next trip</span></td></tr>
-    </table>
   </div>
 </section>
 
-
-<!-- PRICE：每人省多少 -->
+<!-- 價格 -->
 <section>
   <div class="wrap">
     <div class="kicker"><span class="zh">價格</span><span class="en">Price</span></div>
     <h2><span class="zh">揪越多人，每人越便宜</span><span class="en">The more of you, the less each pays</span></h2>
-    <p class="lead"><span class="zh">價格是每人的價格，依「該班的總人數」計算：同一班的每個人，不管是一起報名還是各自報名，都照這一班的總人數計價，同一班最多 6 人，單板班和雙板班分開計算。報名時先依目前人數給你暫定價格，之後同一班每多一位同學付訂金，全班一起降價。含 4 晚住宿、3 天課程、雪票、雪具、雪場專車、新手禮包和澡堂券。</span><span class="en">Prices are per person, based on the total number of students in your class: everyone in a class pays the same price, whether they booked together or separately, with up to 6 per class. Ski and snowboard classes are counted separately. You get a provisional price when you book, and every time another student pays a deposit for your class, everyone's price drops. Includes 4 nights&#39; lodging, 3 lesson days, lift pass, gear, slope shuttle, starter pack and bathhouse pass.</span></p>
-    <p class="disc-note"><span class="zh">⚠️ 單板和雙板教學內容不同，不能同班上課。同行的人如果有人學單板、有人學雙板，會分成兩班、由兩位教練分別教學，價格依各班人數分別計算。</span><span class="en">⚠️ Skiing and snowboarding are taught separately and can't share a class. If your group has both skiers and snowboarders, you'll be split into two classes with two instructors, and each class is priced by its own number of students.</span></p>
+    <p class="lead"><span class="zh">價格是每人的價格，依「該班的總人數」計算：同一班的每個人，不管是一起報名還是各自報名，都照這一班的總人數計價，單板雙板合併計算，同一班最多 6 人。報名時先依目前人數給你暫定價格，之後同一班每多一位同學付訂金，全班一起降價。</span><span class="en">Prices are per person, based on the total number of riders in your class, skiers and snowboarders counted together: everyone in a class pays the same price, whether they booked together or separately, with up to 6 per class. You get a provisional price when you book, and every time another rider pays a deposit for your class, everyone's price drops.</span></p>
     <div class="ptables" id="ptables"></div>
-    <p class="time"><span class="zh">機場接送不含，可在報名時加購。訂金每人 ¥<span data-deposit></span>，付了就確認。</span><span class="en">Airport transfer not included; add it when you book. Deposit ¥<span data-deposit></span> per person; paying it confirms your booking.</span></p>
-    <p style="margin-top:18px"><a class="btn" href="#book"><span class="zh">查看開班日期與剩餘名額</span><span class="en">See dates &amp; seats left</span></a></p>
+    <p class="time"><span class="zh">不含雪票（第一天收取預付金每人每天 ¥<span data-lift="1"></span>，多退少補）、雪具和機場接送。訂金每人 ¥<span data-deposit></span>，付了就確認（併班要等成團確認）。</span><span class="en">Lift passes (¥<span data-lift="1"></span> per person per guided day, prepaid on Day 1 and settled at the end), gear and airport transfer are not included. Deposit ¥<span data-deposit></span> per person; paying it confirms your booking (shared classes run once confirmed).</span></p>
+    <p style="margin-top:18px"><a class="btn" href="#book"><span class="zh">查看日期與剩餘名額</span><span class="en">See dates &amp; seats left</span></a></p>
   </div>
 </section>
 
@@ -564,17 +617,26 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   <div class="wrap">
     <div class="kicker"><span class="zh">名額有限</span><span class="en">Limited seats</span></div>
     <h2><span class="zh">選一個日期，剩下的交給我們</span><span class="en">Pick a date. We handle the rest.</span></h2>
-    <p class="lead"><span class="zh">每班 1 位教練、最多 6 人，單板班和雙板班分開。同項目的班滿了才開下一班。1 人也開班，付訂金就確認。</span><span class="en">One instructor and up to 6 people per class, with separate ski and snowboard classes. A new class of the same sport opens only when one fills. We run with just 1, and you're confirmed when you pay the deposit.</span></p>
-    <p class="disc-note"><span class="zh">⚠️ 單板和雙板教學內容不同，不能同班上課。同行的人如果有人學單板、有人學雙板，會分成兩班、由兩位教練分別教學，價格依各班人數分別計算。</span><span class="en">⚠️ Skiing and snowboarding are taught separately and can't share a class. If your group has both skiers and snowboarders, you'll be split into two classes with two instructors, and each class is priced by its own number of students.</span></p>
+    <p class="lead"><span class="zh">每班 1 位教練、最多 6 人，單板雙板同一班。包班 1 人也開班；併班 2 人成團。</span><span class="en">One instructor and up to 6 riders per class, skiers and snowboarders together. Private classes run with 1; shared classes run with 2 or more.</span></p>
     <div class="booked" id="booked" hidden></div>
     <div class="months" id="months" role="tablist"></div>
     <p class="mcount" id="mcount"></p>
     <div class="dates" id="dates"></div>
-    <p class="time"><span class="zh">標示「旺季」的日期適用旺季價格。</span><span class="en">Dates marked "Peak" use peak-season prices.</span></p>
+    <p class="time"><span class="zh">標示「旺季」的日期適用旺季價格。「併班」顯示的是目前可以加入的班的人數。</span><span class="en">Dates marked "Peak" use peak-season prices. "Shared" shows how many riders are in a class you can join.</span></p>
 
     <form class="form-box" id="leadForm" novalidate>
       <h3 style="margin:0 0 4px;font-size:21px"><span class="zh">填表報名，24 小時內寄出訂金付款連結</span><span class="en">Book now — deposit link within 24 hours</span></h3>
-      <p style="margin:0 0 18px;color:var(--muted);font-size:14px"><span class="zh">我們確認名額和教練後，24 小時內寄出訂金付款連結。1 人也開班，付訂金就確認。</span><span class="en">We'll confirm seats and instructors and email your deposit link within 24 hours. Classes run even for 1 person, and paying the deposit confirms your booking.</span></p>
+      <p style="margin:0 0 18px;color:var(--muted);font-size:14px"><span class="zh">我們確認名額、教練（併班會先確認程度）後，24 小時內寄出訂金付款連結。</span><span class="en">We'll confirm seats and your instructor (and, for shared classes, your level) and email your deposit link within 24 hours.</span></p>
+
+      <div class="field">
+        <label><span class="zh">報名方式</span><span class="en">How are you joining?</span> <span class="req">*</span></label>
+        <div class="seg seg-mode">
+          <label><input type="radio" name="mode" value="包班"><span><b><span class="zh">自己揪團（包班）</span><span class="en">Bring your crew (private class)</span></b><small><span class="zh">整班只有你們</span><span class="en">The class is just yours</span></small></span></label>
+          <label><input type="radio" name="mode" value="併班"><span><b><span class="zh">一個人也能來（併班）</span><span class="en">Coming solo? (shared class)</span></b><small><span class="zh">跟其他人同一班，2 人成團</span><span class="en">Ride with others, runs with 2+</span></small></span></label>
+        </div>
+      </div>
+      <label class="chk-line" id="openWrap" hidden><input type="checkbox" id="open" name="open"> <span><span class="zh">歡迎其他人加入這一班（人數越多，全班每人越便宜）</span><span class="en">Others are welcome to join this class (the more riders, the less everyone pays)</span></span></label>
+      <div class="shared-note" id="sharedNote" hidden><span class="zh">⚠️ 併班出發前 30 天確認是否成團。<b>收到成團通知前，請先不要購買不可退的機票。</b>沒成團可以改期、轉包班，或訂金全額退還。</span><span class="en">⚠️ We confirm 30 days before departure whether shared classes run. <b>Please don't buy non-refundable flights until we confirm your class is running.</b> If it doesn't run, you can change dates, switch to a private class, or get your deposit back in full.</span></div>
 
       <div class="grid2">
         <div class="field">
@@ -588,7 +650,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
       </div>
 
       <div class="field">
-        <label for="date"><span class="zh">開班日期</span><span class="en">Camp dates</span> <span class="req">*</span></label>
+        <label for="date"><span class="zh">梯次</span><span class="en">Trip dates</span> <span class="req">*</span></label>
         <select id="date" name="date" required></select>
       </div>
 
@@ -598,11 +660,11 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
           <select id="adults" name="adults"><option>0</option><option>1</option><option selected>2</option><option>3</option><option>4</option><option>5</option><option>6</option><option value="7">7+</option></select>
         </div>
         <div class="field">
-          <label for="children"><span class="zh">小孩幾位（10–17 歲）</span><span class="en">Children (10–17)</span></label>
+          <label for="children"><span class="zh">小孩幾位（12–17 歲）</span><span class="en">Children (12–17)</span></label>
           <select id="children" name="children"><option selected>0</option><option>1</option><option>2</option><option>3</option><option>4</option><option>5</option><option>6</option></select>
         </div>
       </div>
-      <p class="hint" style="margin:-8px 0 14px"><span class="zh">每班最多 6 人，僅限 10 歲以上。</span><span class="en">Up to 6 per class, ages 10 and up.</span></p>
+      <p class="hint" style="margin:-8px 0 14px"><span class="zh">每班最多 6 人，僅限 12 歲以上。</span><span class="en">Up to 6 per class, ages 12 and up.</span></p>
 
       <div id="overBox" class="over" style="display:none">
         <b><span class="zh">7 人以上請傳訊息給我們，我們會安排同日期兩班並另外報價</span><span class="en">7 or more? Message us and we'll set up two classes on the same dates with a custom quote</span></b>
@@ -614,26 +676,35 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
 
       <div id="people"></div>
 
+      <div class="field">
+        <label><span class="zh">想加強什麼（可複選）</span><span class="en">What do you want to work on? (pick any)</span></label>
+        <div class="checks" id="focus"></div>
+      </div>
+      <div class="field">
+        <label for="video"><span class="zh">滑行影片連結（選填）</span><span class="en">Riding video link (optional)</span></label>
+        <input id="video" name="video" type="url" inputmode="url" placeholder="https://youtu.be/… / Google Drive / Instagram">
+        <p class="hint" style="margin:4px 0 0"><span class="zh">不確定程度的話，附一段 10–30 秒的滑行影片，我們幫你判斷。</span><span class="en">Not sure about your level? A 10–30 second clip helps us check.</span></p>
+      </div>
+
       <div class="xfer" id="xfer">
         <h4><span class="zh">機場接送（加購・選填）</span><span class="en">Airport transfer (optional add-on)</span></h4>
-        <p class="hint" style="margin:0"><span class="zh">1–3 人小車單程 ¥<span data-xfer="small"></span>、4–6 人大車單程 ¥<span data-xfer="large"></span>。夜間航班加收 ¥<span data-xfer="nightSurcharge"></span>，我們會另外確認。</span><span class="en">¥<span data-xfer="small"></span> one way for 1–3 people, ¥<span data-xfer="large"></span> for 4–6. Night flights are +¥<span data-xfer="nightSurcharge"></span>; we&#39;ll confirm that separately.</span></p>
+        <p class="hint" style="margin:0"><span class="zh">一台車單程：1–3 人 ¥<span data-xfer="small"></span>、4–6 人 ¥<span data-xfer="large"></span>。夜間航班加收 ¥<span data-xfer="nightSurcharge"></span>，我們會另外確認。</span><span class="en">Per vehicle, one way: ¥<span data-xfer="small"></span> for 1–3 people, ¥<span data-xfer="large"></span> for 4–6. Night flights are +¥<span data-xfer="nightSurcharge"></span>; we'll confirm that separately.</span></p>
         <label class="chk"><input type="checkbox" id="xArrOn"> <span class="zh">接機：新千歲機場 → 旭川</span><span class="en">Arrival: New Chitose → Asahikawa</span></label>
         <div class="leg" id="xArr">
           <div class="field"><label for="xArrFlight"><span class="zh">班機號碼</span><span class="en">Flight number</span></label><input id="xArrFlight" placeholder="CI130" autocapitalize="characters"></div>
           <div class="field"><label for="xArrDate"><span class="zh">抵達日期</span><span class="en">Arrival date</span></label><input id="xArrDate" type="date"></div>
           <div class="field"><label for="xArrTime"><span class="zh">抵達時間</span><span class="en">Arrival time</span></label><input id="xArrTime" type="time"></div>
         </div>
-        <p class="late" id="xLate">⚠️ <span class="zh">Day 1 請在 14:00 前抵達旭川住處集合。加購接機的話，班機請在 10:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Please arrive at your Asahikawa apartment by 14:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 10:30 (the drive takes about 3 hours).</span></p>
+        <p class="late" id="xLate">⚠️ <span class="zh">Day 1 請在 16:00 前抵達旭川住處集合。加購接機的話，班機請在 12:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Please arrive at your Asahikawa apartment by 16:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 12:30 (the drive takes about 3 hours).</span></p>
         <label class="chk"><input type="checkbox" id="xDepOn"> <span class="zh">送機：旭川 → 新千歲機場</span><span class="en">Departure: Asahikawa → New Chitose</span></label>
         <div class="leg" id="xDep">
           <div class="field"><label for="xDepFlight"><span class="zh">班機號碼</span><span class="en">Flight number</span></label><input id="xDepFlight" placeholder="CI131" autocapitalize="characters"></div>
           <div class="field"><label for="xDepDate"><span class="zh">起飛日期</span><span class="en">Departure date</span></label><input id="xDepDate" type="date"></div>
           <div class="field"><label for="xDepTime"><span class="zh">起飛時間</span><span class="en">Departure time</span></label><input id="xDepTime" type="time"></div>
         </div>
-        <p class="hint" style="margin:6px 0 0"><span class="zh">Day 1 請在 14:00 前抵達旭川住處集合。加購接機的話，班機請在 10:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Please arrive at your Asahikawa apartment by 14:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 10:30 (the drive takes about 3 hours).</span></p>
+        <p class="hint" style="margin:6px 0 0"><span class="zh">Day 1 請在 16:00 前抵達旭川住處集合。加購接機的話，班機請在 12:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Please arrive at your Asahikawa apartment by 16:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 12:30 (the drive takes about 3 hours).</span></p>
       </div>
 
-      <div class="mixwarn" id="mixWarn"><span class="zh">⚠️ 你的報名有單板也有雙板，會分成兩班上課，價格依各班人數分別計算</span><span class="en">⚠️ Your group has both skiers and snowboarders, so you'll be in two separate classes, each priced by its own number of students</span></div>
       <div class="sumline" id="sumline"></div>
       <input class="hp" name="website" tabindex="-1" autocomplete="off">
       <label class="optin" style="display:flex;gap:8px;align-items:flex-start;font-size:13.5px;color:#4a5a69;margin:4px 0 12px;font-weight:400;cursor:pointer"><input type="checkbox" name="optin" checked style="margin-top:4px;width:auto"><span><span class="zh">我願意收到開放預約與優惠通知（隨時可以取消）</span><span class="en">Email me when new dates open and about offers (unsubscribe anytime)</span></span></label>
@@ -649,10 +720,10 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
 <section>
   <div class="wrap">
     <div class="kicker"><span class="zh">加購</span><span class="en">Add-ons</span></div>
-    <h2 style="font-size:24px"><span class="zh">想要更多？可以加購</span><span class="en">Want more? Add-ons</span></h2>
+    <h2 style="font-size:24px"><span class="zh">想要更多？可以詢問</span><span class="en">Want more? Just ask</span></h2>
     <div class="three">
-      <div class="card"><h3><span class="zh">多加一天課</span><span class="en">An extra lesson day</span></h3></div>
-      <div class="card"><h3><span class="zh">升級 1:1 私人課</span><span class="en">Upgrade to 1:1 private</span></h3></div>
+      <div class="card"><h3><span class="zh">多加一天導滑</span><span class="en">An extra guided day</span></h3></div>
+      <div class="card"><h3><span class="zh">升級 1:1 私人導滑</span><span class="en">Upgrade to 1:1 private guiding</span></h3></div>
       <div class="card"><h3><span class="zh">富良野／美瑛觀光包車</span><span class="en">Furano / Biei sightseeing charter</span></h3></div>
     </div>
   </div>
@@ -664,25 +735,31 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     <div class="kicker">FAQ</div>
     <h2><span class="zh">常見問題</span><span class="en">Questions</span></h2>
     <div class="faq">
-      <details><summary><span class="zh">完全沒滑過可以報嗎？</span><span class="en">I've never skied. Can I join?</span></summary><p><span class="zh">可以，這個方案就是為完全新手設計的。教練會從怎麼穿雪靴開始教。</span><span class="en">Yes. It's built for complete beginners. Your instructor starts from putting on your boots.</span></p></details>
-      <details><summary><span class="zh">一個人可以報嗎？</span><span class="en">Can I book on my own?</span></summary><p><span class="zh">可以，1 人就開班，付訂金就確認，不用等湊人。1 人班每人 ¥<span data-pr="regular:1"></span>（淡季）；同一班有其他人加入，或揪朋友一起，每人都會便宜很多。</span><span class="en">Yes. We run with just 1, and you're confirmed as soon as you pay the deposit. No waiting for others. A class of 1 is ¥<span data-pr="regular:1"></span> (low season); when others join your class, or you bring friends, everyone pays much less.</span></p></details>
-      <details><summary><span class="zh">價格怎麼依人數計算？</span><span class="en">How does the number of people affect the price?</span></summary><p><span class="zh">依該班的總人數計算每人價格：同一班的每個人，不管是不是一起報名，都照這一班的總人數計價，人越多每人越便宜，例如淡季 3 人班每人 ¥<span data-pr="regular:3"></span>、6 人班每人 ¥<span data-pr="regular:6"></span>。單板班和雙板班分開計算。報名時先依「這一班目前已付訂金的人數＋你們的人數」給你暫定價格；之後同一班每多一位同學付訂金，全班一起降價，我們會寄信通知你。完整價目表在上方。</span><span class="en">The per-person price depends on the total number of students in your class. Everyone in a class pays the same price, whether they booked together or not, and the more students, the less each pays: in low season, ¥<span data-pr="regular:3"></span> each in a class of 3 and ¥<span data-pr="regular:6"></span> each in a class of 6. Ski and snowboard classes are counted separately. When you book, you get a provisional price based on the students who have already paid a deposit for that class plus your group; every time another student pays a deposit, the whole class's price drops and we'll email you. See the full table above.</span></p></details>
-      <details><summary><span class="zh">一班最多幾人？</span><span class="en">How many per class?</span></summary><p><span class="zh">每班 1 位教練、合計最多 6 人。7 人以上請傳訊息給我們，我們會安排同日期兩班並另外報價。</span><span class="en">One instructor and up to 6 people in total. 7 or more? Message us and we'll set up two classes on the same dates with a custom quote.</span></p></details>
-      <details><summary><span class="zh">報名後人數可以變動嗎？</span><span class="en">Can our group size change after booking?</span></summary><p><span class="zh">可以。加人要同一班還有名額，請傳訊息給我們。每人價格一律依該班的總人數（已付訂金的人）計算：有人加入時（你們加人，或別組的人報名同一班），新加入的人付訂金後，全班的價格自動調降；如果你已經付清尾款，我們會退還差額。有人取消時，取消的人依取消規定退款，其餘的人依剩下的總人數重新計算，價格可能調高，差額併入尾款；已經付清尾款的人不會再追加收費。</span><span class="en">Yes. To add someone, your class needs a free seat; just message us. The per-person price is always based on the total number of students in your class who have paid a deposit. When someone joins (from your group or another booking), the whole class's price drops once they pay their deposit; if you've already paid in full, we refund the difference. If someone cancels, their refund follows the cancellation terms and everyone else is recalculated at the new class total, which may raise the price, with the difference added to the balance. If you've already paid in full, you won't be charged more.</span></p></details>
-      <details><summary><span class="zh">同行有人學單板、有人學雙板，可以一起上課嗎？</span><span class="en">Can skiers and snowboarders in our group take lessons together?</span></summary><p><span class="zh">不行。單板和雙板的教學內容完全不同，一起上課會互相拖慢進度，所以會分成兩班、由兩位教練分別教學。價格依各班的人數分別計算，例如 2 人一起報名、1 人單板 1 人雙板，就是單板班 1 人、雙板班 1 人，各自是單人價。如果想讓價格便宜一點，建議同行的人選同一個項目，或各自找同項目的朋友一起報名。</span><span class="en">No. Skiing and snowboarding are taught completely differently, and mixing them slows everyone down, so you'll be split into two classes with two instructors. Each class is priced by its own number of students: for example, a group of 2 with one skier and one snowboarder becomes two classes of 1, each at the single-person price. To pay less, choose the same sport, or each bring friends who'll do the same sport.</span></p></details>
-      <details><summary><span class="zh">機場接送怎麼加購？</span><span class="en">How do I add an airport transfer?</span></summary><p><span class="zh">報名表單上可以勾選接機、送機，填班機號碼和時間就好。新千歲機場⇄旭川住處，1–3 人小車單程 ¥<span data-xfer="small"></span>，4–6 人大車單程 ¥<span data-xfer="large"></span>；夜間航班（22:00–05:00）每趟加收 ¥<span data-xfer="nightSurcharge"></span>，我們會另外確認。不加購的話，可以自己搭 JR 到旭川（約 2.5 小時）。從東京轉機的話，也可以直飛旭川機場，搭機場巴士約 35 分鐘就到旭川市區。Day 1 請在 14:00 前抵達旭川住處集合。加購接機的話，班機請在 10:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Tick arrival and/or departure on the booking form and add your flight details. New Chitose ⇄ your Asahikawa apartment: ¥<span data-xfer="small"></span> one way for 1–3 people, ¥<span data-xfer="large"></span> for 4–6; night flights (22:00–05:00) are +¥<span data-xfer="nightSurcharge"></span> per leg, confirmed separately. Or take the JR train (about 2.5 hours). Connecting via Tokyo? You can also fly straight into Asahikawa Airport; the airport bus to the city takes about 35 minutes. Please arrive at your Asahikawa apartment by 14:00 on Day 1. If you add the airport pickup, your flight should land at New Chitose by 10:30 (the drive takes about 3 hours).</span></p></details>
-      <details><summary><span class="zh">自己帶雪具會比較便宜嗎？</span><span class="en">Is it cheaper if I bring my own gear?</span></summary><p><span class="zh">可以自己帶，但價格不變。</span><span class="en">You're welcome to, but the price stays the same.</span></p></details>
-      <details><summary><span class="zh">下雪太大、雪場停駛怎麼辦？</span><span class="en">What if a storm closes the resort?</span></summary><p><span class="zh">我們會改到旭川周邊其他雪場上課，不另外退費。</span><span class="en">We move your lessons to another ski area around Asahikawa. This isn't grounds for a refund.</span></p></details>
-      <details><summary><span class="zh">有年齡限制嗎？</span><span class="en">Is there an age limit?</span></summary><p><span class="zh">限 10 歲以上（含）。</span><span class="en">Ages 10 and up.</span></p></details>
-      <details><summary><span class="zh">訂金和尾款怎麼付？</span><span class="en">How do the deposit and balance work?</span></summary><p><span class="zh">送出報名後，我們確認名額，24 小時內寄出訂金付款連結（每人 ¥<span data-deposit></span>，信用卡），付了就確認報名。尾款於出發前 10 天付清，出發前 30 天會用 Email 寄尾款付款連結，尾款依當時的全班人數計算（每人價格 × 人數 − 已付訂金）；出發前 10 天內報名需一次付清全額。</span><span class="en">After you send your booking request, we confirm seats and email your deposit link within 24 hours (¥<span data-deposit></span> per person, card); paying it confirms your booking. The balance is due 10 days before arrival, and we email you a payment link 30 days before, based on the class total at that time (price per person × people − deposit paid). Book within 10 days of arrival and you pay in full.</span></p></details>
+      <details><summary><span class="zh">我的程度可以參加嗎？</span><span class="en">Is my level good enough?</span></summary><p><span class="zh">能在綠線自己連續 S 彎滑到底、12 歲以上就可以。不確定的話，報名時附一段滑行影片，我們確認後才寄訂金連結。還不會 S 彎的話，建議先上 <a href="custom.html?item=lesson&amp;lang=zh">6 小時私人課</a>。</span><span class="en">If you can link turns down a green run on your own and you're 12 or older, yes. Not sure? Add a short riding video when you book; we check it before we send your deposit link. Can't link turns yet? Start with a <a href="custom.html?item=lesson&amp;lang=en">6-hour private lesson</a>.</span></p></details>
+      <details><summary><span class="zh">單板和雙板可以一起嗎？</span><span class="en">Can skiers and snowboarders ride together?</span></summary><p><span class="zh">可以。導滑是教練帶大家一起滑，單板雙板同一班沒問題，包班和併班都一樣。</span><span class="en">Yes. Guiding means the instructor leads everyone down together, so skiers and snowboarders share one class. That's true for private and shared classes.</span></p></details>
+      <details><summary><span class="zh">我一個人可以參加嗎？</span><span class="en">Can I come on my own?</span></summary><p><span class="zh">可以。選「併班」跟其他人同一班，2 人成團；也可以選「包班」一個人開班（付 1 人價）。</span><span class="en">Yes. Choose a shared class and ride with others (it runs with 2 or more), or book a private class just for you (at the 1-person price).</span></p></details>
+      <details><summary><span class="zh">包班和併班差在哪？</span><span class="en">What's the difference between a private and a shared class?</span></summary><p><span class="zh">包班整班只有你們；併班跟其他人同一班，人數多時每人更便宜。包班報名時也可以勾「歡迎其他人加入這一班」，有人加入時全班每人一起降價。</span><span class="en">A private class is just your group. A shared class mixes riders from different bookings, so with more people each pays less. When you book a private class you can also tick "Others are welcome to join this class"; if someone joins, everyone's price drops.</span></p></details>
+      <details><summary><span class="zh">併班沒成團怎麼辦？</span><span class="en">What if my shared class doesn't run?</span></summary><p><span class="zh">出發前 30 天通知。沒成團的話可以改到其他梯次、轉成包班（付實際人數的價格），或訂金全額退還（這一條優先於一般取消規定）。<b>收到成團通知前，請先不要買不可退的機票。</b></span><span class="en">We let you know 30 days before departure. If it doesn't run, you can move to other dates, switch to a private class at the price for the actual number of people, or get your deposit back in full (this overrides the usual cancellation terms). <b>Please don't buy non-refundable flights until we confirm your class is running.</b></span></p></details>
+      <details><summary><span class="zh">為什麼 12–2 月是 5天4夜、3–4 月是 7天6夜？</span><span class="en">Why 5 days in Dec–Feb and 7 days in Mar–Apr?</span></summary><p><span class="zh">兩種天數依梯次固定，日期列表上會標示。12–2 月是 5天4夜（3 天導滑），3–4 月是 7天6夜（5 天導滑）。</span><span class="en">Each run has a fixed length, shown in the date list: 5 days 4 nights with 3 guided days in Dec–Feb, and 7 days 6 nights with 5 guided days in Mar–Apr.</span></p></details>
+      <details><summary><span class="zh">雪場怎麼決定？</span><span class="en">How do you choose the resort?</span></summary><p><span class="zh">每天早上依雪況和我們的雪況預測決定，可能是神居、旭岳、黑岳、富良野、聖誕禮物公園、比布等。</span><span class="en">Each morning, based on conditions and our own snow forecast. It could be Kamui, Asahidake, Kurodake, Furano, Santa Present Park, Pippu or others.</span></p></details>
+      <details><summary><span class="zh">一定滑得到粉雪嗎？</span><span class="en">Is powder guaranteed?</span></summary><p><span class="zh">不保證。我們會每天去當天雪最好的地方，但粉雪要看天氣。</span><span class="en">No. We go wherever the snow is best that day, but powder depends on the weather.</span></p></details>
+      <details><summary><span class="zh">會進雪場外（off-piste）或登山滑雪嗎？</span><span class="en">Do you go off-piste or ski tour?</span></summary><p><span class="zh">不會登山，但會進雪場外（off-piste、sidecountry）。依各雪場規定從開放的閘門進入，是否進入由教練依當天雪況判斷。報到時需簽署風險同意書。</span><span class="en">No touring, but we do ride off-piste and sidecountry. We enter through open gates as each resort allows, and the instructor decides on the day whether conditions are right. You'll sign a risk waiver at check-in.</span></p></details>
+      <details><summary><span class="zh">需要自備雪崩安全裝備嗎？</span><span class="en">Do I need my own avalanche gear?</span></summary><p><span class="zh">不用。如有需要，教練會提供 beacon、鏟子、探測桿。</span><span class="en">No. When it's needed, your instructor provides a beacon, shovel and probe.</span></p></details>
+      <details><summary><span class="zh">雪票怎麼付？</span><span class="en">How do lift passes work?</span></summary><p><span class="zh">每天雪場不同。第一天教練會跟各位收取雪票預付金，每人每天 ¥8,800（5天4夜共 ¥26,400、7天6夜共 ¥44,000），每天由教練幫忙購買當天雪票，最後多退少補。</span><span class="en">We ride a different resort each day. On Day 1 your instructor collects a lift pass prepayment of ¥8,800 per person per guided day (¥26,400 for 5 days, ¥44,000 for 7 days), buys each day's pass for you, and settles up at the end.</span></p></details>
+      <details><summary><span class="zh">可以自己帶雪具嗎？需要租的話呢？</span><span class="en">Can I bring my own gear? What if I need to rent?</span></summary><p><span class="zh">可以自己帶；需要租（含粉雪板）的話，我們可以推薦旭川的租借店。雪具不含在行程價格裡。</span><span class="en">Bring your own if you like. If you need to rent (powder boards and skis included), we can recommend rental shops in Asahikawa. Gear isn't included in the price.</span></p></details>
+      <details><summary><span class="zh">保險要怎麼保？</span><span class="en">What insurance do I need?</span></summary><p><span class="zh">請購買涵蓋滑雪及雪場外滑行的旅平險。</span><span class="en">Please buy travel insurance that covers skiing or snowboarding, including off-piste riding.</span></p></details>
+      <details><summary><span class="zh">價格怎麼依人數計算？</span><span class="en">How does the number of people affect the price?</span></summary><p><span class="zh">依該班的總人數計算每人價格：同一班的每個人，不管是不是一起報名，都照這一班的總人數計價，單板雙板合併計算，人越多每人越便宜。例如 12–2 月 5天4夜淡季 3 人班每人 ¥238,000、6 人班每人 ¥188,000；3–4 月 7天6夜 3 人班每人 ¥388,000、6 人班每人 ¥298,000。報名時先依「這一班目前已付訂金的人數＋你們的人數」給你暫定價格；之後同一班每多一位同學付訂金，全班一起降價，我們會寄信通知你。</span><span class="en">The per-person price depends on the total number of riders in your class, skiers and snowboarders counted together. Everyone in the class pays the same price, whether they booked together or not, and the more riders, the less each pays. For example, Dec–Feb 5 days (low season): ¥238,000 each in a class of 3 and ¥188,000 in a class of 6; Mar–Apr 7 days: ¥388,000 each for 3 and ¥298,000 for 6. When you book, you get a provisional price based on riders who have already paid a deposit for that class plus your group; every time another rider pays a deposit, the whole class's price drops and we'll email you.</span></p></details>
+      <details><summary><span class="zh">一班最多幾人？</span><span class="en">How many per class?</span></summary><p><span class="zh">每班 1 位教練、合計最多 6 人。7 人以上請傳訊息給我們，我們會安排同日期兩班並另外報價。</span><span class="en">One instructor and up to 6 riders. 7 or more? Message us and we'll set up two classes on the same dates with a custom quote.</span></p></details>
+      <details><summary><span class="zh">報名後人數可以變動嗎？</span><span class="en">Can our group size change after booking?</span></summary><p><span class="zh">可以。加人要同一班還有名額，請傳訊息給我們。每人價格一律依該班的總人數（已付訂金的人）計算：有人加入時，新加入的人付訂金後，全班的價格自動調降；如果你已經付清尾款，我們會退還差額。有人取消時，取消的人依取消規定退款，其餘的人依剩下的總人數重新計算，價格可能調高，差額併入尾款；已經付清尾款的人不會再追加收費。</span><span class="en">Yes. To add someone, your class needs a free seat; just message us. The per-person price is always based on the riders in your class who have paid a deposit. When someone joins, the whole class's price drops once they pay their deposit; if you've already paid in full, we refund the difference. If someone cancels, their refund follows the cancellation terms and everyone else is recalculated at the new class total, which may raise the price, with the difference added to the balance. If you've already paid in full, you won't be charged more.</span></p></details>
+      <details><summary><span class="zh">機場接送怎麼加購？</span><span class="en">How do I add an airport transfer?</span></summary><p><span class="zh">報名表單上可以勾選接機、送機，填班機號碼和時間就好。新千歲機場⇄旭川住處，一台車單程：1–3 人 ¥85,000、4–6 人 ¥90,000；夜間航班（22:00–05:00）每趟加收 ¥20,000，我們會另外確認。不加購的話，可以自己搭 JR 到旭川。Day 1 請在 16:00 前抵達旭川住處集合；加購接機的話，班機請在 12:30 前降落新千歲機場（車程約 3 小時）。</span><span class="en">Tick arrival and/or departure on the booking form and add your flight details. New Chitose ⇄ your Asahikawa apartment, per vehicle one way: ¥85,000 for 1–3 people, ¥90,000 for 4–6; night flights (22:00–05:00) are +¥20,000 per leg, confirmed separately. Or take the JR train to Asahikawa. Please arrive at the apartment by 16:00 on Day 1; with the airport pickup, your flight should land at New Chitose by 12:30 (the drive takes about 3 hours).</span></p></details>
+      <details><summary><span class="zh">下雪太大、雪場停駛怎麼辦？</span><span class="en">What if a storm closes the resort?</span></summary><p><span class="zh">我們會改到旭川周邊其他雪場，不另外退費。</span><span class="en">We go to another resort around Asahikawa. This isn't grounds for a refund.</span></p></details>
+      <details><summary><span class="zh">有年齡限制嗎？</span><span class="en">Is there an age limit?</span></summary><p><span class="zh">限 12 歲以上（含）。</span><span class="en">Ages 12 and up.</span></p></details>
+      <details><summary><span class="zh">訂金和尾款怎麼付？</span><span class="en">How do the deposit and balance work?</span></summary><p><span class="zh">送出報名後，我們確認名額（併班會先確認程度），24 小時內寄出訂金付款連結（每人 ¥50,000，信用卡），付了就確認報名。尾款於出發前 10 天付清，出發前 30 天會用 Email 寄尾款付款連結，尾款依當時的全班人數計算（每人價格 × 人數 − 已付訂金）；併班要等成團後才寄尾款連結。出發前 10 天內報名需一次付清全額。</span><span class="en">After you send your booking request, we confirm seats (and, for shared classes, your level) and email your deposit link within 24 hours (¥50,000 per person, card); paying it confirms your booking. The balance is due 10 days before arrival, and we email you a payment link 30 days before, based on the class total at that time (price per person × people − deposit paid). For shared classes, the balance link goes out once the class is confirmed to run. Book within 10 days of arrival and you pay in full.</span></p></details>
       <details><summary><span class="zh">取消政策</span><span class="en">Cancellation policy</span></summary>
         <div class="policy"><p><span class="zh">不論任何原因，依取消日計算退款：</span><span class="en">Whatever the reason, refunds depend on when you cancel:</span></p>
-        <table>
-          <tr><td><span class="zh">出發前 31 天以上</span><span class="en">31+ days before</span></td><td><span class="zh">退款 50%</span><span class="en">50% refund</span></td></tr>
-          <tr><td><span class="zh">出發前 8–30 天</span><span class="en">8–30 days before</span></td><td><span class="zh">退款 30%</span><span class="en">30% refund</span></td></tr>
-          <tr><td><span class="zh">出發前 7 天內／未到</span><span class="en">Within 7 days / no-show</span></td><td><span class="zh">不退款</span><span class="en">No refund</span></td></tr>
-        </table>
-        <p style="margin-top:10px"><span class="zh">退款金額會扣除 Stripe 手續費。強烈建議購買涵蓋滑雪的旅平險。</span><span class="en">Refunds are less Stripe fees. We strongly recommend travel insurance that covers skiing.</span></p></div>
+        <table><tr><td><span class="zh">出發前 31 天以上</span><span class="en">31+ days before</span></td><td><span class="zh">退款 50%</span><span class="en">50% refund</span></td></tr><tr><td><span class="zh">出發前 8–30 天</span><span class="en">8–30 days before</span></td><td><span class="zh">退款 30%</span><span class="en">30% refund</span></td></tr><tr><td><span class="zh">出發前 7 天內／未到</span><span class="en">Within 7 days / no-show</span></td><td><span class="zh">不退款</span><span class="en">No refund</span></td></tr></table>
+        <p style="margin-top:10px"><span class="zh">退款金額會扣除 Stripe 手續費。併班未成團時，可以選擇訂金全額退還，這一條優先於上面的取消規定。請購買涵蓋滑雪及雪場外滑行的旅平險。</span><span class="en">Refunds are less Stripe fees. If a shared class doesn't run, you can choose a full deposit refund, which overrides the terms above. Please buy travel insurance that covers skiing or snowboarding, including off-piste riding.</span></p>
+        <p style="margin-top:6px"><span class="zh">完整條款：<a href="camp-terms.html">行程條款</a></span><span class="en">Full terms: <a href="camp-terms.html">trip terms</a></span></p></div>
       </details>
     </div>
   </div>
@@ -690,86 +767,96 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
 
 <section class="alt final">
   <div class="wrap">
-    <h2><span class="zh">5 天後，你可以是「會滑雪的人」</span><span class="en">In 5 days, you can be someone who skis.</span></h2>
+    <h2><span class="zh">這次回家，你會說：「我滑過北海道的粉雪和樹林。」</span><span class="en">This time you'll go home saying: "I rode Hokkaido powder and trees."</span></h2>
     <p class="lead" style="margin:0 auto 22px"><span class="zh">選一個日期，剩下的交給我們。</span><span class="en">Pick a date. We handle the rest.</span></p>
     <a class="btn" href="#book"><span class="zh">立即選日期報名</span><span class="en">Pick your dates</span></a>
   </div>
 </section>
 
 <!-- 共用頁尾 -->
-<footer class="site-footer"><span class="zh">Hokkaido Powder Club｜旭川・北海道｜姊妹服務 <a href="https://www.snowisnow.com" target="_blank" rel="noopener">Snowi 滑雪學校</a></span><span class="en">Hokkaido Powder Club｜Asahikawa, Hokkaido｜Sister brand <a href="https://www.snowisnow.com" target="_blank" rel="noopener">Snowi Ski School</a></span></footer>
+<footer class="site-footer"><span class="zh">Hokkaido Powder Club｜旭川・北海道｜<a href="camp-terms.html">行程條款</a>｜姊妹服務 <a href="https://www.snowisnow.com" target="_blank" rel="noopener">Snowi 滑雪學校</a></span><span class="en">Hokkaido Powder Club｜Asahikawa, Hokkaido｜<a href="camp-terms.html">Trip terms</a>｜Sister brand <a href="https://www.snowisnow.com" target="_blank" rel="noopener">Snowi Ski School</a></span></footer>
 
-<div class="sticky-cta"><a class="btn" href="#book"><span class="zh">淡季 2 人同行每人 ¥<span data-pr="regular:2"></span>・選日期報名</span><span class="en">¥<span data-pr="regular:2"></span> each for 2 (low season) · Pick dates</span></a></div>
+<div class="sticky-cta"><a class="btn" href="#book"><span class="zh">每人 ¥<span data-pr="d5:regular:2"></span> 起・選日期</span><span class="en">From ¥<span data-pr="d5:regular:2"></span> · Pick dates</span></a></div>
 
 <script>
 (function(){
   const C = window.CAMP;
   const yen = n => Number(n).toLocaleString('en-US');
-  const PR = kind => C.prices[kind === 'peak' ? 'peak' : 'regular'];
-  const unitOf = (kind, n) => PR(kind)[Math.min(6, Math.max(1, n))];
+  // 價目表依梯次長度：7 天以上用 d7，其餘用 d5
+  const TB = d => (d && d.days >= 7) ? C.prices.d7 : C.prices.d5;
+  const unitOf = (tb, kind, n) => tb[kind === 'peak' ? 'peak' : 'regular'][Math.min(6, Math.max(1, n))];
+  const minShared = C.minShared || 2, LIFT = C.liftPrepayPerDay || 8800;
   const params = new URLSearchParams(location.search);
   let lang = params.get('lang') || ((navigator.language||'').toLowerCase().startsWith('zh') ? 'zh' : 'en');
+  const T = (z, e) => lang === 'en' ? e : z;
+  const Z = (z, e) => `<span class="zh">${z}</span><span class="en">${e}</span>`;
 
   function applyLang(){
     document.body.classList.toggle('lang-en', lang === 'en');
     document.documentElement.lang = lang === 'en' ? 'en' : 'zh-Hant';
-    const lb = document.getElementById('langBtn'); if (lb) lb.textContent = lang === 'en' ? '中文' : 'EN';
-    renderDates(); renderPeople(); setOverLinks();
+    renderDates(); renderPeople(); renderFocus(); setOverLinks();
   }
-  const lbtn = document.getElementById('langBtn'); if (lbtn) lbtn.onclick = () => { lang = lang === 'en' ? 'zh' : 'en'; applyLang(); };
 
-  // 價目、省多少、接送價格、訂金：從 js/site-config.js 填入
-  document.querySelectorAll('[data-pr]').forEach(e => { const [k, n] = e.dataset.pr.split(':'); e.textContent = yen(C.prices[k][n]); });
-  document.querySelectorAll('[data-save]').forEach(e => { const [k, n] = e.dataset.save.split(':'); e.textContent = yen(C.prices[k][1] - C.prices[k][n]); });
-  document.querySelectorAll('[data-save-short]').forEach(e => { const [k, n] = e.dataset.saveShort.split(':'); e.textContent = Math.round((C.prices[k][1] - C.prices[k][n]) / 1000) + 'k'; });
+  // 價格、雪票預付金、接送價格、訂金：從 js/site-config.js 填入
+  document.querySelectorAll('[data-pr]').forEach(e => { const [t, k, n] = e.dataset.pr.split(':'); e.textContent = yen(C.prices[t][k][n]); });
+  document.querySelectorAll('[data-lift]').forEach(e => e.textContent = yen(LIFT * +e.dataset.lift));
   document.querySelectorAll('[data-xfer]').forEach(e => e.textContent = yen(C.transfer[e.dataset.xfer]));
   document.querySelectorAll('[data-deposit]').forEach(e => e.textContent = yen(C.deposit));
 
-  // 淡季／旺季價目表（1–6 人，每人比 1 人報名省多少）
+  // 價目表：兩種天數 × 淡旺季 × 1–6 人
   (function renderPriceTables(){
     const box = document.getElementById('ptables'); if (!box) return;
-    const Z = (z, e) => `<span class="zh">${z}</span><span class="en">${e}</span>`;
-    box.innerHTML = [['regular', '淡季', 'Low season', ''], ['peak', '旺季', 'Peak season', Z('聖誕、跨年、農曆新年等，日期以下方班次為準', 'Christmas, New Year, Lunar New Year; see the dates below')]].map(([k, zh, en, note]) => {
-      const P = C.prices[k];
-      const rows = [1, 2, 3, 4, 5, 6].map(n => `<tr${n === 3 ? ' class="hl"' : ''}><td>${Z(n + ' 人', n === 1 ? '1 person' : n + ' people')}</td><td>¥${yen(P[n])}</td><td class="save">${n === 1 ? '—' : '¥' + yen(P[1] - P[n])}</td></tr>`).join('');
+    const T4 = [
+      ['d5', 'regular', '12–2 月・5天4夜・淡季', 'Dec–Feb · 5 days 4 nights · Low season', ''],
+      ['d5', 'peak', '12–2 月・5天4夜・旺季', 'Dec–Feb · 5 days 4 nights · Peak season', Z('聖誕、跨年、農曆新年等，日期以下方梯次為準', 'Christmas, New Year, Lunar New Year; see the dates below')],
+      ['d7', 'regular', '3–4 月・7天6夜・淡季', 'Mar–Apr · 7 days 6 nights · Low season', ''],
+      ['d7', 'peak', '3–4 月・7天6夜・旺季', 'Mar–Apr · 7 days 6 nights · Peak season', Z('目前 3–4 月的梯次都是淡季', 'All current Mar–Apr dates are low season')],
+    ];
+    box.innerHTML = T4.map(([t, k, zh, en, note]) => {
+      const P = C.prices[t][k];
+      const rows = [1, 2, 3, 4, 5, 6].map(n => `<tr${n === 3 ? ' class="hl"' : ''}><td>${Z(n + ' 人', n === 1 ? '1 person' : n + ' people')}</td><td>¥${yen(P[n])}</td></tr>`).join('');
       return `<table class="ptable"><caption>${Z(zh, en)}${note ? ` <small>${note}</small>` : ''}</caption>
-        <thead><tr><th>${Z('全班人數', 'Class size')}</th><th>${Z('每人', 'Per person')}</th><th>${Z('每人比 1 人班省', 'Each saves vs. class of 1')}</th></tr></thead><tbody>${rows}</tbody></table>`;
+        <thead><tr><th>${Z('全班人數', 'Class size')}</th><th>${Z('每人', 'Per person')}</th></tr></thead><tbody>${rows}</tbody></table>`;
     }).join('');
   })();
 
-  // 班次由後端提供：window.__classes = 每個日期一筆 [{id,label,start,end,kind,left,status,prices,price,disc:{ski,sb}}]；
-  // classesLeft＝還沒額滿的班數（列表只顯示這個）；disc.ski／disc.sb＝雙板班、單板班名額（只給表單檢查名額、試算暫定價格用，不顯示）
-  // window.__seasonBooked＝本季報名人數（不到 10 人是 null）
-  const chatMsg = (d) => lang==='en' ? `Hi! I'd like to ask about the 5-Day All-Inclusive Ski Week (${d}).` : `你好，我想詢問旭川5天4夜一條龍全包（${d}）`;
+  // 梯次由後端提供：window.__classes＝每個日期一筆
+  //   {id,label,start,end,kind,days,nights,guideDays,classesLeft,left,status,shared:[{classId,no,n,paid,need,formed,left}]}
+  //   classesLeft＝還沒有人報名的空班數；shared＝可以併班加入的班（只有人數）
+  const tripName = (d, en) => d && d.days ? (en ? `${d.days} days ${d.nights} nights` : `${d.days}天${d.nights}夜`) : '';
+  const chatMsg = (d) => T(`你好，我想詢問旭川追雪導滑（${d}）`, `Hi! I'd like to ask about the Asahikawa Powder Chase (${d}).`);
   const chatHref = (d) => {
     const lineId = (C.lineUrl||'').split('/').pop(), wa = (C.whatsappUrl||'').split('/').pop();
     return lang==='en' ? `https://wa.me/${wa}?text=${encodeURIComponent(chatMsg(d))}` : `https://line.me/R/oaMessage/${encodeURIComponent(lineId)}/?${encodeURIComponent(chatMsg(d))}`;
   };
   const size = () => C.classSize || 6;
   const MON_EN = ['January','February','March','April','May','June','July','August','September','October','November','December'];
-  const monthOf = d => d.start.slice(0, 7); // '2026-12'
+  const monthOf = d => d.start.slice(0, 7);
   const classesLeft = d => d.classesLeft !== undefined ? d.classesLeft : (d.left > 0 ? 1 : 0);
-  const canBook = d => d.status === 'open' && classesLeft(d) > 0;
+  const sharedOf = d => (d && Array.isArray(d.shared)) ? d.shared : [];
+  const canBook = d => d.status === 'open' && (classesLeft(d) > 0 || sharedOf(d).length > 0);
+  const byLabel = l => (window.__classes || []).find(d => d.label === l);
   let curMonth = null;
+  const sharedTxt = s => s.formed
+    ? T(`併班：已成團（${s.n} 人）`, `Shared: running (${s.n})`)
+    : T(`併班：目前 ${s.n} 人・差 ${s.need} 人成團`, `Shared: ${s.n} so far · ${s.need} more to run`);
   function renderDates(){
     const box = document.getElementById('dates'), sel = document.getElementById('date');
     const tabs = document.getElementById('months'), mcount = document.getElementById('mcount'), booked = document.getElementById('booked');
     box.innerHTML = ''; tabs.innerHTML = ''; mcount.textContent = '';
     const cur = sel.value; sel.innerHTML = '';
-    const ph = document.createElement('option'); ph.value=''; ph.textContent = lang==='en' ? 'Choose a camp' : '請選擇班次'; sel.appendChild(ph);
+    const ph = document.createElement('option'); ph.value=''; ph.textContent = T('請選擇梯次', 'Choose your dates'); sel.appendChild(ph);
     const list = window.__classes;
     if (!list) {
       box.innerHTML = window.__classesFailed
-        ? `<p class="time">${lang==='en' ? 'Dates could not load. Please refresh, or <a href="'+chatHref('')+'">message us</a>.' : '日期載入失敗，請重新整理，或<a href="'+chatHref('')+'">傳訊息給我們</a>。'}</p>`
-        : `<p class="time">${lang==='en' ? 'Loading dates…' : '日期載入中…'}</p>`;
+        ? `<p class="time">${T('日期載入失敗，請重新整理，或<a href="'+chatHref('')+'">傳訊息給我們</a>。', 'Dates could not load. Please refresh, or <a href="'+chatHref('')+'">message us</a>.')}</p>`
+        : `<p class="time">${T('日期載入中…', 'Loading dates…')}</p>`;
     }
-    // 本季已付訂金人數（後端不到 10 人時回傳 null）
     const nb = window.__seasonBooked;
     booked.hidden = !(nb >= 10);
-    booked.textContent = nb >= 10 ? (lang==='en' ? `${nb} people booked this season` : `本季已有 ${nb} 人報名`) : '';
+    booked.textContent = nb >= 10 ? T(`本季已有 ${nb} 人報名`, `${nb} people booked this season`) : '';
 
     const sorted = [...(list||[])].sort((a,b)=> a.start.localeCompare(b.start));
-    // 月份按鈕：預設打開第一個還有空位的月份
     const months = [...new Set(sorted.map(monthOf))];
     const first = sorted.find(canBook) || sorted[0];
     if (!months.includes(curMonth)) curMonth = first ? monthOf(first) : null;
@@ -783,33 +870,33 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     if (curMonth) {
       const n = +curMonth.slice(5), x = sorted.filter(d => monthOf(d) === curMonth && canBook(d)).length;
       mcount.textContent = x
-        ? (lang==='en' ? `${x} ${x === 1 ? 'date' : 'dates'} still open in ${MON_EN[n-1]}` : `${n} 月還有 ${x} 個日期可以報名`)
-        : (lang==='en' ? `All ${MON_EN[n-1]} dates are full` : `${n} 月的日期目前都已額滿`);
+        ? T(`${n} 月還有 ${x} 個梯次可以報名`, `${x} ${x === 1 ? 'date' : 'dates'} still open in ${MON_EN[n-1]}`)
+        : T(`${n} 月的梯次目前都已額滿`, `All ${MON_EN[n-1]} dates are full`);
     }
 
-    // 每個日期只顯示「可報名・剩 N 班」（N＝還沒額滿的班數），不分單板雙板；全滿或手動關閉＝額滿
-    const classesTxt = n => lang==='en' ? `Open · ${n} ${n === 1 ? 'class' : 'classes'} left` : `可報名・剩 ${n} 班`;
+    // 每個梯次：天數、淡旺季、「可報名・剩 N 班」或「額滿」；有併班或開放加入的班時，另外顯示併班人數（只有人數，不分單雙板）
+    const classesTxt = n => n > 0 ? T(`可報名・剩 ${n} 班`, `Open · ${n} ${n === 1 ? 'class' : 'classes'} left`) : T('可報名・併班', 'Open · shared only');
     sorted.forEach(d => {
-      const full = d.status === 'full' || classesLeft(d) <= 0, ask = d.status === 'inquire';
-      const lft = d.left, p2 = unitOf(d.kind, 2), n = classesLeft(d);
-      const season = d.kind === 'peak' ? (lang==='en' ? 'Peak' : '旺季') : (lang==='en' ? 'Low season' : '淡季');
+      const full = !canBook(d) && d.status !== 'inquire', ask = d.status === 'inquire';
+      const n = classesLeft(d), tb = TB(d), p2 = unitOf(tb, d.kind, 2), sh = sharedOf(d);
+      const season = d.kind === 'peak' ? T('旺季', 'Peak') : T('淡季', 'Low season');
       if (monthOf(d) === curMonth) {
         const el = document.createElement('div');
         el.className = 'date' + (full ? ' full' : '');
-        const left = full ? (lang==='en' ? 'Full' : '額滿')
-          : ask ? `<a href="${chatHref(d.label)}" target="_blank" rel="noopener">${lang==='en' ? 'Message us' : '請詢問我們'}</a>`
+        const left = full ? T('額滿', 'Full')
+          : ask ? `<a href="${chatHref(d.label)}" target="_blank" rel="noopener">${T('請詢問我們', 'Message us')}</a>`
           : classesTxt(n);
-        const tags = d.kind === 'peak' ? `<span class="tag peak">${lang==='en' ? 'Peak' : '旺季'}</span>` : '';
-        el.innerHTML = `<div><b>${d.label}</b><div class="dp ${d.kind}">${lang==='en' ? `¥${yen(p2)} each for 2` : `2 人同行每人 ¥${yen(p2)}`}</div>${tags ? `<div class="tags">${tags}</div>` : ''}</div><span class="left">${left}</span>`;
+        const tags = `<span class="tag">${tripName(d, lang==='en')}</span><span class="tag${d.kind === 'peak' ? ' peak' : ''}">${season}</span>`;
+        const shTxt = !full && !ask && sh.length ? `<div class="shr">${sh.map(sharedTxt).join('<br>')}</div>` : '';
+        el.innerHTML = `<div><b>${d.label}</b><div class="dp ${d.kind}">${T(`2 人同行每人 ¥${yen(p2)}`, `¥${yen(p2)} each for 2`)}</div><div class="tags">${tags}</div>${shTxt}</div><span class="left">${left}</span>`;
         if (!full && !ask) { el.style.cursor='pointer'; el.onclick = () => { sel.value = d.label; updateSum(); setOverLinks(); document.getElementById('email').focus(); }; }
         box.appendChild(el);
       }
-      const o = document.createElement('option'); o.value = d.label; o.dataset.id = d.id; o.dataset.kind = d.kind; o.dataset.left = lft;
-      if (d.disc) o.dataset.disc = JSON.stringify(d.disc);
-      o.textContent = d.label + `　${season}` + (full ? (lang==='en'?' (full)':'（額滿）') : ask ? (lang==='en'?' (message us)':'（請用 LINE 詢問）') : `　${classesTxt(n)}`);
+      const o = document.createElement('option'); o.value = d.label; o.dataset.id = d.id;
+      o.textContent = `${d.label}　${tripName(d, lang==='en')}・${season}` + (full ? T('（額滿）', ' (full)') : ask ? T('（請用 LINE 詢問）', ' (message us)') : `　${classesTxt(n)}`);
       o.disabled = full || ask; sel.appendChild(o);
     });
-    const other = document.createElement('option'); other.value = '其他日期／Other'; other.textContent = lang==='en' ? 'Other dates (tell me when they open)' : '其他日期（開放時通知我）'; sel.appendChild(other);
+    const other = document.createElement('option'); other.value = '其他日期／Other'; other.textContent = T('其他日期（開放時通知我）', 'Other dates (tell me when they open)'); sel.appendChild(other);
     if (cur && [...sel.options].some(o => o.value === cur && !o.disabled)) sel.value = cur;
   }
 
@@ -817,14 +904,34 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   const kids = document.getElementById('children');
   const range = (a,b,st=1) => { const r=[]; for(let v=a; v<=b+1e-9; v+=st) r.push(+v.toFixed(1)); return r; };
   const OPTS = {
-    ageA: range(18,80), ageC: range(10,17), height: range(130,200,5), weight: range(30,120,5),
+    ageA: range(18,80), ageC: range(12,17), height: range(130,200,5), weight: range(30,120,5),
     shoe: range(20,31,0.5), size: ['XS','S','M','L','XL','XXL']
   };
-  const LV = [['完全沒滑過','Never skied/ridden'],['滑過1-2次','Tried 1–2 times'],['會一點','Can do a little']];
+  // 目前程度（必填，單選）／想加強什麼（可複選）：值用中文，跟後端和 Notion 選項一致
+  const LV = [['能在綠線連續 S 彎','Can link turns on a green run'],['能在紅線（中級道）滑','Can ride red (intermediate) runs'],['滑過粉雪或樹林','Have ridden powder or trees']];
+  const FOCUS = [['粉雪','Powder'],['樹林','Trees'],['雪場外','Off-piste / sidecountry'],['公園','Park'],['整體技術','Overall technique']];
   let saved = [];
 
+  // 報名方式：第一題（必填）。?mode=private / shared 或兩欄按鈕可以先選好
+  const modeVal = () => { const r = f.querySelector('input[name="mode"]:checked'); return r ? r.value : ''; };
+  function setMode(v){ const r = f.querySelector(`input[name="mode"][value="${v}"]`); if (r) { r.checked = true; onMode(); } }
+  function onMode(){
+    const m = modeVal();
+    document.getElementById('openWrap').hidden = m !== '包班';
+    document.getElementById('sharedNote').hidden = m !== '併班';
+    updateSum();
+  }
+  f.querySelectorAll('input[name="mode"]').forEach(r => r.addEventListener('change', onMode));
+  document.querySelectorAll('[data-pick-mode]').forEach(a => a.addEventListener('click', () => setMode(a.dataset.pickMode)));
+  const pm = params.get('mode'); if (pm === 'private' || pm === 'shared') setMode(pm === 'private' ? '包班' : '併班');
+
+  function renderFocus(){
+    const box = document.getElementById('focus'), on = new Set([...box.querySelectorAll('input:checked')].map(i => i.value));
+    box.innerHTML = FOCUS.map(([z, e]) => `<label class="chk-pill"><input type="checkbox" value="${z}"${on.has(z) ? ' checked' : ''}><span>${T(z, e)}</span></label>`).join('');
+  }
+
   function sel(name, list, val, fmt){
-    const ph = `<option value="">${lang==='en'?'Select':'請選擇'}</option>`;
+    const ph = `<option value="">${T('請選擇', 'Select')}</option>`;
     return `<select data-k="${name}">${ph}${list.map(v=>`<option value="${v}"${String(v)===String(val)?' selected':''}>${fmt?fmt(v):v}</option>`).join('')}</select>`;
   }
   function personHTML(type, no, d){
@@ -838,7 +945,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
       <div class="field">${L('鞋子尺寸','Shoe size')}${sel('shoe', OPTS.shoe, d.shoe ?? '', v=>v.toFixed(1)+' cm')}</div>
       <div class="field">${L('衣服尺寸','Clothing size')}${sel('size', OPTS.size, d.size ?? '')}</div>
       <div class="field">${L('雙板／單板','Ski / snowboard')}${sel('discipline', ['雙板','單板'], d.discipline ?? '', v=>zh?v:(v==='單板'?'Snowboard':'Ski'))}</div>
-      <div class="field" style="grid-column:1/-1">${L('滑雪程度','Experience')}${sel('level', LV.map(x=>x[0]), d.level ?? '', v=>zh?v.replace('1-2','1–2 '):LV.find(x=>x[0]===v)[1])}</div>
+      <div class="field" style="grid-column:1/-1">${L('目前程度','Current level')}${sel('level', LV.map(x=>x[0]), d.level ?? '', v=>zh?v:LV.find(x=>x[0]===v)[1])}</div>
     </div></div>`;
   }
   function readPeople(){
@@ -865,7 +972,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     updateSum();
   }
 
-  // 機場接送：勾選後顯示班機欄位；接機晚於 10:30 顯示提醒（不擋送出）
+  // 機場接送：勾選後顯示班機欄位；接機晚於 latestLanding 顯示提醒（不擋送出）
   const X = id => document.getElementById(id);
   function readTransfer(){
     const leg = (p) => ({ on: X(p + 'On').checked, flight: X(p + 'Flight').value.trim().toUpperCase(), date: X(p + 'Date').value, time: X(p + 'Time').value });
@@ -886,54 +993,43 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   ['xArrOn','xDepOn','xArrTime'].forEach(id => X(id).addEventListener('input', updateTransferUI));
   ['xArrOn','xDepOn'].forEach(id => X(id).addEventListener('change', updateTransferUI));
 
-  // 依板類分班：同一筆報名有單板也有雙板 → 兩班分別試算（每班：這班已付訂金人數＋這次人數）
-  function discOf(opt){ try { return JSON.parse(opt && opt.dataset.disc || 'null'); } catch(_) { return null; } }
-  function splitPeople(people){
-    const g = {};
-    people.forEach(p => { const k = p.discipline === '單板' ? 'sb' : p.discipline === '雙板' ? 'ski' : ''; (g[k] = g[k] || []).push(p); });
-    // 還沒選板類的人先算進已選的那一班（都沒選就當同一班）
-    const keys = Object.keys(g).filter(Boolean);
-    if (g[''] && keys.length === 1) { g[keys[0]] = g[keys[0]].concat(g['']); delete g['']; }
-    if (g[''] && !keys.length) { g.ski = g['']; delete g['']; }
-    return ['ski', 'sb'].filter(k => g[k]).map(k => ({ k, n: g[k].length }));
-  }
-  function partsOf(people, opt){
-    const kind = (opt && opt.dataset.kind) || 'regular', dd = discOf(opt);
-    return splitPeople(people).map(p => {
-      // 現有的同項目班塞得下才加入（算進已付訂金人數）；塞不下就是開新班
-      const x = dd && dd[p.k], paid = x && x.state === 'open' && x.left >= p.n ? (x.paid || 0) : 0;
-      return { ...p, paid, cls: paid + p.n, unit: unitOf(kind, paid + p.n) };
-    });
+  // 試算（暫定）：包班＝開新班，依你們的人數；併班＝加入目前可以加入、塞得下的班（已付訂金人數＋你們），沒有就開新班
+  function plan(n, d, mode){
+    const tb = TB(d), kind = (d && d.kind) || 'regular';
+    const s = mode === '併班' ? sharedOf(d).find(x => x.left >= n) : null;
+    const paid = s ? (s.paid || 0) : 0, cls = paid + n;
+    return { s, paid, cls, unit: unitOf(tb, kind, cls), formedUnit: unitOf(tb, kind, Math.max(cls, minShared)), kind };
   }
   function updateSum(){
     const people = document.querySelector('#people .person') ? readPeople() : [];
     const n = people.length;
     const opt = document.getElementById('date').selectedOptions[0];
     const other = opt && opt.value === '其他日期／Other';
-    const kind = (opt && opt.dataset.kind) || 'regular';
+    const d = opt && byLabel(opt.value);
     const sum = document.getElementById('sumline');
-    const parts = partsOf(people, opt), mixed = parts.length > 1;
-    document.getElementById('mixWarn').style.display = mixed ? 'block' : 'none';
     if (!n) { sum.style.display='none'; return; }
     sum.style.display='';
-    if (other) { sum.innerHTML = lang==='en' ? `${n} guest${n>1?'s':''} · We'll email you when more dates open.` : `${n} 位・開放更多日期時會 Email 通知你`; return; }
-    const x = transferCost(readTransfer(), n);
-    const sub = parts.reduce((t, p) => t + p.unit * p.n, 0), total = sub + x.total;
-    const season = kind === 'peak' ? (lang==='en' ? 'peak' : '旺季') : (lang==='en' ? 'low season' : '淡季');
-    const DN = { ski: ['雙板班', 'Ski class'], sb: ['單板班', 'Snowboard class'] };
-    const partTxt = parts.map(p => lang==='en'
-      ? `${mixed ? DN[p.k][1] + ': ' : ''}${p.n} × ¥${yen(p.unit)}${p.paid ? ` (class of ${p.cls})` : ''}`
-      : `${mixed ? DN[p.k][0] + ' ' : ''}${p.n} 人 × ¥${yen(p.unit)}${p.paid ? `（這班共 ${p.cls} 人）` : ''}`).join(lang==='en' ? ' + ' : '＋');
-    sum.innerHTML = lang==='en'
-      ? `${partTxt} (${season}) = ¥${yen(sub)}${x.legs ? ` · Airport transfer (${x.legs === 2 ? 'both ways' : 'one way'}, ${x.big ? 'large' : 'standard'} car) ¥${yen(x.total)}` : ''} · <b>Total ¥${yen(total)}</b><br><small>Provisional: if more students join your class, everyone's price drops.</small>`
-      : `${partTxt}（${season}）＝ ¥${yen(sub)}${x.legs ? `｜機場接送（${x.legs === 2 ? '接機＋送機' : '單程'}・${x.big ? '大車' : '小車'}）¥${yen(x.total)}` : ''}｜<b>總價 ¥${yen(total)}</b><br><small>暫定價格：之後同一班有人加入，全班每人價格會再降。</small>`;
+    if (other) { sum.innerHTML = T(`${n} 位・開放更多日期時會 Email 通知你`, `${n} guest${n>1?'s':''} · We'll email you when more dates open.`); return; }
+    const mode = modeVal(), p = plan(n, d, mode), x = transferCost(readTransfer(), n);
+    const sub = p.unit * n, total = sub + x.total;
+    const season = p.kind === 'peak' ? T('旺季', 'peak') : T('淡季', 'low season');
+    const trip = d ? tripName(d, lang==='en') : '';
+    const head = T(`${n} 人 × ¥${yen(p.unit)}${p.paid ? `（這班共 ${p.cls} 人）` : ''}（${[trip, season].filter(Boolean).join('・')}）`,
+                   `${n} × ¥${yen(p.unit)}${p.paid ? ` (class of ${p.cls})` : ''} (${[trip, season].filter(Boolean).join(', ')})`);
+    const xf = x.legs ? T(`｜機場接送（${x.legs === 2 ? '接機＋送機' : '單程'}・${x.big ? '4–6 人' : '1–3 人'}）¥${yen(x.total)}`, ` · Airport transfer (${x.legs === 2 ? 'both ways' : 'one way'}, ${x.big ? '4–6' : '1–3'} people) ¥${yen(x.total)}`) : '';
+    const shareNote = mode === '併班' && p.cls < minShared
+      ? T(`<br><small>併班 ${minShared} 人成團；成團時每人 ¥${yen(p.formedUnit)}，人越多越便宜。</small>`, `<br><small>Shared classes run with ${minShared}+; at ${minShared} riders it's ¥${yen(p.formedUnit)} each, and less with more.</small>`) : '';
+    const lift = d && d.guideDays ? T(`<br><small>另外第一天收取雪票預付金每人 ¥${yen(LIFT * d.guideDays)}（多退少補）。</small>`, `<br><small>Plus a lift pass prepayment of ¥${yen(LIFT * d.guideDays)} per person on Day 1 (settled at the end).</small>`) : '';
+    sum.innerHTML = T(`${head} ＝ ¥${yen(sub)}${xf}｜<b>總價 ¥${yen(total)}</b>`, `${head} = ¥${yen(sub)}${xf} · <b>Total ¥${yen(total)}</b>`)
+      + T('<br><small>暫定價格：之後同一班有人加入，全班每人價格會再降。</small>', "<br><small>Provisional: if more riders join your class, everyone's price drops.</small>")
+      + shareNote + lift;
   }
   f.adults.onchange = renderPeople; kids.onchange = renderPeople; document.getElementById('date').onchange = updateSum;
 
   // 7 人以上的 LINE / WhatsApp 按鈕（自動帶入訊息）
   function setOverLinks(){
     const d = document.getElementById('date').value;
-    const msg = lang==='en' ? `Hi! We're a group of 7+ and want the 5-Day All-Inclusive Ski Week${d?' ('+d+')':''}.` : `你好，我們 7 人以上，想報名旭川5天4夜一條龍全包${d?'（'+d+'）':''}`;
+    const msg = T(`你好，我們 7 人以上，想報名旭川追雪導滑${d?'（'+d+'）':''}`, `Hi! We're a group of 7+ and want the Asahikawa Powder Chase${d?' ('+d+')':''}.`);
     const lineId = (C.lineUrl||'').split('/').pop();
     const wa = (C.whatsappUrl||'').split('/').pop();
     document.querySelectorAll('[data-line-msg]').forEach(a => a.href = `https://line.me/R/oaMessage/${encodeURIComponent(lineId)}/?${encodeURIComponent(msg)}`);
@@ -946,72 +1042,75 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     const err = document.getElementById('err'); err.style.display = 'none';
     const show = (z,en) => { err.textContent = lang==='en'?en:z; err.style.display='block'; };
     const opt = document.getElementById('date').selectedOptions[0];
-    const transfer = readTransfer();
+    const transfer = readTransfer(), mode = modeVal();
+    const focus = [...document.querySelectorAll('#focus input:checked')].map(i => i.value);
+    const video = document.getElementById('video').value.trim();
     const data = {
+      mode, open: mode === '包班' && document.getElementById('open').checked, focus, video,
       name: document.getElementById('name').value.trim(), email: f.email.value.trim(), date: f.date.value,
       classId: opt && opt.dataset.id || '', people: readPeople(), transfer,
-      website: f.website.value, optin: !!(f.optin && f.optin.checked), lang, page: location.href, plan: 'allin'
+      website: f.website.value, optin: !!(f.optin && f.optin.checked), lang, page: location.href, plan: C.plan || 'powder'
     };
+    if (!mode) { f.querySelector('input[name="mode"]').focus(); return show('請選擇報名方式：自己揪團（包班）或一個人也能來（併班）。', 'Please choose how you are joining: private class or shared class.'); }
     if (!data.name) return show('請填寫姓名。','Please enter your name.');
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return show('請輸入正確的 Email。','Please enter a valid email.');
-    if (!data.date) return show('請選擇開班日期。','Please choose your camp dates.');
+    if (!data.date) return show('請選擇梯次。','Please choose your trip dates.');
     if (!data.people.length || data.people.length > size()) return show(`每班最多 ${size()} 人。`, `Up to ${size()} per class.`);
     const missing = document.querySelector('#people select:invalid, #people select option[value=""]:checked');
-    if (missing) { missing.closest('select') && missing.closest('select').focus(); return show('請把每個人的年齡、身高、體重、鞋子、衣服尺寸、雙板／單板、程度都選好。','Please fill in every field for each person.'); }
+    if (missing) { missing.closest('select') && missing.closest('select').focus(); return show('請把每個人的年齡、身高、體重、鞋子、衣服尺寸、雙板／單板、目前程度都選好。','Please fill in every field for each person, including current level.'); }
+    if (video && !/^https?:\/\/\S+\.\S+/i.test(video)) { document.getElementById('video').focus(); return show('影片連結請貼完整網址（https:// 開頭）。', 'Please paste the full video link (starting with https://).'); }
     for (const [k, zh, en] of [['arr', '接機', 'arrival'], ['dep', '送機', 'departure']]) {
       const t = transfer[k];
       if (t.on && (!t.flight || !t.date || !t.time)) return show(`請填寫${zh}的班機號碼、日期和時間。`, `Please fill in the flight number, date and time for your ${en} transfer.`);
     }
-    const dd = discOf(opt);
-    if (dd) {
-      for (const p of splitPeople(data.people)) {
-        const x = dd[p.k], zhN = p.k === 'sb' ? '單板班' : '雙板班', enN = p.k === 'sb' ? 'snowboard' : 'ski';
-        if (x && x.max < p.n) return show(x.max ? `這個日期的${zhN}只剩 ${x.max} 個名額，請減少人數或選其他日期。` : `這個日期的${zhN}已經沒有名額，請選其他日期。`,
-          x.max ? `Only ${x.max} ${enN} seat(s) left on these dates. Please choose fewer people or other dates.` : `There are no ${enN} seats left on these dates. Please choose other dates.`);
-      }
-    } else if (opt && opt.dataset.left !== undefined && +opt.dataset.left < data.people.length) return show(`這一班只剩 ${opt.dataset.left} 個名額，請減少人數或選其他日期。`, `Only ${opt.dataset.left} seat(s) left on these dates. Please choose fewer people or other dates.`);
+    const d = opt && byLabel(opt.value), n = data.people.length;
+    if (d) {
+      const fitsShared = sharedOf(d).some(x => x.left >= n);
+      if (mode === '包班' && classesLeft(d) <= 0) return show('這個梯次已經沒有空班可以包班，可以改選「併班」或其他日期。', 'There are no empty classes left on these dates for a private class. Try a shared class or other dates.');
+      if (mode === '併班' && classesLeft(d) <= 0 && !fitsShared) return show('這個梯次的併班名額不夠，請減少人數或選其他日期。', 'Not enough shared seats on these dates. Please choose fewer people or other dates.');
+    }
     const btn = document.getElementById('submitBtn'); btn.disabled = true; btn.style.opacity = .6;
 
     let ok = false;
     try {
       const r = await fetch(C.backend, { method:'POST', headers:{'Content-Type':'application/json'}, body: JSON.stringify(data) });
       ok = r.ok;
-      if (r.status === 409) { // 這一班剛被訂走
+      if (r.status === 409) { // 這一梯剛被訂走
         const j = await r.json().catch(() => ({}));
         seatsAt = 0; await loadSeats();
         btn.disabled = false; btn.style.opacity = 1;
-        if (j.error === 'inquire') return show('這一班快開課了，請直接用 LINE 詢問我們。', 'This camp starts very soon. Please message us directly.');
-        if (j.disc === '單板' || j.disc === '雙板') { const enN = j.disc === '單板' ? 'snowboard' : 'ski';
-          return show(`抱歉，這個日期的${j.disc}班名額不夠（剩 ${j.left || 0} 個）。請選其他日期。`, `Sorry, there aren't enough ${enN} seats on these dates (${j.left || 0} left). Please choose other dates.`); }
-        return show(`抱歉，這一班剛剛被訂走，只剩 ${j.left || 0} 個名額。請選其他日期。`, `Sorry, these dates just filled up (${j.left || 0} seat(s) left). Please choose other dates.`);
+        if (j.error === 'inquire') return show('這一梯快出發了，請直接用 LINE 詢問我們。', 'This trip starts very soon. Please message us directly.');
+        return show(`抱歉，這一梯剛剛被訂走，只剩 ${j.left || 0} 個名額。請選其他日期。`, `Sorry, these dates just filled up (${j.left || 0} seat(s) left). Please choose other dates.`);
       }
     } catch(_) {}
     // 每次都用 Web3Forms 寄一封通知給 Emi；後端失敗時這封也是備援，名單不會掉
     const backendOk = ok;
     try {
-      const n = data.people.length, kind = (opt && opt.dataset.kind) || 'regular', x = transferCost(transfer, n);
-      const parts = partsOf(data.people, opt), sub = parts.reduce((t, p) => t + p.unit * p.n, 0);
+      const x = transferCost(transfer, n), p = plan(n, d, mode);
       const legTxt = (t, z) => t.on ? `${z} ${t.flight} ${t.date} ${t.time}` : '';
       const r2 = await fetch('https://api.web3forms.com/submit', { method:'POST', headers:{'Content-Type':'application/json',Accept:'application/json'},
-        body: JSON.stringify({ access_key: C.web3formsKey, subject: `【一條龍全包${backendOk?'':'・後端失敗備援'}】${data.date}｜${n}人｜${data.name}｜${data.email}`, from_name: 'HPC 一條龍全包',
-          '日期': data.date, '人數': n, '姓名': data.name, 'Email': data.email,
-          '每人價格（暫定）': parts.map(p => `${p.k === 'sb' ? '單板班' : '雙板班'} ${p.n} 人 ¥${yen(p.unit)}`).join('／') + `（${kind === 'peak' ? '旺季' : '淡季'}）`, '機場接送': x.legs ? `${[legTxt(transfer.arr, '接機'), legTxt(transfer.dep, '送機')].filter(Boolean).join('／')}｜¥${yen(x.total)}` : '不需要',
-          '總價（試算）': `¥${yen(sub + x.total)}`,
-          '每位資料': data.people.map((p,i)=>`${i+1}. ${p.type} ${p.age}歲 ${p.height}cm ${p.weight}kg 鞋${p.shoe} ${p.size} ${p.discipline} ${p.level}`).join(' / '),
+        body: JSON.stringify({ access_key: C.web3formsKey, subject: `【追雪導滑・${mode}${backendOk?'':'・後端失敗備援'}】${data.date}｜${n}人｜${data.name}｜${data.email}`, from_name: 'HPC 追雪導滑',
+          '日期': data.date, '天數': d ? tripName(d) : '', '報名方式': mode === '併班' ? '一個人也能來（併班）' : '自己揪團（包班）',
+          '開放其他人加入': mode === '包班' ? (data.open ? '是' : '否') : '（併班）', '人數': n, '姓名': data.name, 'Email': data.email,
+          '每人價格（暫定）': `¥${yen(p.unit)}（${p.kind === 'peak' ? '旺季' : '淡季'}${p.paid ? `・這班共 ${p.cls} 人` : ''}）`,
+          '機場接送': x.legs ? `${[legTxt(transfer.arr, '接機'), legTxt(transfer.dep, '送機')].filter(Boolean).join('／')}｜¥${yen(x.total)}` : '不需要',
+          '總價（試算）': `¥${yen(p.unit * n + x.total)}`,
+          '想加強什麼': focus.join('、') || '（未填）', '影片連結': video || '（未附）',
+          '每位資料': data.people.map((q,i)=>`${i+1}. ${q.type} ${q.age}歲 ${q.height}cm ${q.weight}kg 鞋${q.shoe} ${q.size} ${q.discipline} 程度：${q.level}`).join(' / '),
           '語言': lang, '收開放通知': data.optin ? '是' : '否', '後端': backendOk ? '已收到' : '失敗，請手動處理', '頁面': data.page }) });
       if (!backendOk) ok = r2.ok;
     } catch(_) {}
     if (ok) {
       try { fbq('track','Lead'); } catch(_) {}
       const wait = data.date === '其他日期／Other' ? '&wait=1' : '';
-      location.href = 'camp-thanks.html?lang=' + lang + '&date=' + encodeURIComponent(data.date) + wait;
+      location.href = 'camp-thanks.html?lang=' + lang + '&date=' + encodeURIComponent(data.date) + '&mode=' + (mode === '併班' ? 'shared' : 'private') + wait;
     } else {
       btn.disabled = false; btn.style.opacity = 1;
       show('送出失敗，請再試一次，或直接加 LINE 詢問。','Something went wrong. Please try again, or message us on WhatsApp.');
     }
   });
 
-  // 班次和剩餘名額：向後端查詢（滿班換日期都由後端決定）
+  // 梯次和剩餘名額：向後端查詢（分班由後端決定）
   const seatsUrl = (C.backend || '').replace(/\/api\/camp-lead$/, '/api/classes');
   let seatsAt = 0;
   async function loadSeats(retry){
@@ -1019,7 +1118,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     seatsAt = Date.now();
     try {
       const r = await fetch(seatsUrl); const j = await r.json();
-      if (j.ok) { window.__classes = j.classes || []; window.__seasonBooked = j.seasonBooked; window.__classesFailed = false; renderDates(); updateSum(); setOverLinks && setOverLinks(); return; }
+      if (j.ok) { window.__classes = j.classes || []; window.__seasonBooked = j.seasonBooked; window.__classesFailed = false; renderDates(); updateSum(); setOverLinks(); return; }
       throw new Error('not ok');
     } catch(_) {
       if (!retry) { seatsAt = 0; setTimeout(() => loadSeats(true), 3000); return; }
@@ -1030,6 +1129,26 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   applyLang();
   updateTransferUI();
   loadSeats();
+})();
+</script>
+<script>
+/* 短片滑到畫面才播放；減少動態效果或省流量時不自動播放 */
+(function(){
+  var c = navigator.connection;
+  var still = (window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches) || !!(c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')));
+  function lang(){ var en = document.body.classList.contains('lang-en');
+    [].forEach.call(document.querySelectorAll('[data-alt-en]'), function(el){ el.alt = el.getAttribute(en ? 'data-alt-en' : 'data-alt-zh'); });
+    [].forEach.call(document.querySelectorAll('[data-label-en]'), function(el){ el.setAttribute('aria-label', el.getAttribute(en ? 'data-label-en' : 'data-label-zh')); }); }
+  lang(); if (window.MutationObserver) new MutationObserver(lang).observe(document.body, { attributes:true, attributeFilter:['class'] });
+  var vids = [].slice.call(document.querySelectorAll('video[data-inview]'));
+  function poster(v){ if (!v.poster && v.getAttribute('data-poster')) v.poster = v.getAttribute('data-poster'); }
+  if (!('IntersectionObserver' in window)) { vids.forEach(function(v){ poster(v); v.controls = true; }); return; }
+  var near = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { poster(e.target); near.unobserve(e.target); } }); }, { rootMargin:'600px 0px' });
+  vids.forEach(function(v){ near.observe(v); if (still) v.controls = true; });
+  if (still) return;
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+    if (e.isIntersecting) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); } else { v.pause(); } }); }, { threshold:.5 });
+  vids.forEach(function(v){ io.observe(v); });
 })();
 </script>
 </body>

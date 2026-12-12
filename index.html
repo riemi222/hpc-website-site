@@ -3,13 +3,13 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="旭川在地滑雪團隊。5天4夜一條龍全包：住宿、3天同一位教練課程、雪票、裝備租借、每日雪場接駁，1–6人成班，人越多每人越便宜。另有機場接送、雪具寄放保養、北海道包車。">
-<title>旭川滑雪一條龍｜5天4夜全包・中文教練｜Hokkaido Powder Club</title>
+<meta name="description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑北海道旭川的粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿和每日雪場交通。可包班或併班，2 人同行每人 ¥298,000 起。">
+<title>旭川追雪導滑｜會連續轉彎就來滑粉雪和樹林｜Hokkaido Powder Club</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
   /* ============================================================
      index.html — 第1步改版
-     結構：nav（部落格｜FAQ｜EN）→ 第一屏標題＋二選一（一條龍全包／自由搭配）
+     結構：nav（追雪行程｜單項服務▾｜FAQ｜部落格｜EN）→ 第一屏（追雪導滑）→ 三步驟 → 包班／併班 → 參加條件 → 雪場 → 單項服務 → 自由搭配
      → 學員評價 → 信任區（關於我們、政策）→ footer
      價格與截止日從 js/site-config.js 讀取
      ============================================================ */
@@ -154,6 +154,112 @@
 
   footer{ text-align:center; padding:2.5rem; font-size:.75rem; color:var(--muted); font-family:'DM Sans', sans-serif; letter-spacing:.05em; border-top:1px solid var(--line); }
   footer a{ color:var(--accent-bright); }
+
+  /* ===== 追雪導滑改版（2026-12） ===== */
+  .br-d{ display:inline; }
+  @media (max-width:640px){ .br-d{ display:none; } }
+  .wrap{ max-width:1080px; margin:0 auto; }
+  .hero{ background:#0d2846; color:#fff; padding:4.2rem 6vw 4.4rem; font-family:'Noto Sans TC', sans-serif; }
+  .hero__inner{ max-width:1080px; margin:0 auto; }
+  .hero__kicker{ font-size:.85rem; letter-spacing:.08em; color:#9fc3e6; margin-bottom:.9rem; }
+  .hero__title{ font-weight:900; font-size:clamp(1.8rem, 4.2vw, 3.1rem); line-height:1.32; }
+  .hero__sub{ margin-top:1rem; font-size:clamp(1rem, 1.7vw, 1.2rem); line-height:1.75; color:#dbe4ef; }
+  .hero__price{ margin-top:1.4rem; font-size:1rem; line-height:1.8; color:#dbe4ef; }
+  .hero__price b{ font-family:'DM Sans', sans-serif; font-weight:500; font-size:1.7rem; color:#ffd166; }
+  .hero__when{ font-size:.88rem; color:#b9c8dc; }
+  .hero__btn{ display:inline-block; margin-top:1.6rem; background:#e8662c; color:#fff; text-decoration:none; font-weight:700; font-size:1.05rem; padding:1rem 2rem; border-radius:12px; }
+  .hero__btn:hover{ background:#d4561f; }
+  @media (max-width:640px){ .hero{ padding:2.6rem 18px 2.8rem; } .hero__sep{ display:block; height:0; overflow:hidden; } .hero__btn{ display:block; text-align:center; } }
+  .why, .modes, .singles{ font-family:'Noto Sans TC', sans-serif; color:#0d2846; padding:3.4rem 6vw; }
+  .why{ background:#fff; }
+  .why__lead{ font-weight:900; font-size:clamp(1.3rem, 2.6vw, 1.85rem); line-height:1.45; margin-bottom:1.6rem; }
+  .steps{ list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:1rem; }
+  .steps__item{ display:flex; gap:.8rem; align-items:flex-start; background:#f4f6f9; border-radius:14px; padding:1.2rem 1.1rem; font-size:.98rem; line-height:1.65; }
+  .steps__no{ flex:0 0 auto; width:1.9rem; height:1.9rem; border-radius:50%; background:#e8662c; color:#fff; font-weight:700; display:flex; align-items:center; justify-content:center; font-family:'DM Sans', sans-serif; }
+  .modes{ background:#f4f6f9; }
+  .block__title{ font-weight:900; font-size:clamp(1.3rem, 2.4vw, 1.7rem); margin:0 0 1rem; }
+  .block__note{ margin:-.5rem 0 1rem; color:#4a5a6e; font-size:.92rem; }
+  .modes__grid{ display:grid; grid-template-columns:1fr 1fr; gap:1.2rem; margin-bottom:2.4rem; }
+  .mode{ display:flex; flex-direction:column; background:#fff; border:1px solid #dde3ea; border-radius:18px; padding:1.6rem 1.5rem; }
+  .mode--private{ border-top:5px solid #e8662c; }
+  .mode--shared{ border-top:5px solid #1f6fc8; }
+  .mode__title{ font-weight:900; font-size:1.25rem; margin-bottom:.5rem; }
+  .mode__text{ flex:1; font-size:.97rem; line-height:1.75; color:#33445a; }
+  .mode__btn{ display:block; margin-top:1.1rem; text-align:center; text-decoration:none; font-weight:700; padding:.85rem 1rem; border-radius:12px; color:#fff; background:#e8662c; }
+  .mode--shared .mode__btn{ background:#1f6fc8; }
+  .mode__btn:hover{ filter:brightness(.93); }
+  .cond{ background:#fff8e6; border:2px solid #f2c14e; border-radius:16px; padding:1.3rem 1.4rem; margin-bottom:2.4rem; }
+  .cond__title{ font-weight:900; font-size:1.1rem; margin-bottom:.45rem; }
+  .cond p{ font-size:.98rem; line-height:1.8; color:#33445a; }
+  .resorts{ list-style:none; display:grid; grid-template-columns:repeat(3,1fr); gap:.8rem; }
+  .resorts__item{ background:#fff; border:1px solid #dde3ea; border-radius:12px; padding:.9rem 1rem; display:flex; flex-direction:column; gap:.2rem; }
+  .resorts__item b{ font-size:1rem; }
+  .resorts__item span{ font-size:.88rem; color:#4a5a6e; line-height:1.6; }
+  .singles{ background:#e4eef8; border-top:1px solid #cddcec; border-bottom:1px solid #cddcec; }
+  .ones{ display:grid; grid-template-columns:repeat(4,1fr); gap:.9rem; }
+  .one{ display:flex; flex-direction:column; gap:.25rem; background:#fff; border:1px solid #d3e0ee; border-radius:14px; padding:1.1rem 1rem; color:#0d2846; text-decoration:none; transition:transform .15s, box-shadow .15s; }
+  .one:hover{ transform:translateY(-2px); box-shadow:0 8px 20px rgba(13,40,70,.1); }
+  .one svg{ width:28px; height:28px; color:#1f6fc8; margin-bottom:.3rem; }
+  .one__name{ font-weight:700; font-size:1rem; }
+  .one__text{ font-size:.86rem; color:#4a5a6e; line-height:1.6; flex:1; }
+  .one__price{ font-size:.84rem; color:#4a5a6e; margin-top:.3rem; }
+  .one__price b{ color:#0d2846; }
+  .choose--free{ padding-top:2.6rem; }
+  .choose__grid--one{ grid-template-columns:1fr; max-width:720px; }
+  .choose__grid--one .choose__left{ grid-column:auto; }
+  @media (max-width:899px){
+    .why, .modes, .singles{ padding:2.4rem 16px; }
+    .steps, .modes__grid{ grid-template-columns:1fr; }
+    .resorts{ grid-template-columns:1fr 1fr; }
+    .ones{ grid-template-columns:1fr 1fr; }
+  }
+  @media (max-width:480px){ .resorts, .ones{ grid-template-columns:1fr; } }
+
+  /* ===== 照片與影片（2026-12） ===== */
+  .hero{ position:relative; overflow:hidden; }
+  .hero__grid{ max-width:1080px; margin:0 auto; display:grid; grid-template-columns:minmax(0,1fr) auto; gap:3rem; align-items:center; }
+  .hero__grid .hero__inner{ max-width:none; margin:0; }
+  .hero__media{ position:relative; width:min(30vw,320px); aspect-ratio:9/16; border-radius:22px; overflow:hidden; background:#0a1f38; box-shadow:0 18px 40px rgba(0,0,0,.35); }
+  .hero__video{ display:block; width:100%; height:100%; object-fit:cover; }
+  @media (max-width:768px){
+    .hero{ min-height:calc(100vh - 60px); min-height:calc(100svh - 60px); display:flex; align-items:flex-end; padding:5rem 18px 2.4rem; }
+    .hero__grid{ display:block; width:100%; }
+    .hero__media{ position:absolute; inset:0; width:auto; aspect-ratio:auto; border-radius:0; box-shadow:none; }
+    .hero__media::after{ content:""; position:absolute; inset:0; background:linear-gradient(180deg,rgba(8,22,40,.2) 0%,rgba(8,22,40,.35) 40%,rgba(8,22,40,.9) 100%); }
+    .hero__inner{ position:relative; z-index:1; }
+  }
+  .why__grid{ display:grid; grid-template-columns:minmax(0,5fr) minmax(0,7fr); gap:1.4rem; align-items:start; }
+  .why__grid .steps{ grid-template-columns:1fr; }
+  .why__img{ margin:0; }
+  .why__img img{ display:block; width:100%; height:auto; aspect-ratio:4/5; object-fit:cover; border-radius:16px; }
+  @media (max-width:640px){ .why__grid{ grid-template-columns:1fr; } .why__img img{ aspect-ratio:4/3; object-position:center 40%; } }
+  .clips{ background:#0d2846; color:#fff; padding:3.4rem 6vw; font-family:'Noto Sans TC', sans-serif; overflow:hidden; }
+  .clips .block__title{ color:#fff; }
+  .clips__row{ display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1rem; max-width:900px; }
+  .clip{ margin:0; }
+  .clip video{ display:block; width:100%; height:auto; aspect-ratio:9/16; object-fit:cover; border-radius:16px; background:#14365c; }
+  .clip figcaption{ margin-top:.6rem; font-weight:700; text-align:center; letter-spacing:.04em; }
+  @media (max-width:640px){
+    .clips__row{ display:flex; overflow-x:auto; scroll-snap-type:x mandatory; gap:.8rem; margin:0 -6vw; padding:0 6vw .3rem; scrollbar-width:none; }
+    .clips__row::-webkit-scrollbar{ display:none; }
+    .clip{ flex:0 0 62vw; scroll-snap-align:center; }
+  }
+  .mode__img{ display:block; width:100%; height:auto; aspect-ratio:3/2; object-fit:cover; border-radius:12px; margin-bottom:1rem; }
+  .cond--img{ display:grid; grid-template-columns:minmax(0,1fr) 190px; gap:1.2rem; align-items:center; }
+  .cond__img{ display:block; width:100%; height:auto; aspect-ratio:3/4; object-fit:cover; object-position:center 70%; border-radius:12px; }
+  @media (max-width:640px){ .cond--img{ grid-template-columns:minmax(0,1fr) 104px; align-items:start; } }
+  .resorts__item{ overflow:hidden; }
+  .resorts__img{ display:block; width:calc(100% + 2rem); max-width:none; margin:-.9rem -1rem .55rem; height:auto; aspect-ratio:3/2; object-fit:cover; }
+  .final{ position:relative; overflow:hidden; color:#fff; font-family:'Noto Sans TC', sans-serif; background:linear-gradient(180deg,#4a78b8 0%,#8db1d8 55%,#e9f0f6 100%); min-height:620px; }
+  .final__img{ position:absolute; top:0; right:0; bottom:0; height:100%; width:min(46%,520px); object-fit:cover; object-position:center 60%; -webkit-mask-image:linear-gradient(90deg,transparent 0,#000 32%); mask-image:linear-gradient(90deg,transparent 0,#000 32%); }
+  .final__inner{ position:relative; z-index:1; max-width:1080px; margin:0 auto; padding:8rem 6vw; }
+  .final__title{ font-weight:900; font-size:clamp(1.8rem,4vw,2.9rem); line-height:1.3; text-shadow:0 2px 14px rgba(10,40,80,.35); }
+  .final__btn{ margin-top:1.4rem; }
+  @media (max-width:768px){
+    .final{ min-height:min(178vw,960px); text-align:center; }
+    .final__img{ width:100%; object-position:center bottom; -webkit-mask-image:none; mask-image:none; }
+    .final__inner{ padding:3.2rem 6vw 0; }
+  }
 </style>
 <link rel="stylesheet" href="css/site-shell.css">
 <script src="js/site-config.js" defer></script>
@@ -182,16 +288,17 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hokkaido Powder Club">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="旭川滑雪一條龍｜5天4夜全包・中文教練｜Hokkaido Powder Club">
-<meta property="og:description" content="旭川在地滑雪團隊。5天4夜一條龍全包：住宿、3天同一位教練課程、雪票、裝備租借、每日雪場接駁，1–6人成班，人越多每人越便宜。另有機場接送、雪具寄放保養、北海道包車。">
+<meta property="og:title" content="旭川追雪導滑｜會連續轉彎就來滑粉雪和樹林｜Hokkaido Powder Club">
+<meta property="og:description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑北海道旭川的粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿和每日雪場交通。可包班或併班，2 人同行每人 ¥298,000 起。">
 <meta property="og:url" content="https://yukiway.com/">
-<meta property="og:image" content="https://yukiway.com/img/og-image.jpg">
-<meta property="og:image:width" content="1200">
-<meta property="og:image:height" content="630">
+<link rel="preload" as="image" href="images/powder/hero-trees-poster.jpg" fetchpriority="high">
+<meta property="og:image" content="https://yukiway.com/images/powder/asahidake-group-steam.jpg">
+<meta property="og:image:width" content="1600">
+<meta property="og:image:height" content="1198">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="旭川滑雪一條龍｜5天4夜全包・中文教練｜Hokkaido Powder Club">
-<meta name="twitter:description" content="旭川在地滑雪團隊。5天4夜一條龍全包：住宿、3天同一位教練課程、雪票、裝備租借、每日雪場接駁，1–6人成班，人越多每人越便宜。另有機場接送、雪具寄放保養、北海道包車。">
-<meta name="twitter:image" content="https://yukiway.com/img/og-image.jpg">
+<meta name="twitter:title" content="旭川追雪導滑｜會連續轉彎就來滑粉雪和樹林｜Hokkaido Powder Club">
+<meta name="twitter:description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑北海道旭川的粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿和每日雪場交通。可包班或併班，2 人同行每人 ¥298,000 起。">
+<meta name="twitter:image" content="https://yukiway.com/images/powder/asahidake-group-steam.jpg">
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -203,8 +310,8 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
     "HPC"
   ],
   "url": "https://yukiway.com/",
-  "image": "https://yukiway.com/img/og-image.jpg",
-  "description": "以北海道旭川為據點的滑雪團隊，提供中文、英文、日文滑雪與單板教學。主打旭川5天4夜滑雪一條龍全包：住宿、3天同一位教練課程、雪票、裝備租借、每日雪場接駁。另有機場接送、雪具寄放保養、北海道包車。",
+  "image": "https://yukiway.com/images/powder/asahidake-group-steam.jpg",
+  "description": "以北海道旭川為據點的滑雪團隊，提供中文、英文、日文教學。主打旭川追雪導滑：給已經會連續轉彎的人，每天依雪況選雪場，同一位教練帶你滑粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿與每日雪場交通。另有機場接送、旭川住宿、雪板倉儲保養與私人課。",
   "areaServed": {
     "@type": "City",
     "name": "Asahikawa"
@@ -215,7 +322,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
     "addressRegion": "Hokkaido",
     "addressCountry": "JP"
   },
-  "priceRange": "¥228,000–¥518,000",
+  "priceRange": "¥188,000–¥788,000",
   "knowsLanguage": [
     "zh-Hant",
     "en",
@@ -252,53 +359,44 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
   "@context": "https://schema.org",
   "@type": "TouristTrip",
   "@id": "https://yukiway.com/camp.html#trip",
-  "name": "旭川5天4夜滑雪一條龍全包",
+  "name": "旭川追雪導滑",
   "url": "https://yukiway.com/camp.html",
-  "image": "https://yukiway.com/img/og-image.jpg",
-  "description": "旭川5天4夜滑雪全包：4 晚日式公寓單人房、3 天同一位教練課程（每天 5 小時，聖誕禮物公園 Santa Present Park／神居 Kamui）、雪票、全套雪具、每天雪場專車。1–6 人成班，人越多每人越便宜。機場接送可加購。",
+  "image": "https://yukiway.com/images/powder/asahidake-group-steam.jpg",
+  "description": "給已經會在綠線連續 S 彎的人（12 歲以上）。每天早上依雪況選雪場，同一位教練帶同一組人（每班最多 6 人，單板雙板同一班）滑粉雪、樹林和雪場外（依各雪場規定從開放閘門進入，不做登山滑雪）。12–2 月 5天4夜（3 天導滑）、3–4 月 7天6夜（5 天導滑），含日式公寓單人房住宿、每日住處⇄雪場交通、如有需要由教練提供雪崩安全裝備。不含雪票（第一天收取每人每天 ¥8,800 預付金代購，多退少補）與雪具。可選包班或併班（2 人成團）。",
   "touristType": [
-    "滑雪新手",
-    "單板新手",
-    "Beginner skiers",
-    "Beginner snowboarders"
+    "中級滑雪者",
+    "粉雪",
+    "Intermediate skiers",
+    "Intermediate snowboarders",
+    "Powder"
   ],
   "itinerary": {
     "@type": "ItemList",
-    "numberOfItems": 5,
+    "numberOfItems": 3,
     "itemListElement": [
       {
         "@type": "ListItem",
         "position": 1,
-        "name": "Day 1：14:00 入住旭川住處、自我介紹、教練課前說明，17:00 試穿雪具"
+        "name": "Day 1：16:00 在旭川住處集合、入住，晚上程度確認和裝備檢查"
       },
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Day 2：課程（目標：會煞車、會直滑）"
+        "name": "Day 2–4（7天6夜為 Day 2–6）：每天導滑，雪場依當天雪況決定"
       },
       {
         "@type": "ListItem",
         "position": 3,
-        "name": "Day 3：課程（目標：上下纜車、單邊轉彎）"
-      },
-      {
-        "@type": "ListItem",
-        "position": 4,
-        "name": "Day 4：課程（目標：連續轉彎，教練幫你錄影）"
-      },
-      {
-        "@type": "ListItem",
-        "position": 5,
-        "name": "Day 5：10:00 退房"
+        "name": "最後一天：10:00 退房"
       }
     ]
   },
   "offers": {
     "@type": "AggregateOffer",
     "priceCurrency": "JPY",
-    "lowPrice": 228000,
-    "highPrice": 518000,
-    "description": "每人價格，依該班總人數（1–6 人）與淡旺季計算",
+    "lowPrice": 188000,
+    "highPrice": 788000,
+    "description": "每人價格，依全班總人數（1–6 人）、天數（5天4夜／7天6夜）與淡旺季計算",
     "url": "https://yukiway.com/camp.html"
   },
   "provider": {
@@ -312,46 +410,118 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <nav class="site-nav">
   <a href="index.html" class="site-nav__brand">HOKKAIDO POWDER <span>CLUB</span></a>
   <div class="site-nav__links">
-    <a href="https://blog.yukiway.com/blog.html" class="cjk">部落格</a>
+    <a href="camp.html" class="cjk">追雪行程</a>
+    <details class="site-nav__dd"><summary class="cjk">單項服務</summary><div class="site-nav__menu" class="cjk"><a href="custom.html?item=transfer&amp;lang=zh">機場接送</a><a href="custom.html?item=lodging&amp;lang=zh">住宿</a><a href="custom.html?item=storage&amp;lang=zh">倉儲保養</a><a href="custom.html?item=lesson&amp;lang=zh">私人課</a></div></details>
     <a href="faq.html">FAQ</a>
-    <a href="account.html?lang=zh" class="cjk site-nav__acct" aria-label="我的訂單"><svg class="i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="t">我的訂單</span></a>
+    <a href="https://blog.yukiway.com/blog.html" class="cjk site-nav__opt">部落格</a>
+    <a href="account.html?lang=zh" class="site-nav__acct cjk" aria-label="我的訂單"><svg class="i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="t">我的訂單</span></a>
     <a href="en.html">EN</a>
   </div>
 </nav>
 
-<!-- 第一屏：標題 + 二選一（價格從 js/site-config.js 讀） -->
-<section class="choose" id="choose" aria-label="二選一：一條龍全包、自由搭配">
-  <div class="choose__head">
-    <h1 class="choose__title">旭川滑雪，你想怎麼滑？</h1>
-    <p class="choose__sub">第一次滑雪選全包，最省心；有經驗、想自己安排就選自由搭配。</p>
+<!-- 第一屏：旭川追雪導滑（價格從 js/site-config.js 讀） -->
+<section class="hero" id="top" aria-label="旭川追雪導滑">
+  <div class="hero__grid">
+  <div class="hero__inner">
+    <div class="hero__kicker">旭川追雪導滑・Asahikawa Powder Chase</div>
+    <h1 class="hero__title">會滑 S 彎，只是開始。<br class="br-d">真正好玩的，在壓雪道旁邊。</h1>
+    <p class="hero__sub">這次回家，你會說：「我滑過北海道的粉雪和樹林。」</p>
+    <p class="hero__price">2 人同行・每人 <b data-cfg="powder.d5from2">¥298,000</b> 起<span class="hero__when">（12–2 月 5天4夜）</span><span class="hero__sep">／</span><b data-cfg="powder.d7from2">¥478,000</b> 起<span class="hero__when">（3–4 月 7天6夜）</span></p>
+    <a class="hero__btn" href="camp.html">看行程與日期 →</a>
   </div>
+    <div class="hero__media"><video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="none" width="720" height="1280" poster="images/powder/hero-trees-poster.jpg" data-src="images/powder/hero-trees-loop.mp4" aria-label="黑岳樹林粉雪滑行影片"></video></div>
+  </div>
+</section>
 
-  <div class="choose__grid">
-    <!-- 右欄（手機排第一）：一條龍全包 -->
-    <div class="choose__right">
-      <article class="camp">
-        <span class="camp__tag">新手首選</span>
-        <div class="camp__kicker">旭川 5天4夜・一條龍全包</div>
-        <h2 class="camp__title">滑雪 <span class="nw">一條龍全包</span></h2>
-        <div class="camp__price">
-          <span class="camp__early">2 人同行（同項目）・淡季每人</span>
-          <span><span class="camp__amount" data-cfg="allin.price2">¥328,000</span><span class="camp__per"></span></span>
-        </div>
-        <div class="camp__save">比 1 人報名每人省 <span data-cfg="allin.save2">¥130,000</span>｜人越多，每人越便宜｜旺季每人 <span data-cfg="allin.peak2">¥358,000</span></div>
-        <ul class="camp__list">
-          <li>4晚住宿（日式公寓單人房）</li>
-          <li>3天課程（同一位教練，最多 6 人）</li>
-          <li>雪票＋全套雪衣雪具</li>
-          <li>每天雪場專車</li>
-          <li>機場接送可加購</li>
-        </ul>
-        <div class="camp__badge">1 人也開班・揪越多人越便宜</div>
-        <a class="camp__btn" href="camp.html">看開班日期與名額 →</a>
+<!-- 每年都在同一條綠線上？ -->
+<section class="why">
+  <div class="wrap">
+    <p class="why__lead">每年都來北海道，卻每年都在同一條綠線上？</p>
+    <div class="why__grid"><figure class="why__img"><img class="why__photo" src="images/powder/summit-rock-view.jpg" width="1199" height="1600" loading="lazy" decoding="async" alt="坐在旭岳的岩石上遠眺雪山"></figure><ol class="steps"><li class="steps__item"><span class="steps__no">1</span><span>每天早上看雪況，選當天雪最好的雪場</span></li><li class="steps__item"><span class="steps__no">2</span><span>同一位教練帶你滑，帶你進樹林和雪場外，邊滑邊教</span></li><li class="steps__item"><span class="steps__no">3</span><span>住宿和雪場交通都包好，你只要專心滑</span></li></ol></div>
+  </div>
+</section>
+
+<!-- 這就是壓雪道旁邊（短片） -->
+<section class="clips" aria-labelledby="clipsTitle">
+  <div class="wrap">
+    <h2 class="block__title" id="clipsTitle">這就是壓雪道旁邊</h2>
+    <div class="clips__row">
+      <figure class="clip"><video muted loop playsinline preload="none" width="720" height="1280" data-inview data-poster="images/powder/powder-pov-poster.jpg" src="images/powder/powder-pov.mp4" aria-label="粉雪第一視角"></video><figcaption>粉雪</figcaption></figure>
+      <figure class="clip"><video muted loop playsinline preload="none" width="720" height="1280" data-inview data-poster="images/powder/trees-sidehit-poster.jpg" src="images/powder/trees-sidehit.mp4" aria-label="黑岳樹林邊坡"></video><figcaption>樹林</figcaption></figure>
+      <figure class="clip"><video muted loop playsinline preload="none" width="720" height="1280" data-inview data-poster="images/powder/park-jump-poster.jpg" src="images/powder/park-jump.mp4" aria-label="公園跳台"></video><figcaption>公園</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<!-- 兩種報名方式：包班／併班 -->
+<section class="modes" id="modes">
+  <div class="wrap">
+    <h2 class="block__title">兩種報名方式</h2>
+    <div class="modes__grid">
+      <article class="mode mode--private">
+        <img class="mode__img" src="images/powder/asahidake-group-steam.jpg" width="1600" height="1198" loading="lazy" decoding="async" alt="四人在旭岳拿著雪板合照">
+        <h3 class="mode__title">自己揪團（包班）</h3>
+        <p class="mode__text">跟朋友一起來，整班只有你們。人越多，每人越便宜。</p>
+        <a class="mode__btn" href="camp.html?mode=private#book">我要包班 →</a>
       </article>
-
+      <article class="mode mode--shared">
+        <img class="mode__img" src="images/powder/chairlift-crew.jpg" width="1600" height="1199" loading="lazy" decoding="async" alt="四人在纜車上自拍">
+        <h3 class="mode__title">一個人也能來（併班）</h3>
+        <p class="mode__text">跟其他滑雪者同一班，2 人成團；沒成團，訂金全額退。</p>
+        <a class="mode__btn" href="camp.html?mode=shared#book">我要併班 →</a>
+      </article>
     </div>
 
-    <!-- 左欄（手機排最後）：自由搭配 -->
+    <div class="cond cond--img" role="note">
+      <div class="cond__body">
+      <h2 class="cond__title">參加條件</h2>
+      <p>能在綠線自己連續 S 彎滑到底，12 歲以上。單板雙板都可以，同一班一起滑。不確定自己的程度？報名時附一段滑行影片，我們幫你判斷。</p>
+      </div>
+      <img class="cond__img" src="images/powder/asahidake-turn-pink.jpg" width="1200" height="1600" loading="lazy" decoding="async" alt="穿粉紅外套在旭岳連續轉彎">
+    </div>
+
+    <h2 class="block__title">可能會去的雪場</h2>
+    <p class="block__note">每天依雪況選擇，不固定。</p>
+    <ul class="resorts"><li class="resorts__item"><b>神居（Kamui）</b><span>樹林和未壓雪道</span></li><li class="resorts__item"><img class="resorts__img" src="images/powder/asahidake-turn-pink.jpg" width="1200" height="1600" loading="lazy" style="object-position:center 72%" decoding="async" alt="穿粉紅外套在旭岳連續轉彎"><b>旭岳</b><span>大雪山的乾粉雪</span></li><li class="resorts__item"><img class="resorts__img" src="images/powder/trees-sidehit-poster.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="黑岳的樹林邊坡"><b>黑岳</b><span>層雲峽的陡坡和粉雪</span></li><li class="resorts__item"><b>富良野</b><span>長雪道和粉雪</span></li><li class="resorts__item"><b>聖誕禮物公園</b><span>公園和地形練習</span></li><li class="resorts__item"><b>比布</b><span>小而安靜，下雪後的隱藏粉雪</span></li></ul>
+  </div>
+</section>
+
+<!-- 只需要其中一項？（跟行程分開的獨立區塊） -->
+<section class="singles" id="services">
+  <div class="wrap">
+    <h2 class="block__title">只需要其中一項？</h2>
+    <div class="ones">
+      <a class="one" href="custom.html?item=transfer&amp;lang=zh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l2-5.5A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.5L21 13"/><rect x="2.5" y="13" width="19" height="5" rx="1.5"/><path d="M5.5 18v2M18.5 18v2"/><circle cx="7" cy="15.5" r=".6" fill="currentColor"/><circle cx="17" cy="15.5" r=".6" fill="currentColor"/></svg>
+        <span class="one__name">機場接送</span>
+        <span class="one__text">新千歲 ⇄ 旭川及各雪場專車</span>
+        <span class="one__price">單程 <b data-cfg="from.transfer">¥43,000</b> 起</span>
+      </a>
+      <a class="one" href="custom.html?item=lodging&amp;lang=zh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/></svg>
+        <span class="one__name">旭川住宿</span>
+        <span class="one__text">日式公寓單人房</span>
+        <span class="one__price">每晚 <b data-cfg="from.lodging">¥11,000</b> 起</span>
+      </a>
+      <a class="one" href="custom.html?item=storage&amp;lang=zh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5v11H3z"/><path d="M7 20v-7h10v7M7 16.5h10"/></svg>
+        <span class="one__name">雪板倉儲＋保養</span>
+        <span class="one__text">免扛雪板搭飛機</span>
+        <span class="one__price">每年 <b data-cfg="from.storage">¥16,000</b> 起</span>
+      </a>
+      <a class="one" href="custom.html?item=lesson&amp;lang=zh">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M8 10l4-2 3 3-2.5 3 3 3.5M12 8l-1 4.5"/><path d="M3 18.5l18-4"/></svg>
+        <span class="one__name">6 小時私人課</span>
+        <span class="one__text">還不會 S 彎？先上私人課，學會再來追雪。</span>
+        <span class="one__price">淡季 1 人 <b data-cfg="from.lesson">¥98,000</b> 起</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- 自由搭配（保留原本的卡片） -->
+<section class="choose choose--free">
+  <div class="choose__grid choose__grid--one">
     <div class="choose__left">
       <article class="free">
         <span class="free__tag">有經驗・想自己安排</span>
@@ -434,7 +604,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <section class="footer-zone">
   <div class="footer-zone-block about-zone">
     <div class="footer-zone-label">ABOUT US</div>
-    <p class="cjk">Hokkaido Powder Club（HPC）是以北海道旭川為據點的滑雪團隊，提供中文、英文、日文教學。主打旭川5天4夜滑雪一條龍全包，合作雪場包括神居 Kamui、聖誕禮物公園 Santa Present Park、旭岳、黑岳、比布 Pippu。</p>
+    <p class="cjk">Hokkaido Powder Club（HPC）是以北海道旭川為據點的滑雪團隊，提供中文、英文、日文教學。主打旭川追雪導滑：每天依雪況選雪場，同一位教練帶你滑粉雪和樹林，合作雪場包括神居 Kamui、聖誕禮物公園 Santa Present Park、旭岳、黑岳、比布 Pippu。</p>
     <p class="cjk">Hokkaido Powder Club 由 William 創立，常駐旭川，致力經營旭川與北海道各大滑雪場。以十年滑雪學校經營經驗為底，為大家帶來最好的冬季體驗。服務包含住宿交通、雪板倉儲保養、滑雪行程與專業訓練營。</p>
     <p class="cjk">我們的核心理念很簡單：來滑雪不該還要煩惱語言、交通、裝備這些瑣事。從你踏出機場的那一刻起，到滑完粉雪回家。每一段都有人幫你打理好，才叫做滑雪度假。</p>
   </div>
@@ -485,8 +655,36 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
   </div>
 </section>
 
+<!-- 最後報名區塊 -->
+<section class="final" aria-labelledby="finalTitle">
+  <img class="final__img" src="images/powder/panorama-stretch.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="穿藍外套的滑雪者在雪場伸展，遠方是群山">
+  <div class="final__inner">
+    <h2 class="final__title" id="finalTitle">今年，換一條線滑。</h2>
+    <a class="hero__btn final__btn" href="camp.html">選日期報名</a>
+  </div>
+</section>
+
 <footer class="site-footer cjk">Hokkaido Powder Club｜旭川・北海道｜<a href="asahikawa-ski.html">旭川滑雪完全指南</a>｜姊妹服務 <a href="https://www.snowisnow.com" target="_blank">Snowi 滑雪學校</a></footer>
 
 
+<script>
+/* 首屏影片：減少動態效果或省流量時只顯示 poster；短片滑到畫面才播放 */
+(function(){
+  var rm = window.matchMedia && matchMedia('(prefers-reduced-motion: reduce)').matches;
+  var c = navigator.connection; var slow = !!(c && (c.saveData || /(^|-)2g$/.test(c.effectiveType || '')));
+  var still = rm || slow;
+  var h = document.getElementById('heroVideo');
+  if (h && !still) { h.muted = true; h.src = h.getAttribute('data-src'); var p = h.play(); if (p && p.catch) p.catch(function(){}); }
+  var vids = [].slice.call(document.querySelectorAll('video[data-inview]'));
+  function poster(v){ if (!v.poster && v.getAttribute('data-poster')) v.poster = v.getAttribute('data-poster'); }
+  if (!('IntersectionObserver' in window)) { vids.forEach(function(v){ poster(v); if (still) v.controls = true; }); return; }
+  var near = new IntersectionObserver(function(es){ es.forEach(function(e){ if (e.isIntersecting) { poster(e.target); near.unobserve(e.target); } }); }, { rootMargin:'600px 0px' });
+  vids.forEach(function(v){ near.observe(v); if (still) v.controls = true; });
+  if (still) return;
+  var io = new IntersectionObserver(function(es){ es.forEach(function(e){ var v = e.target;
+    if (e.isIntersecting) { v.muted = true; var p = v.play(); if (p && p.catch) p.catch(function(){}); } else { v.pause(); } }); }, { threshold:.5 });
+  vids.forEach(function(v){ io.observe(v); });
+})();
+</script>
 </body>
 </html>

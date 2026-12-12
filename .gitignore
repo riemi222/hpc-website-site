@@ -1,0 +1,7 @@
+# 後端（Railway）不放在網站 repo：永遠不要 commit
+hpc-camp-backend/
+
+# 金鑰、環境變數
+.env
+.env.*
+*.pem
