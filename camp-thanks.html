@@ -113,9 +113,11 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
     ? `Hi! I'd like to ask about the Asahikawa Powder Chase${date ? ' (' + date + ')' : ''}.`
     : `你好，我想詢問旭川追雪導滑${date ? '（' + date + '）' : ''}`;
   const C = window.CONTACT;
+  const beginner = p.get('plan') === 'allin';
+  const msgB = lang === 'en' ? `Hi! I'd like to ask about the Beginner All-in-One trip${date ? ' (' + date + ')' : ''}.` : `你好，我想詢問新手一條龍 5天4夜${date ? '（' + date + '）' : ''}`;
   // LINE 官方帳號：開啟聊天並自動帶入訊息（未加好友會先顯示加好友）
-  document.getElementById('lineBtn').href = `https://line.me/R/oaMessage/${encodeURIComponent(C.lineId)}/?${encodeURIComponent(msg)}`;
-  document.getElementById('waBtn').href = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(msg)}`;
+  document.getElementById('lineBtn').href = `https://line.me/R/oaMessage/${encodeURIComponent(C.lineId)}/?${encodeURIComponent(beginner ? msgB : msg)}`;
+  document.getElementById('waBtn').href = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(beginner ? msgB : msg)}`;
   if (custom) {
     document.querySelector('h1').innerHTML = lang==='en' ? 'Your quote is on its way' : '估價已寄到你的信箱';
     document.querySelector('.sub').innerHTML = lang==='en' ? "We've received your request. Once we've confirmed everything, we'll get in touch within 24 hours." : '已收到你的報名，我們確認後，24 小時內會聯絡你。';
@@ -131,6 +133,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
       ? "We've received your booking. Once we've checked your level and confirmed your instructor, we'll get in touch within 24 hours. Shared classes run with 2 or more, confirmed 30 days before departure. <b>Please don't buy non-refundable flights until we confirm your class is running.</b>"
       : '已收到你的報名，我們確認程度和教練安排後，24 小時內會聯絡你。併班 2 人成團，出發前 30 天確認。<b>收到成團通知前，請先不要購買不可退的機票。</b>';
   }
+  if (beginner) document.querySelectorAll('.back').forEach(a => { a.href = 'beginner.html?lang=' + lang; a.innerHTML = lang==='en' ? '← Back to the beginner trip' : '← 回到新手班'; });
   if (p.get('wait') === '1') {
     document.querySelector('h1').innerHTML = lang==='en' ? "You're on the list" : '已幫你登記';
     document.querySelector('.sub').innerHTML = lang==='en' ? "We'll email you first when the next release opens." : '下一批開放時，會第一個 Email 通知你。';

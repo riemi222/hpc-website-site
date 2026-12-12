@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑北海道旭川的粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿和每日雪場交通。可包班或併班，2 人同行每人 ¥298,000 起。">
-<title>旭川追雪導滑｜會連續轉彎就來滑粉雪和樹林｜Hokkaido Powder Club</title>
+<meta name="description" content="在旭川滑雪，選一種適合你的玩法：第一次滑雪選新手一條龍 5天4夜（含雪票雪具，淡季 2 人同行每人 ¥328,000）；會 S 彎選追雪導滑 5天4夜，每天依雪況去雪最好的地方（2 人同行每人 ¥298,000 起）；也可以自由搭配機場接送、住宿和私人課。">
+<title>旭川滑雪｜新手一條龍・追雪導滑・自由搭配｜Hokkaido Powder Club</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
   /* ============================================================
@@ -260,6 +260,69 @@
     .final__img{ width:100%; object-position:center bottom; -webkit-mask-image:none; mask-image:none; }
     .final__inner{ padding:3.2rem 6vw 0; }
   }
+
+  /* ===== 三選一（新手班｜追雪導滑｜自由搭配）=====
+     品牌色：海軍藍 #0d2846（首屏底色）、橘 #e8662c（全站按鈕）、冰藍 --accent-bright
+     --orange-text #bf4d19：橘色小字用（白底／杏色底上對比 ≥ 4.5:1，WCAG AA）
+     淺杏色、淺冰藍是卡片底色（網站原本沒有對應的淺色，照設計參考色） */
+  :root{
+    --navy:#0d2846; --orange:#e8662c; --orange-hover:#c9531d; --orange-text:#bf4d19;
+    --apricot:#FFF4EA; --apricot-line:#F6D4B5; --apricot-tag:#FCE3CC; --apricot-tag-text:#9A4A12;
+    --icebg:#EEF5FA; --icebg-line:#D3E4EF; --icebg-tag:#D8EAF5; --icebg-tag-text:#1F5A80;
+  }
+  .pick{ background:#fff; color:var(--navy); padding:3rem 6vw 3.6rem; font-family:'Noto Sans TC', sans-serif; scroll-margin-top:70px; }
+  .pick__hint{ max-width:1080px; margin:0 auto 1.2rem; font-size:.92rem; line-height:1.7; color:#4a5a6e; text-align:center; }
+  .pick__hint .nw{ white-space:nowrap; }
+  .pick__hint .sep{ color:#9aa7b5; margin:0 .25rem; }
+  .pick__hint b{ color:var(--navy); font-weight:700; }
+  .pick__grid{ max-width:1080px; margin:0 auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; align-items:stretch; padding:6px 0; }
+  .pc{ display:flex; flex-direction:column; border-radius:14px; padding:1.6rem 1.4rem; }
+  .pc__tag{ align-self:flex-start; font-size:.78rem; font-weight:700; letter-spacing:.04em; padding:.28rem .7rem; border-radius:999px; }
+  .pc__title{ margin:.8rem 0 .35rem; font-weight:900; font-size:1.3rem; line-height:1.35; }
+  .pc__line{ font-size:.98rem; line-height:1.6; font-weight:700; margin-bottom:.9rem; }
+  .pc__pts{ list-style:none; margin:0 0 1.1rem; padding:0; display:flex; flex-direction:column; gap:.5rem; font-size:.9rem; line-height:1.6; flex:1; }
+  .pc__pts li{ position:relative; padding-left:1.2rem; }
+  .pc__pts li::before{ content:""; position:absolute; left:0; top:.62em; width:.45rem; height:.45rem; border-radius:50%; background:currentColor; opacity:.55; }
+  .pc__price{ font-size:.95rem; line-height:1.55; }
+  .pc__price b{ font-family:'DM Sans','Noto Sans TC',sans-serif; font-weight:700; font-size:1.35rem; }
+  .pc__small{ font-size:.8rem; margin-top:.15rem; }
+  .pc__btn{ display:block; text-align:center; margin-top:1.1rem; text-decoration:none; font-weight:700; border-radius:10px; padding:.85rem 1rem; font-size:1rem; }
+  /* 新手班（左）：暖杏色 */
+  .pc--beg{ background:var(--apricot); border:1px solid var(--apricot-line); color:var(--navy); }
+  .pc--beg .pc__tag{ background:var(--apricot-tag); color:var(--apricot-tag-text); }
+  .pc--beg .pc__line{ color:var(--orange-text); }
+  .pc--beg .pc__small{ color:#5a4a3e; }
+  .pc--beg .pc__btn{ background:#fff; border:1.5px solid var(--orange-text); color:var(--orange-text); }
+  .pc--beg .pc__btn:hover{ background:var(--apricot-tag); }
+  /* 追雪導滑（中間，主打）：深海軍藍，沒有陰影 */
+  .pc--pow{ background:var(--navy); color:#fff; padding:calc(1.6rem + 6px) 1.5rem; margin:-6px 0; }
+  /* 標籤也用品牌橘 #e8662c：白字 3.3:1，所以用大字（19px 粗體）符合 WCAG AA 大字標準 */
+  .pc--pow .pc__tag{ background:var(--orange); color:#fff; font-size:19px; font-weight:700; padding:.2rem .75rem; letter-spacing:.02em; }
+  .pc--pow .pc__line{ color:var(--accent-bright); }
+  .pc--pow .pc__price b{ font-size:1.65rem; color:#fff; }
+  .pc--pow .pc__small{ color:#c9d6e6; }
+  /* 整個三選一只有這一顆是實心橘色。白字在 #e8662c 上 3.3:1 → 用大字（19px 粗體）符合 WCAG AA 大字 3:1 */
+  .pc--pow .pc__btn{ background:var(--orange); color:#fff; font-size:19px; font-weight:700; border:0; }
+  .pc--pow .pc__btn:hover{ background:var(--orange-hover); }
+  /* 自由搭配（右）：冰藍 */
+  .pc--free{ background:var(--icebg); border:1px solid var(--icebg-line); color:var(--navy); }
+  .pc--free .pc__tag{ background:var(--icebg-tag); color:var(--icebg-tag-text); }
+  .pc--free .pc__line{ color:var(--icebg-tag-text); }
+  .pc--free .pc__btn{ background:#fff; border:1px solid var(--navy); color:var(--navy); }
+  .pc--free .pc__btn:hover{ background:var(--icebg-tag); }
+  /* 手機：上下排，追雪第一、新手第二、自由搭配第三 */
+  @media (max-width:899px){
+    .pick{ padding:2.2rem 16px 2.6rem; }
+    .pick__grid{ grid-template-columns:1fr; gap:.9rem; }
+    .pc--pow{ order:1; } .pc--beg{ order:2; } .pc--free{ order:3; }
+    .pc--pow{ padding:1.7rem 1.4rem; margin:0; }
+  }
+  .powder-head{ font-weight:900; font-size:clamp(1.5rem,3vw,2.1rem); color:var(--navy); margin:0 0 .4rem; }
+  .powder-head small{ display:block; font-size:.8rem; font-weight:700; letter-spacing:.12em; color:var(--orange-text); margin-bottom:.3rem; }
+  .one--split{ position:relative; }
+  .one--split .one__main{ color:inherit; text-decoration:none; }
+  .one--split .one__main::after{ content:""; position:absolute; inset:0; border-radius:14px; }
+  .one--split .one__alt{ position:relative; z-index:1; color:var(--orange-text); font-weight:700; text-decoration:underline; text-underline-offset:2px; }
 </style>
 <link rel="stylesheet" href="css/site-shell.css">
 <script src="js/site-config.js" defer></script>
@@ -288,16 +351,16 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hokkaido Powder Club">
 <meta property="og:locale" content="zh_TW">
-<meta property="og:title" content="旭川追雪導滑｜會連續轉彎就來滑粉雪和樹林｜Hokkaido Powder Club">
-<meta property="og:description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑北海道旭川的粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿和每日雪場交通。可包班或併班，2 人同行每人 ¥298,000 起。">
+<meta property="og:title" content="旭川滑雪｜新手一條龍・追雪導滑・自由搭配｜Hokkaido Powder Club">
+<meta property="og:description" content="在旭川滑雪，選一種適合你的玩法：第一次滑雪選新手一條龍 5天4夜（含雪票雪具，淡季 2 人同行每人 ¥328,000）；會 S 彎選追雪導滑 5天4夜，每天依雪況去雪最好的地方（2 人同行每人 ¥298,000 起）；也可以自由搭配機場接送、住宿和私人課。">
 <meta property="og:url" content="https://yukiway.com/">
 <link rel="preload" as="image" href="images/powder/hero-trees-poster.jpg" fetchpriority="high">
 <meta property="og:image" content="https://yukiway.com/images/powder/asahidake-group-steam.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="1198">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="旭川追雪導滑｜會連續轉彎就來滑粉雪和樹林｜Hokkaido Powder Club">
-<meta name="twitter:description" content="給已經會連續轉彎的人：每天依雪況選雪場，同一位教練帶你滑北海道旭川的粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿和每日雪場交通。可包班或併班，2 人同行每人 ¥298,000 起。">
+<meta name="twitter:title" content="旭川滑雪｜新手一條龍・追雪導滑・自由搭配｜Hokkaido Powder Club">
+<meta name="twitter:description" content="在旭川滑雪，選一種適合你的玩法：第一次滑雪選新手一條龍 5天4夜（含雪票雪具，淡季 2 人同行每人 ¥328,000）；會 S 彎選追雪導滑 5天4夜，每天依雪況去雪最好的地方（2 人同行每人 ¥298,000 起）；也可以自由搭配機場接送、住宿和私人課。">
 <meta name="twitter:image" content="https://yukiway.com/images/powder/asahidake-group-steam.jpg">
 <script type="application/ld+json">
 {
@@ -311,7 +374,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
   ],
   "url": "https://yukiway.com/",
   "image": "https://yukiway.com/images/powder/asahidake-group-steam.jpg",
-  "description": "以北海道旭川為據點的滑雪團隊，提供中文、英文、日文教學。主打旭川追雪導滑：給已經會連續轉彎的人，每天依雪況選雪場，同一位教練帶你滑粉雪、樹林和雪場外，邊滑邊教。12–2 月 5天4夜、3–4 月 7天6夜，含住宿與每日雪場交通。另有機場接送、旭川住宿、雪板倉儲保養與私人課。",
+  "description": "以北海道旭川為據點的滑雪團隊，提供中文、英文、日文教學。主打旭川追雪導滑：給已經會連續轉彎的人，每天依雪況選雪場，同一位教練帶你滑粉雪、樹林和雪場外，邊滑邊教。5天4夜（3 天導滑），含住宿與每日雪場交通。另有給第一次滑雪的人的新手一條龍 5天4夜，以及機場接送、旭川住宿、雪板倉儲保養與私人課。",
   "areaServed": {
     "@type": "City",
     "name": "Asahikawa"
@@ -322,7 +385,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
     "addressRegion": "Hokkaido",
     "addressCountry": "JP"
   },
-  "priceRange": "¥188,000–¥788,000",
+  "priceRange": "¥188,000–¥518,000",
   "knowsLanguage": [
     "zh-Hant",
     "en",
@@ -358,11 +421,35 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 {
   "@context": "https://schema.org",
   "@type": "TouristTrip",
+  "name": "新手一條龍 5天4夜",
+  "url": "https://yukiway.com/beginner.html",
+  "inLanguage": "zh-Hant",
+  "description": "給第一次滑雪的人（10 歲以上）。5天4夜：日式公寓單人房 4 晚、3 天課程、3 天雪票、全套雪具雪衣、每天住處⇄雪場接送。單板班和雙板班分開，每班最多 6 人，同一位教練從穿雪靴教起，1 人即開班。12 月到 3 月出發。",
+  "touristType": "第一次滑雪的人",
+  "provider": {
+    "@type": "Organization",
+    "name": "Hokkaido Powder Club",
+    "url": "https://yukiway.com/"
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "JPY",
+    "lowPrice": 228000,
+    "highPrice": 518000,
+    "description": "每人價格，依全班總人數（1–6 人）與淡旺季計算，價格只降不漲",
+    "url": "https://yukiway.com/beginner.html"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TouristTrip",
   "@id": "https://yukiway.com/camp.html#trip",
   "name": "旭川追雪導滑",
   "url": "https://yukiway.com/camp.html",
   "image": "https://yukiway.com/images/powder/asahidake-group-steam.jpg",
-  "description": "給已經會在綠線連續 S 彎的人（12 歲以上）。每天早上依雪況選雪場，同一位教練帶同一組人（每班最多 6 人，單板雙板同一班）滑粉雪、樹林和雪場外（依各雪場規定從開放閘門進入，不做登山滑雪）。12–2 月 5天4夜（3 天導滑）、3–4 月 7天6夜（5 天導滑），含日式公寓單人房住宿、每日住處⇄雪場交通、如有需要由教練提供雪崩安全裝備。不含雪票（第一天收取每人每天 ¥8,800 預付金代購，多退少補）與雪具。可選包班或併班（2 人成團）。",
+  "description": "給已經會在綠線連續 S 彎的人（12 歲以上）。每天早上依雪況選雪場，同一位教練帶同一組人（每班最多 6 人，單板雙板同一班）滑粉雪、樹林和雪場外（依各雪場規定從開放閘門進入，不做登山滑雪）。5天4夜（3 天導滑），含日式公寓單人房住宿、每日住處⇄雪場交通、如有需要由教練提供雪崩安全裝備。不含雪票（第一天收取每人每天 ¥8,800 預付金代購，多退少補）與雪具。可選包班或併班（2 人成團）。",
   "touristType": [
     "中級滑雪者",
     "粉雪",
@@ -382,7 +469,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Day 2–4（7天6夜為 Day 2–6）：每天導滑，雪場依當天雪況決定"
+        "name": "Day 2–4：每天導滑，雪場依當天雪況決定"
       },
       {
         "@type": "ListItem",
@@ -395,8 +482,8 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
     "@type": "AggregateOffer",
     "priceCurrency": "JPY",
     "lowPrice": 188000,
-    "highPrice": 788000,
-    "description": "每人價格，依全班總人數（1–6 人）、天數（5天4夜／7天6夜）與淡旺季計算",
+    "highPrice": 488000,
+    "description": "每人價格，依全班總人數（1–6 人）、淡旺季計算",
     "url": "https://yukiway.com/camp.html"
   },
   "provider": {
@@ -410,8 +497,9 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <nav class="site-nav">
   <a href="index.html" class="site-nav__brand">HOKKAIDO POWDER <span>CLUB</span></a>
   <div class="site-nav__links">
+    <a href="beginner.html?lang=zh" class="cjk">新手班</a>
     <a href="camp.html" class="cjk">追雪行程</a>
-    <details class="site-nav__dd"><summary class="cjk">單項服務</summary><div class="site-nav__menu" class="cjk"><a href="custom.html?item=transfer&amp;lang=zh">機場接送</a><a href="custom.html?item=lodging&amp;lang=zh">住宿</a><a href="custom.html?item=storage&amp;lang=zh">倉儲保養</a><a href="custom.html?item=lesson&amp;lang=zh">私人課</a></div></details>
+    <details class="site-nav__dd"><summary class="cjk">單項服務</summary><div class="site-nav__menu cjk"><a href="custom.html?lang=zh">自由搭配</a><a href="custom.html?item=transfer&amp;lang=zh">機場接送</a><a href="custom.html?item=lodging&amp;lang=zh">住宿</a><a href="custom.html?item=storage&amp;lang=zh">倉儲保養</a><a href="custom.html?item=lesson&amp;lang=zh">私人課</a></div></details>
     <a href="faq.html">FAQ</a>
     <a href="https://blog.yukiway.com/blog.html" class="cjk site-nav__opt">部落格</a>
     <a href="account.html?lang=zh" class="site-nav__acct cjk" aria-label="我的訂單"><svg class="i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="t">我的訂單</span></a>
@@ -420,22 +508,56 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 </nav>
 
 <!-- 第一屏：旭川追雪導滑（價格從 js/site-config.js 讀） -->
-<section class="hero" id="top" aria-label="旭川追雪導滑">
+<section class="hero" id="top" aria-label="Hokkaido Powder Club">
   <div class="hero__grid">
   <div class="hero__inner">
-    <div class="hero__kicker">旭川追雪導滑・Asahikawa Powder Chase</div>
-    <h1 class="hero__title">會滑 S 彎，只是開始。<br class="br-d">真正好玩的，在壓雪道旁邊。</h1>
-    <p class="hero__sub">這次回家，你會說：「我滑過北海道的粉雪和樹林。」</p>
-    <p class="hero__price">2 人同行・每人 <b data-cfg="powder.d5from2">¥298,000</b> 起<span class="hero__when">（12–2 月 5天4夜）</span><span class="hero__sep">／</span><b data-cfg="powder.d7from2">¥478,000</b> 起<span class="hero__when">（3–4 月 7天6夜）</span></p>
-    <a class="hero__btn" href="camp.html">看行程與日期 →</a>
+    <div class="hero__kicker">旭川滑雪・Hokkaido Powder Club</div>
+    <h1 class="hero__title">在旭川滑雪，<br class="br-d">選一種適合你的玩法</h1>
+    <p class="hero__sub">從第一次穿上雪板，到滑進粉雪和樹林。</p>
+    <a class="hero__btn" href="#choose">選擇你的行程 ↓</a>
   </div>
     <div class="hero__media"><video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="none" width="720" height="1280" poster="images/powder/hero-trees-poster.jpg" data-src="images/powder/hero-trees-loop.mp4" aria-label="黑岳樹林粉雪滑行影片"></video></div>
+  </div>
+</section>
+
+
+<!-- 三選一：新手班｜追雪導滑｜自由搭配（價格從 js/site-config.js 讀）。手機版追雪排第一 -->
+<section class="pick" id="choose" aria-label="選擇行程">
+  <p class="pick__hint">不知道選哪個？ <span class="nw">還不會 S 彎 → <b>新手班</b></span><span class="sep">｜</span><span class="nw">會 S 彎 → <b>追雪</b></span><span class="sep">｜</span><span class="nw">想自己安排 → <b>自由搭配</b></span></p>
+  <div class="pick__grid">
+      <article class="pc pc--beg">
+        <span class="pc__tag">第一次滑雪</span>
+        <h3 class="pc__title">新手一條龍 5天4夜</h3>
+        <p class="pc__line">第五天，你會自己從山上滑下來。</p>
+        <ul class="pc__pts"><li>不用會、不用買、不用查：雪具、雪票、住宿、接送都準備好</li><li>不怕摔、不怕慢：最多 6 人，同一位教練從穿雪靴教起</li><li>每個人卡在哪裡，教練都知道</li></ul>
+        <p class="pc__price">5天4夜・2 人同行・淡季每人 <b data-cfg="beginner.from2">¥328,000</b></p>
+        <p class="pc__small">含雪票、雪具</p>
+        <a class="pc__btn" href="beginner.html?lang=zh">看新手班</a>
+      </article>
+      <article class="pc pc--pow">
+        <span class="pc__tag">會 S 彎・主打</span>
+        <h3 class="pc__title">追雪導滑 5天4夜</h3>
+        <p class="pc__line">粉雪、樹林、雪場外，每天去雪最好的地方。</p>
+        <ul class="pc__pts"><li>每天依雪況選雪場，同一位教練帶你滑</li><li>住宿・導滑・雪場交通都包好</li><li>包班或併班都可以，一個人也能來</li></ul>
+        <p class="pc__price">5天4夜・2 人同行・淡季每人 <b data-cfg="powder.d5from2">¥298,000</b></p>
+        <p class="pc__small">雪票、雪具另計</p>
+        <a class="pc__btn" href="camp.html?lang=zh">看追雪行程 →</a>
+      </article>
+      <article class="pc pc--free">
+        <span class="pc__tag">自己安排</span>
+        <h3 class="pc__title">自由搭配</h3>
+        <p class="pc__line">只選你需要的。</p>
+        <ul class="pc__pts"><li>機場接送・住宿</li><li>私人課・雪板倉儲保養</li><li>線上估價</li></ul>
+        <p class="pc__price">機場接送 <b data-cfg="from.transfer">¥43,000</b> 起</p>
+        <a class="pc__btn" href="custom.html?lang=zh">自由搭配估價</a>
+      </article>
   </div>
 </section>
 
 <!-- 每年都在同一條綠線上？ -->
 <section class="why">
   <div class="wrap">
+    <h2 class="powder-head"><small>POWDER CHASE</small>追雪導滑</h2>
     <p class="why__lead">每年都來北海道，卻每年都在同一條綠線上？</p>
     <div class="why__grid"><figure class="why__img"><img class="why__photo" src="images/powder/summit-rock-view.jpg" width="1199" height="1600" loading="lazy" decoding="async" alt="坐在旭岳的岩石上遠眺雪山"></figure><ol class="steps"><li class="steps__item"><span class="steps__no">1</span><span>每天早上看雪況，選當天雪最好的雪場</span></li><li class="steps__item"><span class="steps__no">2</span><span>同一位教練帶你滑，帶你進樹林和雪場外，邊滑邊教</span></li><li class="steps__item"><span class="steps__no">3</span><span>住宿和雪場交通都包好，你只要專心滑</span></li></ol></div>
   </div>
@@ -509,52 +631,15 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
         <span class="one__text">免扛雪板搭飛機</span>
         <span class="one__price">每年 <b data-cfg="from.storage">¥16,000</b> 起</span>
       </a>
-      <a class="one" href="custom.html?item=lesson&amp;lang=zh">
+      <div class="one one--split">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M8 10l4-2 3 3-2.5 3 3 3.5M12 8l-1 4.5"/><path d="M3 18.5l18-4"/></svg>
-        <span class="one__name">6 小時私人課</span>
-        <span class="one__text">還不會 S 彎？先上私人課，學會再來追雪。</span>
+        <a class="one__main" href="custom.html?item=lesson&amp;lang=zh"><span class="one__name">6 小時私人課</span></a>
+        <span class="one__text">還不會 S 彎？先上私人課，學會再來追雪。或選<a class="one__alt" href="beginner.html?lang=zh">新手一條龍</a>。</span>
         <span class="one__price">淡季 1 人 <b data-cfg="from.lesson">¥98,000</b> 起</span>
-      </a>
+      </div>
     </div>
   </div>
 </section>
-
-<!-- 自由搭配（保留原本的卡片） -->
-<section class="choose choose--free">
-  <div class="choose__grid choose__grid--one">
-    <div class="choose__left">
-      <article class="free">
-        <span class="free__tag">有經驗・想自己安排</span>
-        <h2 class="free__title">自由搭配</h2>
-        <p class="free__text">機場接送、雪場接送、觀光包車、住宿、課程、倉儲，需要什麼選什麼。</p>
-        <div class="minis">
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l2-5.5A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.5L21 13"/><rect x="2.5" y="13" width="19" height="5" rx="1.5"/><path d="M5.5 18v2M18.5 18v2"/><circle cx="7" cy="15.5" r=".6" fill="currentColor"/><circle cx="17" cy="15.5" r=".6" fill="currentColor"/></svg>
-            <span class="mini__name">機場接送</span>
-            <span class="mini__price">單程 <b data-cfg="from.transfer">¥43,000</b> 起</span>
-          </div>
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/></svg>
-            <span class="mini__name">住宿</span>
-            <span class="mini__price">每晚 <b data-cfg="from.lodging">¥11,000</b> 起／人</span>
-          </div>
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5v11H3z"/><path d="M7 20v-7h10v7M7 16.5h10"/></svg>
-            <span class="mini__name">倉儲</span>
-            <span class="mini__price">一年 <b data-cfg="from.storage">¥16,000</b> 起</span>
-          </div>
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M8 10l4-2 3 3-2.5 3 3 3.5M12 8l-1 4.5"/><path d="M3 18.5l18-4"/></svg>
-            <span class="mini__name">滑雪課程</span>
-            <span class="mini__price">一天 6 小時 <b data-cfg="from.lesson">¥98,000</b> 起</span>
-          </div>
-        </div>
-        <a class="free__btn" href="custom.html?lang=zh">開始選配 →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
 
 <!-- 顧客見證 -->
 <section class="proof">
@@ -660,7 +745,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
   <img class="final__img" src="images/powder/panorama-stretch.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="穿藍外套的滑雪者在雪場伸展，遠方是群山">
   <div class="final__inner">
     <h2 class="final__title" id="finalTitle">今年，換一條線滑。</h2>
-    <a class="hero__btn final__btn" href="camp.html">選日期報名</a>
+    <a class="hero__btn final__btn" href="#choose">選擇你的行程</a>
   </div>
 </section>
 

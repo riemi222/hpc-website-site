@@ -3,8 +3,8 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="description" content="For riders who can already link turns: each day we pick the best resort by conditions and the same instructor guides you through Asahikawa powder, trees and sidecountry. 5 days 4 nights (Dec–Feb) or 7 days 6 nights (Mar–Apr), lodging and daily transport included. Private or shared class, from ¥298,000 each for 2.">
-<title>Asahikawa Powder Chase | Guided Powder &amp; Tree Riding | Hokkaido Powder Club</title>
+<meta name="description" content="Ski Asahikawa your way: first-timers book the Beginner All-in-One, 5 days 4 nights with lift passes and gear (¥328,000 each for 2, low season); riders who can link turns book the Powder Chase, 5 days 4 nights chasing the best snow each day (from ¥298,000 each for 2); or build your own with transfers, lodging and private lessons.">
+<title>Ski Asahikawa Your Way | Beginner Trip, Powder Chase, Custom | Hokkaido Powder Club</title>
 <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Sans:ital,wght@0,300;0,400;0,500;1,300&family=Noto+Sans+TC:wght@300;400;500;700;900&display=swap" rel="stylesheet">
 <style>
   /* ============================================================
@@ -258,6 +258,69 @@
     .final__img{ width:100%; object-position:center bottom; -webkit-mask-image:none; mask-image:none; }
     .final__inner{ padding:3.2rem 6vw 0; }
   }
+
+  /* ===== 三選一（新手班｜追雪導滑｜自由搭配）=====
+     品牌色：海軍藍 #0d2846（首屏底色）、橘 #e8662c（全站按鈕）、冰藍 --accent-bright
+     --orange-text #bf4d19：橘色小字用（白底／杏色底上對比 ≥ 4.5:1，WCAG AA）
+     淺杏色、淺冰藍是卡片底色（網站原本沒有對應的淺色，照設計參考色） */
+  :root{
+    --navy:#0d2846; --orange:#e8662c; --orange-hover:#c9531d; --orange-text:#bf4d19;
+    --apricot:#FFF4EA; --apricot-line:#F6D4B5; --apricot-tag:#FCE3CC; --apricot-tag-text:#9A4A12;
+    --icebg:#EEF5FA; --icebg-line:#D3E4EF; --icebg-tag:#D8EAF5; --icebg-tag-text:#1F5A80;
+  }
+  .pick{ background:#fff; color:var(--navy); padding:3rem 6vw 3.6rem; font-family:'Noto Sans TC', sans-serif; scroll-margin-top:70px; }
+  .pick__hint{ max-width:1080px; margin:0 auto 1.2rem; font-size:.92rem; line-height:1.7; color:#4a5a6e; text-align:center; }
+  .pick__hint .nw{ white-space:nowrap; }
+  .pick__hint .sep{ color:#9aa7b5; margin:0 .25rem; }
+  .pick__hint b{ color:var(--navy); font-weight:700; }
+  .pick__grid{ max-width:1080px; margin:0 auto; display:grid; grid-template-columns:repeat(3,minmax(0,1fr)); gap:1.1rem; align-items:stretch; padding:6px 0; }
+  .pc{ display:flex; flex-direction:column; border-radius:14px; padding:1.6rem 1.4rem; }
+  .pc__tag{ align-self:flex-start; font-size:.78rem; font-weight:700; letter-spacing:.04em; padding:.28rem .7rem; border-radius:999px; }
+  .pc__title{ margin:.8rem 0 .35rem; font-weight:900; font-size:1.3rem; line-height:1.35; }
+  .pc__line{ font-size:.98rem; line-height:1.6; font-weight:700; margin-bottom:.9rem; }
+  .pc__pts{ list-style:none; margin:0 0 1.1rem; padding:0; display:flex; flex-direction:column; gap:.5rem; font-size:.9rem; line-height:1.6; flex:1; }
+  .pc__pts li{ position:relative; padding-left:1.2rem; }
+  .pc__pts li::before{ content:""; position:absolute; left:0; top:.62em; width:.45rem; height:.45rem; border-radius:50%; background:currentColor; opacity:.55; }
+  .pc__price{ font-size:.95rem; line-height:1.55; }
+  .pc__price b{ font-family:'DM Sans','Noto Sans TC',sans-serif; font-weight:700; font-size:1.35rem; }
+  .pc__small{ font-size:.8rem; margin-top:.15rem; }
+  .pc__btn{ display:block; text-align:center; margin-top:1.1rem; text-decoration:none; font-weight:700; border-radius:10px; padding:.85rem 1rem; font-size:1rem; }
+  /* 新手班（左）：暖杏色 */
+  .pc--beg{ background:var(--apricot); border:1px solid var(--apricot-line); color:var(--navy); }
+  .pc--beg .pc__tag{ background:var(--apricot-tag); color:var(--apricot-tag-text); }
+  .pc--beg .pc__line{ color:var(--orange-text); }
+  .pc--beg .pc__small{ color:#5a4a3e; }
+  .pc--beg .pc__btn{ background:#fff; border:1.5px solid var(--orange-text); color:var(--orange-text); }
+  .pc--beg .pc__btn:hover{ background:var(--apricot-tag); }
+  /* 追雪導滑（中間，主打）：深海軍藍，沒有陰影 */
+  .pc--pow{ background:var(--navy); color:#fff; padding:calc(1.6rem + 6px) 1.5rem; margin:-6px 0; }
+  /* 標籤也用品牌橘 #e8662c：白字 3.3:1，所以用大字（19px 粗體）符合 WCAG AA 大字標準 */
+  .pc--pow .pc__tag{ background:var(--orange); color:#fff; font-size:19px; font-weight:700; padding:.2rem .75rem; letter-spacing:.02em; }
+  .pc--pow .pc__line{ color:var(--accent-bright); }
+  .pc--pow .pc__price b{ font-size:1.65rem; color:#fff; }
+  .pc--pow .pc__small{ color:#c9d6e6; }
+  /* 整個三選一只有這一顆是實心橘色。白字在 #e8662c 上 3.3:1 → 用大字（19px 粗體）符合 WCAG AA 大字 3:1 */
+  .pc--pow .pc__btn{ background:var(--orange); color:#fff; font-size:19px; font-weight:700; border:0; }
+  .pc--pow .pc__btn:hover{ background:var(--orange-hover); }
+  /* 自由搭配（右）：冰藍 */
+  .pc--free{ background:var(--icebg); border:1px solid var(--icebg-line); color:var(--navy); }
+  .pc--free .pc__tag{ background:var(--icebg-tag); color:var(--icebg-tag-text); }
+  .pc--free .pc__line{ color:var(--icebg-tag-text); }
+  .pc--free .pc__btn{ background:#fff; border:1px solid var(--navy); color:var(--navy); }
+  .pc--free .pc__btn:hover{ background:var(--icebg-tag); }
+  /* 手機：上下排，追雪第一、新手第二、自由搭配第三 */
+  @media (max-width:899px){
+    .pick{ padding:2.2rem 16px 2.6rem; }
+    .pick__grid{ grid-template-columns:1fr; gap:.9rem; }
+    .pc--pow{ order:1; } .pc--beg{ order:2; } .pc--free{ order:3; }
+    .pc--pow{ padding:1.7rem 1.4rem; margin:0; }
+  }
+  .powder-head{ font-weight:900; font-size:clamp(1.5rem,3vw,2.1rem); color:var(--navy); margin:0 0 .4rem; }
+  .powder-head small{ display:block; font-size:.8rem; font-weight:700; letter-spacing:.12em; color:var(--orange-text); margin-bottom:.3rem; }
+  .one--split{ position:relative; }
+  .one--split .one__main{ color:inherit; text-decoration:none; }
+  .one--split .one__main::after{ content:""; position:absolute; inset:0; border-radius:14px; }
+  .one--split .one__alt{ position:relative; z-index:1; color:var(--orange-text); font-weight:700; text-decoration:underline; text-underline-offset:2px; }
 </style>
 <link rel="stylesheet" href="css/site-shell.css">
 <script src="js/site-config.js" defer></script>
@@ -286,16 +349,16 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="Hokkaido Powder Club">
 <meta property="og:locale" content="en_US">
-<meta property="og:title" content="Asahikawa Powder Chase | Guided Powder &amp; Tree Riding | Hokkaido Powder Club">
-<meta property="og:description" content="For riders who can already link turns: each day we pick the best resort by conditions and the same instructor guides you through Asahikawa powder, trees and sidecountry. 5 days 4 nights (Dec–Feb) or 7 days 6 nights (Mar–Apr), lodging and daily transport included. Private or shared class, from ¥298,000 each for 2.">
+<meta property="og:title" content="Ski Asahikawa Your Way | Beginner Trip, Powder Chase, Custom | Hokkaido Powder Club">
+<meta property="og:description" content="Ski Asahikawa your way: first-timers book the Beginner All-in-One, 5 days 4 nights with lift passes and gear (¥328,000 each for 2, low season); riders who can link turns book the Powder Chase, 5 days 4 nights chasing the best snow each day (from ¥298,000 each for 2); or build your own with transfers, lodging and private lessons.">
 <meta property="og:url" content="https://yukiway.com/en.html">
 <link rel="preload" as="image" href="images/powder/hero-trees-poster.jpg" fetchpriority="high">
 <meta property="og:image" content="https://yukiway.com/images/powder/asahidake-group-steam.jpg">
 <meta property="og:image:width" content="1600">
 <meta property="og:image:height" content="1198">
 <meta name="twitter:card" content="summary_large_image">
-<meta name="twitter:title" content="Asahikawa Powder Chase | Guided Powder &amp; Tree Riding | Hokkaido Powder Club">
-<meta name="twitter:description" content="For riders who can already link turns: each day we pick the best resort by conditions and the same instructor guides you through Asahikawa powder, trees and sidecountry. 5 days 4 nights (Dec–Feb) or 7 days 6 nights (Mar–Apr), lodging and daily transport included. Private or shared class, from ¥298,000 each for 2.">
+<meta name="twitter:title" content="Ski Asahikawa Your Way | Beginner Trip, Powder Chase, Custom | Hokkaido Powder Club">
+<meta name="twitter:description" content="Ski Asahikawa your way: first-timers book the Beginner All-in-One, 5 days 4 nights with lift passes and gear (¥328,000 each for 2, low season); riders who can link turns book the Powder Chase, 5 days 4 nights chasing the best snow each day (from ¥298,000 each for 2); or build your own with transfers, lodging and private lessons.">
 <meta name="twitter:image" content="https://yukiway.com/images/powder/asahidake-group-steam.jpg">
 <script type="application/ld+json">
 {
@@ -309,7 +372,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
   ],
   "url": "https://yukiway.com/",
   "image": "https://yukiway.com/images/powder/asahidake-group-steam.jpg",
-  "description": "Asahikawa-based ski and snowboard team teaching in English, Chinese and Japanese. Main offer: the Asahikawa Powder Chase for riders who can already link turns — each day we pick the resort by conditions and the same instructor guides you through powder, trees and sidecountry, coaching as you ride. 5 days 4 nights in Dec–Feb, 7 days 6 nights in Mar–Apr, lodging and daily transport included. Also airport transfers, Asahikawa lodging, board storage and tuning, and private lessons.",
+  "description": "Asahikawa-based ski and snowboard team teaching in English, Chinese and Japanese. Main offer: the Asahikawa Powder Chase for riders who can already link turns — each day we pick the resort by conditions and the same instructor guides you through powder, trees and sidecountry, coaching as you ride. 5 days 4 nights (3 guided days), lodging and daily transport included. Also the Beginner All-in-One (5 days 4 nights) for first-timers, plus airport transfers, Asahikawa lodging, board storage and tuning, and private lessons.",
   "areaServed": {
     "@type": "City",
     "name": "Asahikawa"
@@ -320,7 +383,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
     "addressRegion": "Hokkaido",
     "addressCountry": "JP"
   },
-  "priceRange": "¥188,000–¥788,000",
+  "priceRange": "¥188,000–¥518,000",
   "knowsLanguage": [
     "zh-Hant",
     "en",
@@ -356,11 +419,35 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 {
   "@context": "https://schema.org",
   "@type": "TouristTrip",
+  "name": "Beginner All-in-One · 5 days, 4 nights",
+  "url": "https://yukiway.com/beginner.html?lang=en",
+  "inLanguage": "en",
+  "description": "For first-timers aged 10+. 5 days 4 nights: 4 nights in a private room in a Japanese apartment, 3 lesson days, a 3-day lift pass, full gear and wear, and daily transport to the resort. Separate ski and snowboard classes of up to 6, the same instructor from your first boot, runs with 1. Trips start December to March.",
+  "touristType": "First-time skiers and snowboarders",
+  "provider": {
+    "@type": "Organization",
+    "name": "Hokkaido Powder Club",
+    "url": "https://yukiway.com/"
+  },
+  "offers": {
+    "@type": "AggregateOffer",
+    "priceCurrency": "JPY",
+    "lowPrice": 228000,
+    "highPrice": 518000,
+    "description": "Per person, by total class size (1–6) and season; prices only go down",
+    "url": "https://yukiway.com/beginner.html?lang=en"
+  }
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "TouristTrip",
   "@id": "https://yukiway.com/camp.html#trip",
   "name": "Asahikawa Powder Chase",
   "url": "https://yukiway.com/camp.html?lang=en",
   "image": "https://yukiway.com/images/powder/asahidake-group-steam.jpg",
-  "description": "For riders who can link turns on a green run (age 12+). Each morning we pick the resort by conditions; the same instructor guides the same group (up to 6, skiers and snowboarders together) through powder, trees and sidecountry (through open gates as each resort allows, no ski touring). 5 days 4 nights in Dec–Feb (3 guided days), 7 days 6 nights in Mar–Apr (5 guided days). Includes a private room in a Japanese apartment, daily transport to the resort, and avalanche safety gear when needed. Lift passes (¥8,800 per person per day prepaid, settled at the end) and gear not included. Book a private class or join a shared class (runs with 2+).",
+  "description": "For riders who can link turns on a green run (age 12+). Each morning we pick the resort by conditions; the same instructor guides the same group (up to 6, skiers and snowboarders together) through powder, trees and sidecountry (through open gates as each resort allows, no ski touring). 5 days 4 nights (3 guided days). Includes a private room in a Japanese apartment, daily transport to the resort, and avalanche safety gear when needed. Lift passes (¥8,800 per person per day prepaid, settled at the end) and gear not included. Book a private class or join a shared class (runs with 2+).",
   "touristType": [
     "中級滑雪者",
     "粉雪",
@@ -380,7 +467,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
       {
         "@type": "ListItem",
         "position": 2,
-        "name": "Days 2–4 (Days 2–6 for 7 days): guided riding every day, resort chosen by conditions"
+        "name": "Days 2–4: guided riding every day, resort chosen by conditions"
       },
       {
         "@type": "ListItem",
@@ -393,8 +480,8 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
     "@type": "AggregateOffer",
     "priceCurrency": "JPY",
     "lowPrice": 188000,
-    "highPrice": 788000,
-    "description": "Per person, by the class's total number of riders (1–6), trip length (5 or 7 days) and season",
+    "highPrice": 488000,
+    "description": "Per person, by the class's total number of riders (1–6), and season",
     "url": "https://yukiway.com/camp.html?lang=en"
   },
   "provider": {
@@ -408,8 +495,9 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <nav class="site-nav">
   <a href="en.html" class="site-nav__brand">HOKKAIDO POWDER <span>CLUB</span></a>
   <div class="site-nav__links">
+    <a href="beginner.html?lang=en">Beginner</a>
     <a href="camp.html?lang=en">Powder Chase</a>
-    <details class="site-nav__dd"><summary>Services</summary><div class="site-nav__menu"><a href="custom.html?item=transfer&amp;lang=en">Airport transfer</a><a href="custom.html?item=lodging&amp;lang=en">Lodging</a><a href="custom.html?item=storage&amp;lang=en">Storage & tuning</a><a href="custom.html?item=lesson&amp;lang=en">Private lessons</a></div></details>
+    <details class="site-nav__dd"><summary>Services</summary><div class="site-nav__menu"><a href="custom.html?lang=en">Build your own</a><a href="custom.html?item=transfer&amp;lang=en">Airport transfer</a><a href="custom.html?item=lodging&amp;lang=en">Lodging</a><a href="custom.html?item=storage&amp;lang=en">Storage &amp; tuning</a><a href="custom.html?item=lesson&amp;lang=en">Private lessons</a></div></details>
     <a href="faq-en.html">FAQ</a>
     <a href="https://blog.yukiway.com/blog-en.html" class="site-nav__opt">Blog</a>
     <a href="account.html?lang=en" class="site-nav__acct" aria-label="My bookings"><svg class="i" viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><circle cx="12" cy="8" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M4 21c1.5-4 4.5-6 8-6s6.5 2 8 6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg><span class="t">My bookings</span></a>
@@ -421,19 +509,53 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <section class="hero" id="top" aria-label="Asahikawa Powder Chase">
   <div class="hero__grid">
   <div class="hero__inner">
-    <div class="hero__kicker">Asahikawa Powder Chase</div>
-    <h1 class="hero__title">Linking turns is just the beginning.<br class="br-d"> The real fun is beside the groomed runs.</h1>
-    <p class="hero__sub">This time you'll go home saying: "I rode Hokkaido powder and trees."</p>
-    <p class="hero__price">2 people · from <b data-cfg="powder.d5from2">¥298,000</b> each<span class="hero__when"> (Dec–Feb, 5 days 4 nights)</span><span class="hero__sep"> / </span>from <b data-cfg="powder.d7from2">¥478,000</b> each<span class="hero__when"> (Mar–Apr, 7 days 6 nights)</span></p>
-    <a class="hero__btn" href="camp.html?lang=en">See trip &amp; dates →</a>
+    <div class="hero__kicker">Hokkaido Powder Club · Asahikawa</div>
+    <h1 class="hero__title">Ski Asahikawa your way</h1>
+    <p class="hero__sub">From your first time on a board to powder and trees.</p>
+    <a class="hero__btn" href="#choose">Choose your trip ↓</a>
   </div>
     <div class="hero__media"><video class="hero__video" id="heroVideo" autoplay muted loop playsinline preload="none" width="720" height="1280" poster="images/powder/hero-trees-poster.jpg" data-src="images/powder/hero-trees-loop.mp4" aria-label="Riding powder through the trees at Kurodake"></video></div>
+  </div>
+</section>
+
+
+<!-- 三選一：新手班｜追雪導滑｜自由搭配（價格從 js/site-config.js 讀）。手機版追雪排第一 -->
+<section class="pick" id="choose" aria-label="Choose your trip">
+  <p class="pick__hint">Not sure? <span class="nw">Can't link turns yet → <b>Beginner</b></span><span class="sep">｜</span><span class="nw">Can link turns → <b>Powder Chase</b></span><span class="sep">｜</span><span class="nw">Plan it yourself → <b>Build your own</b></span></p>
+  <div class="pick__grid">
+      <article class="pc pc--beg">
+        <span class="pc__tag">First time on snow</span>
+        <h3 class="pc__title">Beginner All-in-One · 5 days, 4 nights</h3>
+        <p class="pc__line">By day five, you'll ride down the mountain on your own.</p>
+        <ul class="pc__pts"><li>Nothing to buy, book or figure out: gear, lift passes, lodging and transport are ready</li><li>Small group of up to 6, same instructor from your very first boot</li><li>Your instructor knows exactly where you're stuck</li></ul>
+        <p class="pc__price">5 days 4 nights · 2 people · <b data-cfg="beginner.from2">¥328,000</b> each (low season)</p>
+        <p class="pc__small">Lift passes and gear included</p>
+        <a class="pc__btn" href="beginner.html?lang=en">See beginner trip</a>
+      </article>
+      <article class="pc pc--pow">
+        <span class="pc__tag">Can link turns · Featured</span>
+        <h3 class="pc__title">Powder Chase · 5 days, 4 nights</h3>
+        <p class="pc__line">Powder, trees and sidecountry, wherever the snow is best each day.</p>
+        <ul class="pc__pts"><li>We pick the resort by conditions, same instructor every day</li><li>Lodging, guiding and resort transport included</li><li>Private or shared class, solo riders welcome</li></ul>
+        <p class="pc__price">5 days 4 nights · 2 people · <b data-cfg="powder.d5from2">¥298,000</b> each (low season)</p>
+        <p class="pc__small">Lift passes and gear not included</p>
+        <a class="pc__btn" href="camp.html?lang=en">See Powder Chase →</a>
+      </article>
+      <article class="pc pc--free">
+        <span class="pc__tag">Plan it yourself</span>
+        <h3 class="pc__title">Build your own</h3>
+        <p class="pc__line">Pick only what you need.</p>
+        <ul class="pc__pts"><li>Airport transfers and lodging</li><li>Private lessons and board storage</li><li>Instant online quote</li></ul>
+        <p class="pc__price">Airport transfer from <b data-cfg="from.transfer">¥43,000</b></p>
+        <a class="pc__btn" href="custom.html?lang=en">Get a quote</a>
+      </article>
   </div>
 </section>
 
 <!-- 每年都在同一條綠線上？ -->
 <section class="why">
   <div class="wrap">
+    <h2 class="powder-head"><small>POWDER CHASE</small>Powder Chase</h2>
     <p class="why__lead">Every year in Hokkaido, every year on the same green run?</p>
     <div class="why__grid"><figure class="why__img"><img class="why__photo" src="images/powder/summit-rock-view.jpg" width="1199" height="1600" loading="lazy" decoding="async" alt="Sitting on a rock looking out over Asahidake"></figure><ol class="steps"><li class="steps__item"><span class="steps__no">1</span><span>Each morning we check conditions and pick the resort with the best snow</span></li><li class="steps__item"><span class="steps__no">2</span><span>The same instructor takes you into the trees and sidecountry, coaching as you go</span></li><li class="steps__item"><span class="steps__no">3</span><span>Lodging and daily transport are handled, so you just ride</span></li></ol></div>
   </div>
@@ -507,52 +629,15 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
         <span class="one__text">Skip flying with your board</span>
         <span class="one__price">From <b data-cfg="from.storage">¥16,000</b> a year</span>
       </a>
-      <a class="one" href="custom.html?item=lesson&amp;lang=en">
+      <div class="one one--split">
         <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M8 10l4-2 3 3-2.5 3 3 3.5M12 8l-1 4.5"/><path d="M3 18.5l18-4"/></svg>
-        <span class="one__name">6-hour private lesson</span>
-        <span class="one__text">Can't link turns yet? Take a private lesson first, then come chase powder.</span>
+        <a class="one__main" href="custom.html?item=lesson&amp;lang=en"><span class="one__name">6-hour private lesson</span></a>
+        <span class="one__text">Can't link turns yet? Take a private lesson first, then come chase powder. Or choose the <a class="one__alt" href="beginner.html?lang=en">Beginner All-in-One</a>.</span>
         <span class="one__price">Low season, 1 person, from <b data-cfg="from.lesson">¥98,000</b></span>
-      </a>
+      </div>
     </div>
   </div>
 </section>
-
-<!-- 自由搭配（保留原本的卡片） -->
-<section class="choose choose--free">
-  <div class="choose__grid choose__grid--one">
-    <div class="choose__left">
-      <article class="free">
-        <span class="free__tag">Experienced · plan it yourself</span>
-        <h2 class="free__title">Build your own trip</h2>
-        <p class="free__text">Airport transfers, slope shuttles, sightseeing charters, lodging, lessons and gear storage — pick only what you need.</p>
-        <div class="minis">
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 13l2-5.5A2 2 0 0 1 6.9 6h10.2a2 2 0 0 1 1.9 1.5L21 13"/><rect x="2.5" y="13" width="19" height="5" rx="1.5"/><path d="M5.5 18v2M18.5 18v2"/><circle cx="7" cy="15.5" r=".6" fill="currentColor"/><circle cx="17" cy="15.5" r=".6" fill="currentColor"/></svg>
-            <span class="mini__name">Airport transfer</span>
-            <span class="mini__price">From <b data-cfg="from.transfer">¥43,000</b> one way</span>
-          </div>
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 19V6M3 15h18v4M21 15v-3a3 3 0 0 0-3-3h-7v6"/><circle cx="7" cy="11.5" r="2"/></svg>
-            <span class="mini__name">Lodging</span>
-            <span class="mini__price">From <b data-cfg="from.lodging">¥11,000</b> per person per night</span>
-          </div>
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 9l9-5 9 5v11H3z"/><path d="M7 20v-7h10v7M7 16.5h10"/></svg>
-            <span class="mini__name">Gear storage</span>
-            <span class="mini__price">From <b data-cfg="from.storage">¥16,000</b> a year</span>
-          </div>
-          <div class="mini">
-            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="14" cy="4.5" r="1.8"/><path d="M8 10l4-2 3 3-2.5 3 3 3.5M12 8l-1 4.5"/><path d="M3 18.5l18-4"/></svg>
-            <span class="mini__name">Ski lessons</span>
-            <span class="mini__price">From <b data-cfg="from.lesson">¥98,000</b> for a 6-hour day</span>
-          </div>
-        </div>
-        <a class="free__btn" href="custom.html?lang=en">Start building →</a>
-      </article>
-    </div>
-  </div>
-</section>
-
 
 <section class="proof">
   <div class="section-label">SOCIAL PROOF</div>
@@ -656,7 +741,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
   <img class="final__img" src="images/powder/panorama-stretch.jpg" width="900" height="1600" loading="lazy" decoding="async" alt="Rider in a blue jacket stretching, mountains in the distance">
   <div class="final__inner">
     <h2 class="final__title" id="finalTitle">This year, ride a different line.</h2>
-    <a class="hero__btn final__btn" href="camp.html">Pick your dates</a>
+    <a class="hero__btn final__btn" href="#choose">Choose your trip</a>
   </div>
 </section>
 
