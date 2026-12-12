@@ -323,6 +323,10 @@
   .one--split .one__main{ color:inherit; text-decoration:none; }
   .one--split .one__main::after{ content:""; position:absolute; inset:0; border-radius:14px; }
   .one--split .one__alt{ position:relative; z-index:1; color:var(--orange-text); font-weight:700; text-decoration:underline; text-underline-offset:2px; }
+  /* 追雪六點：桌機照片在左、右邊兩欄各三點（1–3 左欄、4–6 右欄）；平板、手機一欄 */
+  .why__grid .steps{ grid-template-columns:1fr 1fr; grid-template-rows:repeat(3,1fr); grid-auto-flow:column; align-self:stretch; }
+  .why__grid .steps__item{ align-items:center; }
+  @media (max-width:1000px){ .why__grid .steps{ grid-template-columns:1fr; grid-template-rows:none; grid-auto-flow:row; align-self:start; } .why__grid .steps__item{ align-items:flex-start; } }
 </style>
 <link rel="stylesheet" href="css/site-shell.css">
 <script src="js/site-config.js" defer></script>
@@ -558,8 +562,8 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 <section class="why">
   <div class="wrap">
     <h2 class="powder-head"><small>POWDER CHASE</small>追雪導滑</h2>
-    <p class="why__lead">每年都來北海道，卻每年都在同一條綠線上？</p>
-    <div class="why__grid"><figure class="why__img"><img class="why__photo" src="images/powder/summit-rock-view.jpg" width="1199" height="1600" loading="lazy" decoding="async" alt="坐在旭岳的岩石上遠眺雪山"></figure><ol class="steps"><li class="steps__item"><span class="steps__no">1</span><span>每天早上看雪況，選當天雪最好的雪場</span></li><li class="steps__item"><span class="steps__no">2</span><span>同一位教練帶你滑，帶你進樹林和雪場外，邊滑邊教</span></li><li class="steps__item"><span class="steps__no">3</span><span>住宿和雪場交通都包好，你只要專心滑</span></li></ol></div>
+    <p class="why__lead">每年都來北海道，卻每年都在雪道上 S turn？</p>
+    <div class="why__grid"><figure class="why__img"><img class="why__photo" src="images/powder/summit-rock-view.jpg" width="1199" height="1600" loading="lazy" decoding="async" alt="坐在旭岳的岩石上遠眺雪山"></figure><ol class="steps"><li class="steps__item"><span class="steps__no">1</span><span>每天早上看雪況，選當天雪最好的雪場</span></li><li class="steps__item"><span class="steps__no">2</span><span>同一位教練帶你滑，帶你進樹林和雪場外，邊滑邊教</span></li><li class="steps__item"><span class="steps__no">3</span><span>住宿和雪場交通都包好，你只要專心滑</span></li><li class="steps__item"><span class="steps__no">4</span><span>第一次進樹林，教練走在你前面：先看路線、再跟著滑，不會把你丟在山上</span></li><li class="steps__item"><span class="steps__no">5</span><span>粉雪怎麼站、樹林怎麼看線，教練當場教你：明年自己來，也知道怎麼滑</span></li><li class="steps__item"><span class="steps__no">6</span><span>同一組人滑完一整趟：一起摔、一起笑，最後一天一起滑你最想挑戰的那條線</span></li></ol></div>
   </div>
 </section>
 
@@ -604,7 +608,7 @@ src="https://www.facebook.com/tr?id=1035447772859173&ev=PageView&noscript=1"
 
     <h2 class="block__title">可能會去的雪場</h2>
     <p class="block__note">每天依雪況選擇，不固定。</p>
-    <ul class="resorts"><li class="resorts__item"><b>神居（Kamui）</b><span>樹林和未壓雪道</span></li><li class="resorts__item"><img class="resorts__img" src="images/powder/asahidake-turn-pink.jpg" width="1200" height="1600" loading="lazy" style="object-position:center 72%" decoding="async" alt="穿粉紅外套在旭岳連續轉彎"><b>旭岳</b><span>大雪山的乾粉雪</span></li><li class="resorts__item"><img class="resorts__img" src="images/powder/trees-sidehit-poster.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="黑岳的樹林邊坡"><b>黑岳</b><span>層雲峽的陡坡和粉雪</span></li><li class="resorts__item"><b>富良野</b><span>長雪道和粉雪</span></li><li class="resorts__item"><b>聖誕禮物公園</b><span>公園和地形練習</span></li><li class="resorts__item"><b>比布</b><span>小而安靜，下雪後的隱藏粉雪</span></li></ul>
+    <ul class="resorts"><li class="resorts__item"><img class="resorts__img" src="images/powder/powder-pov-poster.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="神居的深雪粉雪"><b>神居（Kamui）</b><span>樹林和未壓雪道</span></li><li class="resorts__item"><img class="resorts__img" src="images/powder/asahidake-turn-pink.jpg" width="1200" height="1600" loading="lazy" style="object-position:center 72%" decoding="async" alt="穿粉紅外套在旭岳連續轉彎"><b>旭岳</b><span>大雪山的乾粉雪</span></li><li class="resorts__item"><img class="resorts__img" src="images/powder/trees-sidehit-poster.jpg" width="720" height="1280" loading="lazy" decoding="async" alt="黑岳的樹林邊坡"><b>黑岳</b><span>層雲峽的陡坡和粉雪</span></li><li class="resorts__item"><b>富良野</b><span>長雪道和粉雪</span></li><li class="resorts__item"><b>聖誕禮物公園</b><span>公園和地形練習</span></li><li class="resorts__item"><b>比布</b><span>小而安靜，下雪後的隱藏粉雪</span></li></ul>
   </div>
 </section>
 

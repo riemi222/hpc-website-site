@@ -60,7 +60,7 @@ window.BEGINNER = {
     regular: { 1: 458000, 2: 328000, 3: 278000, 4: 248000, 5: 238000, 6: 228000 }, // 淡季
     peak:    { 1: 518000, 2: 358000, 3: 298000, 4: 268000, 5: 258000, 6: 248000 }  // 旺季
   },
-  transfer: Object.assign({}, window.CAMP.transfer, { latestLanding: '10:30' }), // Day 1 14:00 旭川集合
+  transfer: Object.assign({}, window.CAMP.transfer, { latestLanding: '12:30' }), // Day 1 16:00 準時入住、17:00 試穿租借雪具
   classSize: 6,
   deposit: 50000,
   lineUrl: window.CAMP.lineUrl,
