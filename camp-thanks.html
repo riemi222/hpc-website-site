@@ -68,7 +68,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
 <div class="box">
   <div class="ok">✓</div>
   <h1><span class="zh">已收到你的報名</span><span class="en">We've received your booking request</span></h1>
-  <p class="sub"><span class="zh">我們會在 24 小時內確認名額，並寄出訂金付款連結。</span><span class="en">We'll confirm seats and send your deposit payment link within 24 hours.</span></p>
+  <p class="sub"><span class="zh">已收到你的報名，我們確認教練安排後，24 小時內會聯絡你。</span><span class="en">We've received your booking. Once we've confirmed your instructor, we'll get in touch within 24 hours.</span></p>
 
   <div class="card">
     <h2><span class="zh">想更快得到回覆？</span><span class="en">Want a faster answer?</span></h2>
@@ -118,7 +118,7 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   document.getElementById('waBtn').href = `https://wa.me/${C.whatsapp}?text=${encodeURIComponent(msg)}`;
   if (custom) {
     document.querySelector('h1').innerHTML = lang==='en' ? 'Your quote is on its way' : '估價已寄到你的信箱';
-    document.querySelector('.sub').innerHTML = lang==='en' ? "We'll confirm everything within 24 hours, then email you a deposit link." : '我們會在 24 小時內確認，確認後寄訂金連結給你。';
+    document.querySelector('.sub').innerHTML = lang==='en' ? "We've received your request. Once we've confirmed everything, we'll get in touch within 24 hours." : '已收到你的報名，我們確認後，24 小時內會聯絡你。';
     document.querySelectorAll('.back').forEach(a => { a.href = 'custom.html'; a.innerHTML = lang==='en' ? '← Back' : '← 回到自由搭配'; });
   }
   if (custom && p.get('rental') === '1') {
@@ -128,8 +128,8 @@ document.querySelectorAll('[data-lang-to]').forEach(function (a) {
   }
   if (!custom && p.get('mode') === 'shared' && p.get('wait') !== '1') {
     document.querySelector('.sub').innerHTML = lang==='en'
-      ? "We'll check your level and seats, then email your deposit link within 24 hours. Shared classes run with 2 or more, confirmed 30 days before departure. <b>Please don't buy non-refundable flights until we confirm your class is running.</b>"
-      : '我們會先確認程度和名額，24 小時內寄出訂金付款連結。併班 2 人成團，出發前 30 天確認。<b>收到成團通知前，請先不要購買不可退的機票。</b>';
+      ? "We've received your booking. Once we've checked your level and confirmed your instructor, we'll get in touch within 24 hours. Shared classes run with 2 or more, confirmed 30 days before departure. <b>Please don't buy non-refundable flights until we confirm your class is running.</b>"
+      : '已收到你的報名，我們確認程度和教練安排後，24 小時內會聯絡你。併班 2 人成團，出發前 30 天確認。<b>收到成團通知前，請先不要購買不可退的機票。</b>';
   }
   if (p.get('wait') === '1') {
     document.querySelector('h1').innerHTML = lang==='en' ? "You're on the list" : '已幫你登記';
